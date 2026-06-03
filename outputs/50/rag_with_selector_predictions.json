@@ -1,0 +1,952 @@
+[
+  {
+    "id": "91198",
+    "claim": "Colin Kaepernick became a starting quarterback during the 49ers 63rd season in the National Football League.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "根据证据，49ers的第63赛季是2008年，而Kaepernick在2012赛季才成为首发，并非第63赛季。",
+    "retrieved_evidence": [
+      "2008 San Francisco 49ers season [sentence 0]: The 2008 San Francisco 49ers season was the franchise 's 63rd season , and 59th in the National Football League . 2008 2008 NFL season San Francisco 49ers San Francisco 49ers National Football League National Football League",
+      "List of National Football League quarterback wins leaders [sentence 0]: In the National Football League ( NFL ) , the quarterback is the only position that is credited with records of wins and losses . National Football League National Football League quarterback quarterback NFL NFL",
+      "National Football League [sentence 0]: The National Football League ( NFL ) is a professional American football league consisting of 32 teams , divided equally between the National Football Conference ( NFC ) and the American Football Conference ( AFC ) . 32 #Clubs American football American football league Sports league National Football Conference National Football Conference American Football Conference American Football Conference",
+      "National Football League [sentence 6]: The NFL was formed in 1920 as the American Professional Football Association ( APFA ) before renaming itself the National Football League for the 1922 season . 1920 1920 APFA season 1922 season 1922 NFL season",
+      "Colin Kaepernick [sentence 5]: Kaepernick began his professional career as a backup to Alex Smith , but became the 49ers ' starter in the middle of the 2012 season after Smith suffered a concussion . Alex Smith Alex Smith 2012 season 2012 San Francisco 49ers season concussion concussion"
+    ],
+    "elapsed_time": 4.227023800020106,
+    "retrieval_time": 1.384846800006926,
+    "llm_time": 2.84217700001318,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"根据证据，49ers的第63赛季是2008年，而Kaepernick在2012赛季才成为首发，并非第63赛季。\"}"
+  },
+  {
+    "id": "194462",
+    "claim": "Tilda Swinton is a vegan.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据未提及蒂尔达·斯文顿的饮食习惯",
+    "retrieved_evidence": [
+      "Tilda [sentence 12]: Tilda Swinton ( born 1960 ) , British actress Tilda Swinton Tilda Swinton",
+      "List of awards and nominations received by Tilda Swinton [sentence 0]: The following is a list of awards and nominations received by actress Tilda Swinton . Tilda Swinton Tilda Swinton",
+      "Swinton (surname) [sentence 0]: Swinton is a surname in both Scotland and England ( see Clan Swinton ) . Clan Swinton Clan Swinton",
+      "Tilda [sentence 0]: Tilda may refer to :",
+      "Tilda [sentence 2]: Tilda , a variant of the female given name Matilda Matilda Matilda (name)"
+    ],
+    "elapsed_time": 1.8967613999848254,
+    "retrieval_time": 0.34141019999515265,
+    "llm_time": 1.5553511999896728,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及蒂尔达·斯文顿的饮食习惯\"}"
+  },
+  {
+    "id": "137334",
+    "claim": "Fox 2000 Pictures released the film Soul Food.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据未提及发行商Fox 2000 Pictures，无法判断",
+    "retrieved_evidence": [
+      "Soul Food [sentence 7]: Soul Food ( soundtrack ) , the soundtrack to the 1997 film Soul Food",
+      "Soul Food [sentence 5]: Soul Food ( film ) , a 1997 American comedy-drama film",
+      "Soul Food [sentence 0]: Soul food is a type of cuisine . Soul food Soul food",
+      "Fox [sentence 7]: By far the most common and widespread species of fox is the red fox ( Vulpes vulpes ) with about 47 recognized subspecies . Vulpes Vulpes species species red fox red fox subspecies subspecies",
+      "Soul Food (film) [sentence 6]: In 2000 , Showtime premiered a one-hour television series based upon the film . Showtime Showtime (TV network) television series based upon the film Soul Food (TV series)"
+    ],
+    "elapsed_time": 2.364249500038568,
+    "retrieval_time": 0.7200524000218138,
+    "llm_time": 1.6441971000167541,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及发行商Fox 2000 Pictures，无法判断\"}"
+  },
+  {
+    "id": "166626",
+    "claim": "Anne Rice was born in New Jersey.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示Anne Rice出生于新奥尔良，而非新泽西。",
+    "retrieved_evidence": [
+      "St. Anne School (Fair Lawn, New Jersey) [sentence 0]: St. Anne School , founded in 1949 , is a private , parochial elementary school , grades pre-Kindergarten through eighth , located in Fair Lawn , New Jersey . Fair Lawn Fair Lawn, New Jersey",
+      "St. Anne School (Fair Lawn, New Jersey) [sentence 3]: St. Anne School serves children of any race or ethnic background in the surrounding towns in Bergen County , New Jersey , such as Fair Lawn , Elmwood Park , Saddle Brook , Paterson , and others . Fair Lawn Fair Lawn, New Jersey Elmwood Park Elmwood Park, New Jersey Saddle Brook Saddle Brook, New Jersey Paterson Paterson, New Jersey",
+      "Amwell Township, New Jersey [sentence 3]: The Township was established by royal patent on June 8 , 1708 , from Queen Anne , the first sovereign of the combined kingdom of Great Britain , while the area was part of West Jersey . Township Township (New Jersey) Queen Anne Anne, Queen of Great Britain Great Britain Great Britain West Jersey West Jersey",
+      "East New Jersey Provincial Council [sentence 0]: The East New Jersey Provincial Council or Governor 's Council was the upper house of the East New Jersey Legislature under proprietary rule until the surrender of the right of government to The Crown , and Queen Anne 's acceptance . upper house upper house East New Jersey Legislature East New Jersey Legislature proprietary rule Proprietary colony The Crown The Crown Queen Anne Anne, Queen of Great Britain",
+      "Anne Rice [sentence 5]: Born in New Orleans , Rice spent much of her early life there before moving to Texas , and later to San Francisco . New Orleans New Orleans San Francisco San Francisco"
+    ],
+    "elapsed_time": 2.5715211000060663,
+    "retrieval_time": 1.2083907999913208,
+    "llm_time": 1.3631303000147454,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Anne Rice出生于新奥尔良，而非新泽西。\"}"
+  },
+  {
+    "id": "111897",
+    "claim": "Telemundo is a English-language television network.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据多处明确说明Telemundo是西班牙语电视网，并非英语。",
+    "retrieved_evidence": [
+      "List of Telemundo affiliates (by U.S. state) [sentence 0]: Telemundo is an American Spanish language broadcast television television network owned by NBCUniversal which was launched in 1984 under the name NetSpan . Telemundo Telemundo American United States Spanish language Spanish language broadcast television terrestrial television television network television network NBCUniversal NBCUniversal",
+      "Noticias Telemundo [sentence 0]: Noticias Telemundo ( [ noˈtisjas teleˈmundo ] , Telemundo News ) is the news division of Telemundo , an American Spanish language broadcast television network that is owned by NBCUniversal Hispanic Enterprises and Content , a subsidiary of the NBCUniversal Television Group division of NBCUniversal . Telemundo Telemundo NBCUniversal NBCUniversal news journalism American United States Spanish language Spanish language broadcast terrestrial television television network television network NBCUniversal Television Group NBCUniversal Television Group",
+      "Telemundo [sentence 0]: Telemundo ( [ teleˈmundo ] ) is an American Spanish-language terrestrial television network owned by Comcast through the NBCUniversal division NBCUniversal Telemundo Enterprises . NBCUniversal NBCUniversal Spanish Spanish language American United States Spanish-language Spanish language terrestrial Terrestrial television television network television network Comcast Comcast",
+      "Noticiero Telemundo [sentence 0]: Noticiero Telemundo ( [ notiˈsjeɾo teleˈmundo ] ; English translation : Telemundo News ) is the flagship daily evening television news program of Noticias Telemundo , the news division of the American Spanish language broadcast television network Telemundo . Spanish Spanish language Noticias Telemundo Noticias Telemundo Telemundo Telemundo television news program news broadcasting#television American United States Spanish language Spanish language broadcast terrestrial television television network television network",
+      "Hispanic Television Network [sentence 0]: Hispanic Television Network ( HTVN ) is a defunct family-oriented television network that was once the third-largest Spanish-language network in the United States , after Univision and Telemundo . United States United States television network television network Univision Univision Telemundo Telemundo Hispanic Hispanic"
+    ],
+    "elapsed_time": 2.0617256999830715,
+    "retrieval_time": 0.7605071000289172,
+    "llm_time": 1.3012185999541543,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据多处明确说明Telemundo是西班牙语电视网，并非英语。\"}"
+  },
+  {
+    "id": "89891",
+    "claim": "Damon Albarn's debut album was released in 2011.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据未提及Damon Albarn首张专辑的发行年份，无法判断是否在2011年发布",
+    "retrieved_evidence": [
+      "You and Me (Damon Albarn song) [sentence 0]: `` You and Me '' is a song recorded by English singer-songwriter Damon Albarn for his solo studio album Everyday Robots . Damon Albarn Damon Albarn Everyday Robots Everyday Robots studio album studio album",
+      "Home (Terry Hall album) [sentence 9]: In 1995 the album was re-released with a different picture sleeve and had the inclusion of the track `` Chasing a Rainbow '' co-written by and featuring Damon Albarn . Damon Albarn Damon Albarn",
+      "Damon Albarn discography [sentence 0]: The solo discography of British musician Damon Albarn consists of four collaboration albums , four soundtrack albums , three extended plays and twelve singles . Damon Albarn Damon Albarn",
+      "13 (Blur album) [sentence 7]: Lyrically , the album is significantly darker and more innovative than Blur 's previous efforts , being heavily inspired by Damon Albarn 's breakup with long-term girlfriend , Justine Frischmann , whose relationship had become increasingly strained over the years . Blur Blur (band) Damon Albarn Damon Albarn Justine Frischmann Justine Frischmann",
+      "Damon Albarn discography [sentence 2]: Most of Albarn 's work is either released by Honest Jon 's Records ( which is run by Albarn ) , Parlophone or EMI Records . Parlophone Parlophone EMI Records EMI Records"
+    ],
+    "elapsed_time": 2.908071000012569,
+    "retrieval_time": 0.754702800011728,
+    "llm_time": 2.153368200000841,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及Damon Albarn首张专辑的发行年份，无法判断是否在2011年发布\"}"
+  },
+  {
+    "id": "181634",
+    "claim": "There is a capital called Mogadishu.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据表明摩加迪沙是索马里的首都",
+    "retrieved_evidence": [
+      "Mogadishu (disambiguation) [sentence 0]: Mogadishu is the largest city in Somalia and the nation 's capital . Mogadishu Mogadishu",
+      "Lido Beach, Mogadishu [sentence 0]: Lido Beach in Mogadishu is a beach in Somalia ` s capital . Mogadishu Mogadishu Somalia Somalia",
+      "Mogadishu (disambiguation) [sentence 12]: Mogadishu University , a non-governmental university in the Somali capital of Mogadishu Mogadishu Mogadishu Mogadishu University Mogadishu University",
+      "There [sentence 4]: There ( virtual world )",
+      "There [sentence 0]: There may refer to :"
+    ],
+    "elapsed_time": 1.9597580999834463,
+    "retrieval_time": 0.7490540000144392,
+    "llm_time": 1.210704099969007,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据表明摩加迪沙是索马里的首都\"}"
+  },
+  {
+    "id": "219028",
+    "claim": "Savages was exclusively a German film.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示该片是美国电影，而非德国电影。",
+    "retrieved_evidence": [
+      "Savages (2012 film) [sentence 0]: For the 2007 film , see The Savages Savages Savages (2010 novel) The Savages The Savages (film)",
+      "Savages (2012 film) [sentence 3]: Savages is a 2012 American crime thriller film directed by Oliver Stone . Oliver Stone Oliver Stone Savages Savages (2010 novel) crime Crime film thriller Thriller (genre)",
+      "Savages [sentence 0]: Savages or The Savages may refer to :",
+      "German [sentence 3]: The German language , mainly spoken in Germany , Austria and Switzerland German language German language Germany Germany",
+      "The Savages (film) [sentence 0]: The Savages is a 2007 American drama film written and directed by Tamara Jenkins . Tamara Jenkins Tamara Jenkins drama film drama film"
+    ],
+    "elapsed_time": 1.9375857000122778,
+    "retrieval_time": 0.6583676000009291,
+    "llm_time": 1.2792181000113487,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示该片是美国电影，而非德国电影。\"}"
+  },
+  {
+    "id": "194372",
+    "claim": "Happiness in Slavery is a gospel song by Nine Inch Nails.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中没有提到Happiness in Slavery这首歌，无法判断其是否为福音歌曲。",
+    "retrieved_evidence": [
+      "Only (Nine Inch Nails song) [sentence 0]: `` Only '' is a song by the American artist Nine Inch Nails . Nine Inch Nails Nine Inch Nails",
+      "All the Love in the World (Nine Inch Nails song) [sentence 0]: `` All the Love in the World '' is a song by industrial rock act Nine Inch Nails . Nine Inch Nails Nine Inch Nails industrial rock industrial rock",
+      "Only (Nine Inch Nails song) [sentence 6]: The song is regarded as a fan-favorite and has been a staple of Nine Inch Nails live performances for several years , placed by setlist.fm as the artist 's twentieth most played song live . Nine Inch Nails Nine Inch Nails Nine Inch Nails live performances Nine Inch Nails live performances",
+      "Discipline (Nine Inch Nails song) [sentence 0]: `` Discipline '' is a song by American industrial rock band Nine Inch Nails from their seventh studio album , The Slip ( 2008 ) . Nine Inch Nails Nine Inch Nails The Slip The Slip (album) industrial rock industrial rock",
+      "Deep (Nine Inch Nails song) [sentence 0]: `` Deep '' is a song recorded by American industrial rock band Nine Inch Nails for the soundtrack to the 2001 film Lara Croft : Tomb Raider . Nine Inch Nails Nine Inch Nails industrial rock industrial rock soundtrack Lara Croft: Tomb Raider (soundtrack)"
+    ],
+    "elapsed_time": 2.2576879000407644,
+    "retrieval_time": 0.46847250004066154,
+    "llm_time": 1.7892154000001028,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中没有提到Happiness in Slavery这首歌，无法判断其是否为福音歌曲。\"}"
+  },
+  {
+    "id": "108281",
+    "claim": "Andrew Kevin Walker is only Chinese.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中未提及Andrew Kevin Walker，且Andrew Walker为加拿大人，无法判断其国籍",
+    "retrieved_evidence": [
+      "Kevin Walker [sentence 0]: Kevin Walker may refer to :",
+      "Andrew Walker [sentence 0]: Andrew Walker may refer to :",
+      "Chinese [sentence 4]: Chinese people , people of Chinese nationality , or one of several Chinese ethnicities Chinese people Chinese people",
+      "Andrew Walker [sentence 3]: Andrew Walker ( actor ) ( born 1979 ) , Canadian actor and producer",
+      "Chinese [sentence 0]: Chinese can refer to :"
+    ],
+    "elapsed_time": 2.2997696999809705,
+    "retrieval_time": 0.6147477999911644,
+    "llm_time": 1.6850218999898061,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及Andrew Kevin Walker，且Andrew Walker为加拿大人，无法判断其国籍\"}"
+  },
+  {
+    "id": "140846",
+    "claim": "Shooter is about an expert marksman who tries to stop the assassination of the president.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据未提及陈述中的剧情内容",
+    "retrieved_evidence": [
+      "Shooter (TV series) [sentence 0]: Shooter is an American television drama series based on the novel Point of Impact by Stephen Hunter and the 2007 film of the same name . Point of Impact Point of Impact Stephen Hunter Stephen Hunter 2007 film of the same name Shooter (2007 film)",
+      "Shooter [sentence 0]: Shooter is someone who shoots something . shoots Shooting",
+      "Shooter [sentence 3]: Shooter may also refer to :",
+      "Hans Schultz (sport shooter) [sentence 0]: Hans Christian Schultz ( 23 March 1864 -- 26 June 1937 ) was a Danish sports shooter and founder of the Schultz & Larsen rifle company . sports shooter Shooting sport Schultz & Larsen Schultz & Larsen",
+      "Hans Schultz (sport shooter) [sentence 8]: In 1908 he learned about a talented young shooter , Niels Larsen , who dreamed of having a rifle from Schultz . 1908 1908 Summer Olympics Niels Larsen Niels Larsen"
+    ],
+    "elapsed_time": 2.6801237000036053,
+    "retrieval_time": 0.9472968999762088,
+    "llm_time": 1.7328268000273965,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及陈述中的剧情内容\"}"
+  },
+  {
+    "id": "110177",
+    "claim": "House is a sitcom.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中只有包含‘House’的剧名如‘Full House’是情景喜剧，未明确提及单纯剧名‘House’是否为情景喜剧。",
+    "retrieved_evidence": [
+      "Full House (season 1) [sentence 0]: The first season of the sitcom Full House '' originally aired on ABC from September 22 , 1987 to May 6 , 1988 . ABC American Broadcasting Company sitcom sitcom Full House Full House",
+      "Full House (season 7) [sentence 0]: Season seven of the family sitcom Full House originally aired on ABC between September 14 , 1993 and May 17 , 1994 . ABC American Broadcasting Company family sitcom family sitcom Full House Full House",
+      "Bless This House [sentence 3]: Bless This House ( UK TV series ) , a British sitcom",
+      "Bless This House [sentence 7]: Bless This House ( U.S. TV series ) , an American sitcom",
+      "In the House [sentence 7]: In the House , a British TV sitcom featuring the girl group Cleopatra Cleopatra Cleopatra (band)#Television sitcom"
+    ],
+    "elapsed_time": 3.9894192999927327,
+    "retrieval_time": 0.7288480999995954,
+    "llm_time": 3.2605711999931373,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中只有包含‘House’的剧名如‘Full House’是情景喜剧，未明确提及单纯剧名‘House’是否为情景喜剧。\"}"
+  },
+  {
+    "id": "204361",
+    "claim": "The Cretaceous ended.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据[3]明确说明白垩纪以大规模灭绝事件结束。",
+    "retrieved_evidence": [
+      "Climate across Cretaceous–Paleogene boundary [sentence 4]: Oxygen isotopes across the K -- T boundary suggest that oceanic temperatures fluctuated in the Late Cretaceous and through the boundary itself . Late Cretaceous Late Cretaceous",
+      "Cretaceous Thermal Maximum [sentence 0]: Cretaceous Thermal Maximum , also known as Cretaceous Thermal Optimum , was a period early in the Late Cretaceous notable for its dramatic increase in global temperatures . Cretaceous Cretaceous",
+      "Cretaceous [sentence 8]: The Cretaceous ended with a large mass extinction , the Cretaceous -- Paleogene extinction event , in which many groups , including non-avian dinosaurs , pterosaurs and large marine reptiles died out . Paleogene Paleogene mass extinction mass extinction",
+      "Cretaceous [sentence 2]: The Cretaceous Period is usually abbreviated K , for its German translation Kreide ( chalk ) . German German language",
+      "Climate across Cretaceous–Paleogene boundary [sentence 0]: The climate across the Cretaceous -- Paleogene boundary ( K -- Pg or formerly the K -- T boundary ) is very important to geologic time as it marks a catastrophic global extinction event . geologic time Geologic time scale extinction event extinction event"
+    ],
+    "elapsed_time": 1.5043398000416346,
+    "retrieval_time": 0.39499540004180744,
+    "llm_time": 1.1093443999998271,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[3]明确说明白垩纪以大规模灭绝事件结束。\"}"
+  },
+  {
+    "id": "54168",
+    "claim": "Murda Beatz's real name is Marshall Mathers.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据只说明Marshall Mathers是Eminem的真名，未提及Murda Beatz的真名",
+    "retrieved_evidence": [
+      "Marshall Mathers (disambiguation) [sentence 0]: Marshall Mathers is the real name of American rapper Eminem . Eminem Eminem",
+      "Marshall Mathers (disambiguation) [sentence 9]: The Marshall Mathers LP 2 , Eminem 's 2013 album Eminem Eminem The Marshall Mathers LP The Marshall Mathers LP The Marshall Mathers LP 2 The Marshall Mathers LP 2",
+      "Marshall Mathers (disambiguation) [sentence 5]: The Marshall Mathers LP , Eminem 's 2000 album Eminem Eminem The Marshall Mathers LP The Marshall Mathers LP",
+      "The Marshall Mathers LP 2 [sentence 2]: It serves as a sequel to The Marshall Mathers LP ( 2000 ) . The Marshall Mathers LP The Marshall Mathers LP",
+      "The Marshall Mathers LP 2 [sentence 0]: The Marshall Mathers LP 2 is the eighth studio album by American rapper Eminem . Eminem Eminem studio album studio album The Marshall Mathers LP The Marshall Mathers LP"
+    ],
+    "elapsed_time": 2.9644561000168324,
+    "retrieval_time": 0.6641380999935791,
+    "llm_time": 2.3003180000232533,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据只说明Marshall Mathers是Eminem的真名，未提及Murda Beatz的真名\"}"
+  },
+  {
+    "id": "105095",
+    "claim": "Nicholas Brody is a character on Homeland.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据明确提到Nicholas Brody是电视剧《Homeland》中的角色",
+    "retrieved_evidence": [
+      "Crossfire (Homeland) [sentence 4]: Brody is personally contacted by Abu Nazir . Brody Nicholas Brody",
+      "The Weekend (Homeland) [sentence 6]: Homeland centers around Carrie Mathison ( Danes ) , a CIA agent who is convinced that Nicholas Brody ( Lewis ) , a recently rescued American Marine , has been turned by al-Qaeda . Homeland Homeland (TV series) Carrie Mathison Carrie Mathison Nicholas Brody Nicholas Brody al-Qaeda al-Qaeda",
+      "List of Homeland episodes [sentence 1]: The series stars Claire Danes as Carrie Mathison , a CIA operations officer who believes that an American prisoner of war , Nicholas Brody ( Damian Lewis ) was turned by the enemy , and now poses a significant risk to national security . Claire Danes Claire Danes Carrie Mathison Carrie Mathison Nicholas Brody Nicholas Brody Damian Lewis Damian Lewis",
+      "Nicholas Brody [sentence 3]: Following his rescue and return home , Brody is hailed as a war hero and promoted to gunnery .",
+      "Homeland [sentence 1]: As a common noun , homeland , it simply connotes the country of one 's origin ."
+    ],
+    "elapsed_time": 2.2103719999431632,
+    "retrieval_time": 0.45499289996223524,
+    "llm_time": 1.755379099980928,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据明确提到Nicholas Brody是电视剧《Homeland》中的角色\"}"
+  },
+  {
+    "id": "18708",
+    "claim": "Charles Manson has been proven innocent of all crimes.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示曼森被指控谋杀并被描述为已定罪的共谋杀人犯，其追随者实施了多起谋杀，与声称其无罪相矛盾。",
+    "retrieved_evidence": [
+      "Charles Manson discography [sentence 0]: Several recordings by Charles Manson and members of his `` Family '' have been released since Manson was indicted in late 1969 for the Tate-LaBianca murders . Charles Manson Charles Manson Tate-LaBianca murders Charles Manson#Tate murders",
+      "Charles Manson Superstar [sentence 0]: Charles Manson Superstar is a documentary film about Charles Manson , directed by Nikolas Schreck in 1989 . Nikolas Schreck Nikolas Schreck Charles Manson Charles Manson 1989 1989 in film documentary film documentary film",
+      "Live at San Quentin (Charles Manson album) [sentence 0]: Live at San Quentin is a bootleg album by American folk musician and convicted murder-conspirator Charles Manson , and was released on Grey Matter Records , in 1993 . Charles Manson Charles Manson bootleg album bootleg album folk folk music",
+      "Charles Manson [sentence 0]: Charles Milles Manson ( born Charles Milles Maddox , November 12 , 1934 ) is an American criminal and former cult leader who led what became known as the Manson Family , a quasi-commune that arose in California in the late 1960s . Manson Family Manson Family commune commune",
+      "Charles Manson [sentence 1]: Manson 's followers committed a series of nine murders at four locations in July and August of 1969 ."
+    ],
+    "elapsed_time": 3.281985799956601,
+    "retrieval_time": 1.1716597999911755,
+    "llm_time": 2.1103259999654256,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示曼森被指控谋杀并被描述为已定罪的共谋杀人犯，其追随者实施了多起谋杀，与声称其无罪相矛盾。\"}"
+  },
+  {
+    "id": "90809",
+    "claim": "Sean Penn is only ever a stage actor.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示肖恩·潘是电影演员及电影制作人，并非只限于舞台演员。",
+    "retrieved_evidence": [
+      "Sean Palmer [sentence 0]: Sean Gregory Palmer is an actor , singer , and dancer of both stage and screen .",
+      "Sean Penn [sentence 0]: Sean Justin Penn ( born August 17 , 1960 ) is an American actor , filmmaker , and political activist .",
+      "Michael Penn [sentence 1]: He is the eldest son of actor/director Leo Penn and actress Eileen Ryan and the brother of actors Sean Penn and Chris Penn. . Leo Penn Leo Penn Eileen Ryan Eileen Ryan Sean Penn Sean Penn Chris Penn Chris Penn",
+      "Leo Penn [sentence 0]: Leo Z. Penn ( August 27 , 1921 -- September 5 , 1998 ) was an American actor and director and the father of musician Michael Penn and actors Sean Penn and Chris Penn. . American American nationality law Michael Penn Michael Penn Sean Penn Sean Penn Chris Penn Chris Penn director Television director",
+      "Barry Brown (actor) [sentence 1]: Bogdanovich praised Brown 's contribution to the film , describing him as `` the only American actor you can believe ever read a book . ''"
+    ],
+    "elapsed_time": 2.41865179996239,
+    "retrieval_time": 0.7875171999912709,
+    "llm_time": 1.6311345999711193,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示肖恩·潘是电影演员及电影制作人，并非只限于舞台演员。\"}"
+  },
+  {
+    "id": "167997",
+    "claim": "Don Bradman retired from soccer.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据只提及Don Bradman是板球运动员，未涉及足球相关活动",
+    "retrieved_evidence": [
+      "Controversies involving Don Bradman [sentence 0]: During his career , there were many controversies involving Australian cricketer Don Bradman . Don Bradman Don Bradman",
+      "Don Bradman in popular culture [sentence 0]: The appearances of former Australian cricketer Don Bradman in popular culture are many and varied . Don Bradman Don Bradman",
+      "Don Bradman Cricket 14 [sentence 3]: Its sequel Don Bradman Cricket 17 was released on 16 December 2016 . Don Bradman Cricket 17 Don Bradman Cricket 17",
+      "Don Bradman Cricket 17 [sentence 1]: It is the sequel to Don Bradman Cricket 14 and was released on 16 December 2016 for PlayStation 4 , Xbox One , and on 16 January for Microsoft Windows . Microsoft Windows Microsoft Windows PlayStation 4 PlayStation 4 Xbox One Xbox One Don Bradman Cricket 14 Don Bradman Cricket 14",
+      "Don Bradman's batting technique [sentence 0]: Don Bradman 's batting technique has been the subject of curiosity and analysis from students of cricket since the time he first came to prominence as a batsman in Australia during the 1920s . Don Bradman Don Bradman cricket cricket batsman batsman Australia Australia"
+    ],
+    "elapsed_time": 2.3921547000063583,
+    "retrieval_time": 0.5264360000146553,
+    "llm_time": 1.865718699991703,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据只提及Don Bradman是板球运动员，未涉及足球相关活动\"}"
+  },
+  {
+    "id": "150773",
+    "claim": "L.A. Reid has served as the CEO of Arista Records for four years.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据只提及L.A. Reid担任过Arista Records的总裁兼CEO，但未说明具体任期长度。",
+    "retrieved_evidence": [
+      "L.A. Reid [sentence 3]: Reid was also the founder and CEO of Hitco Music Publishing and the co-founder of LaFace Records . LaFace LaFace Records LaFace Records LaFace Records",
+      "The Arista Years (Grateful Dead album) [sentence 0]: The Arista Years is a compilation album that chronicles the Grateful Dead 's studio and live albums during their time with Arista Records . Grateful Dead Grateful Dead Arista Arista Records compilation album compilation album studio studio album Arista Records Arista Records",
+      "Selections from the Arista Years [sentence 0]: Selections from the Arista Years is a compilation album that chronicles the Grateful Dead 's studio and live albums during their time with Arista Records . Grateful Dead Grateful Dead Arista Arista Records compilation album compilation album studio studio album Arista Records Arista Records",
+      "Selections from the Arista Years [sentence 1]: This is a one-CD sampler sent to radio stations , record stores , and print media outlets by Arista to promote The Arista Years , which had come out several months earlier . Arista Arista Records The Arista Years The Arista Years CD Compact disc sampler Sampler (record)",
+      "L.A. Reid [sentence 1]: He has served as the chairman and CEO of Epic Records , a division of Sony Music Entertainment , the president and CEO of Arista Records , and the chairman and CEO of the Island Def Jam Music Group . Arista Arista Records Def Jam The Island Def Jam Music Group Epic Epic Records Epic Records Epic Records Sony Music Entertainment Sony Music Entertainment Arista Records Arista Records Island Def Jam Music Group Island Def Jam Music Group"
+    ],
+    "elapsed_time": 3.6308718000072986,
+    "retrieval_time": 1.3166560000390746,
+    "llm_time": 2.314215799968224,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据只提及L.A. Reid担任过Arista Records的总裁兼CEO，但未说明具体任期长度。\"}"
+  },
+  {
+    "id": "204443",
+    "claim": "Brad Wilk helped co-found Rage in 1962.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示Rage Against the Machine成立于1991年，且Brad Wilk出生于1968年，1962年他尚未出生，不可能参与创立。",
+    "retrieved_evidence": [
+      "Rage Against the Machine (demo album) [sentence 4]: The 12-track tape was recorded at Sunbirth Studio in Los Angeles , California after drummer Brad Wilk joined the band , but before they had played their first live show . Los Angeles Los Angeles California California Brad Wilk Brad Wilk",
+      "List of songs recorded by Rage Against the Machine [sentence 1]: Formed in 1991 , the group consists of vocalist Zack de la Rocha , guitarist Tom Morello , bassist Tim Commerford and drummer Brad Wilk . Zack de la Rocha Zack de la Rocha Tom Morello Tom Morello Tim Commerford Tim Commerford Brad Wilk Brad Wilk",
+      "Political views and activism of Rage Against the Machine [sentence 1]: The band 's line-up consists of vocalist Zack de la Rocha , bassist and backing vocalist Tim Commerford , guitarist Tom Morello and drummer Brad Wilk . Zack de la Rocha Zack de la Rocha Tim Commerford Tim Commerford Tom Morello Tom Morello Brad Wilk Brad Wilk",
+      "Brad Wilk [sentence 0]: Bradley J. `` Brad '' Wilk ( born September 5 , 1968 ) is a musician , actor , and activist from the United States .",
+      "Rage Against the Machine discography [sentence 1]: Formed in Los Angeles , California in 1991 by vocalist Zack de la Rocha , guitarist Tom Morello , bassist Tim Commerford and drummer Brad Wilk , the band signed to Epic Records and released its self-titled debut album in 1992 . Tim Commerford Tim Commerford Zack de la Rocha Zack de la Rocha Brad Wilk Brad Wilk Tom Morello Tom Morello Los Angeles Los Angeles California California Epic Records Epic Records self-titled debut album Rage Against the Machine (album)"
+    ],
+    "elapsed_time": 2.7609513999777846,
+    "retrieval_time": 0.5784202999784611,
+    "llm_time": 2.1825310999993235,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Rage Against the Machine成立于1991年，且Brad Wilk出生于1968年，1962年他尚未出生，不可能参与创立。\"}"
+  },
+  {
+    "id": "192714",
+    "claim": "CBS is the network that aired The Millers.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据表明CBS宣布取消The Millers，说明该剧在CBS播出。",
+    "retrieved_evidence": [
+      "The Millers [sentence 4]: CBS announced the cancellation of The Millers on November 14 , 2014 , four episodes into the show 's second season . CBS CBS",
+      "Children's programming on CBS [sentence 1]: This article outlines the history of children 's television programming on CBS including the various blocks and notable programs that have aired throughout the television network 's history . CBS CBS",
+      "CBS Block Party [sentence 0]: CBS Block Party was a programming block that aired on the CBS television network during the 1997-1998 television season . CBS CBS 1997-1998 television season 1997&ndash;98 United States network television schedule",
+      "Arena Football on CBS [sentence 2]: When CBS aired ArenaBowl XXVI , it marked the first time since 2008 that the league 's finale aired on network television . CBS CBS ArenaBowl XXVI ArenaBowl XXVI 2008 2008 Arena Football League season",
+      "CBS [sentence 4]: CBS is sometimes referred to as the `` Eye Network '' , in reference to the company 's iconic logo , in use since 1951 ."
+    ],
+    "elapsed_time": 2.3802988000097685,
+    "retrieval_time": 0.5220160000026226,
+    "llm_time": 1.8582828000071459,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据表明CBS宣布取消The Millers，说明该剧在CBS播出。\"}"
+  },
+  {
+    "id": "71182",
+    "claim": "Annette Badland was in the 2015 NBA Finals.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中无任何关于Annette Badland参与2015年NBA总决赛的信息。",
+    "retrieved_evidence": [
+      "2015 NBA Finals [sentence 0]: The 2015 NBA Finals was the championship series of the 2014 -- 15 season of the National Basketball Association ( NBA ) and the conclusion of the season 's playoffs . championship series NBA Finals National Basketball Association National Basketball Association",
+      "NBA Finals [sentence 0]: The NBA Finals is the seasonal championship series of the National Basketball Association ( NBA ) . National Basketball Association National Basketball Association",
+      "NBA Finals television ratings [sentence 4]: The lowest rated and least watched NBA Final series was 2007 NBA Finals between the San Antonio Spurs and Cleveland Cavaliers ; the series averaged a 6.2 rating / 11 share and 9.29 million viewers on ABC . NBA Finals NBA Finals 2007 NBA Finals 2007 NBA Finals San Antonio Spurs 2006–07 San Antonio Spurs season Cleveland Cavaliers 2015–16 Cleveland Cavaliers season ABC NBA on ABC",
+      "NBA Finals [sentence 6]: The competition oversaw further name changes to NBA World Championship Series from 1950 to 1982 , as well as a brief stint as the Showdown , before settling on NBA Finals in 1986 .",
+      "Annette Badland [sentence 2]: Badland plays Hazel Woolley in BBC Radio The Archers . The Archers The Archers BBC BBC BBC Radio BBC Radio"
+    ],
+    "elapsed_time": 2.094608999963384,
+    "retrieval_time": 0.4732450000010431,
+    "llm_time": 1.621363999962341,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中无任何关于Annette Badland参与2015年NBA总决赛的信息。\"}"
+  },
+  {
+    "id": "159706",
+    "claim": "Edgar Wright is a person.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据[1]指出Edgar Wright是导演、编剧、制片人和演员，因此他是人。",
+    "retrieved_evidence": [
+      "Edgar Wright [sentence 0]: Edgar Howard Wright ( born 18 April 1974 ) is an English director , screenwriter , producer , and actor .",
+      "Wright [sentence 0]: Wright is an occupational surname originating in England . occupational surname occupational surname",
+      "Edgar Tafel [sentence 0]: Edgar A. Tafel ( March 12 , 1912 -- January 18 , 2011 ) was an American architect , best known as a disciple of Frank Lloyd Wright . American United States architect architect Frank Lloyd Wright Frank Lloyd Wright",
+      "Wright [sentence 2]: Later it became any occupational worker ( for example , a shipwright is a person who builds ships ) , and is used as a British family name . shipwright shipwright family name family name",
+      "Al Wright (second baseman) [sentence 0]: Albert Edgar ( Al ) Wright ( November 11 , 1912 -- November 13 , 1998 ) , nicknamed `` A-1 '' , was a professional baseball player . professional baseball professional baseball"
+    ],
+    "elapsed_time": 2.197898499958683,
+    "retrieval_time": 0.4012730999966152,
+    "llm_time": 1.7966253999620676,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[1]指出Edgar Wright是导演、编剧、制片人和演员，因此他是人。\"}"
+  },
+  {
+    "id": "107786",
+    "claim": "Ann Richards was professionally involved in politics.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据显示Ann Richards是政治家兼州长，表明她从事政治职业。",
+    "retrieved_evidence": [
+      "Ann Richards (disambiguation) [sentence 0]: Ann Richards ( 1933 -- 2006 ) was an American politician and the 45th Governor of Texas . Ann Richards Ann Richards",
+      "Ann Richards (disambiguation) [sentence 3]: Ann Richards may also refer to : Ann Richards Ann Richards",
+      "Ann Richards (disambiguation) [sentence 6]: Ann Richards ( actress ) ( 1917 -- 2006 ) , Australian actress Ann Richards Ann Richards",
+      "Ann Richards School for Young Women Leaders [sentence 0]: The Ann Richards School for Young Women Leaders is an all-girls public school for intellectually gifted students in grades 6 -- 12 located in Austin , Texas . 6 Sixth Grade 12 Twelfth Grade Ann Richards Ann Richards",
+      "Ann Richards School for Young Women Leaders [sentence 1]: The school is named for former Texas governor Ann Richards and is part of the Austin Independent School District . Austin Independent School District Austin Independent School District Texas governor Texas governor Ann Richards Ann Richards"
+    ],
+    "elapsed_time": 2.169458200049121,
+    "retrieval_time": 0.4653478999971412,
+    "llm_time": 1.7041103000519797,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据显示Ann Richards是政治家兼州长，表明她从事政治职业。\"}"
+  },
+  {
+    "id": "166846",
+    "claim": "Drake Bell put out an EP.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据显示他发行了一张EP",
+    "retrieved_evidence": [
+      "Drake Bell In Concert [sentence 0]: Drake Bell In Concert is a video album by American singer-songwriter Drake Bell . Drake Bell Drake Bell video album Video",
+      "List of songs recorded by Drake Bell [sentence 0]: Below are a list of songs by singer-songwriter Drake Bell . Drake Bell Drake Bell",
+      "I Know (Drake Bell song) [sentence 0]: `` I Know '' is a song by pop rock musician Drake Bell and is the first single off his second album , It 's Only Time . Drake Bell Drake Bell pop rock pop rock",
+      "Drake Bell [sentence 3]: Jared Drake Bell ( born June 27 , 1986 ) is an American actor , voice actor , and musician . Drake Drake (musician)",
+      "Drake Bell discography [sentence 0]: American singer-songwriter Drake Bell has released three studio albums , one extended play , one video album , seven singles ( including one as a featured artist ) , five promotional singles , fourteen music videos and other album appearances . Drake Bell Drake Bell extended play extended play video album video album"
+    ],
+    "elapsed_time": 1.9510737999808043,
+    "retrieval_time": 0.6116013000137173,
+    "llm_time": 1.339472499967087,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据显示他发行了一张EP\"}"
+  },
+  {
+    "id": "140764",
+    "claim": "Janet Leigh was incapable of writing.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示她是作家（author），表明她能够写作。",
+    "retrieved_evidence": [
+      "Janet Lee (disambiguation) [sentence 10]: Janet Leigh ( 1927 -- 2004 ) , American actress Janet Leigh Janet Leigh",
+      "Janet Lee (disambiguation) [sentence 3]: Janet Lee may also refer to : Janet Lee Janet Lee",
+      "Janet Lee (disambiguation) [sentence 0]: Janet Lee ( born 1976 ) is a Taiwanese-American tennis player . Janet Lee Janet Lee",
+      "Janet Leigh [sentence 0]: Janet Leigh ( born Jeanette Helen Morrison ; July 6 , 1927 -- October 3 , 2004 ) was an American actress , singer , dancer and author .",
+      "Janet Asimov [sentence 3]: Born Janet Opal Jeppson , she started writing children 's science fiction under the name J O Jeppson in the 1970s ."
+    ],
+    "elapsed_time": 2.5826470000320114,
+    "retrieval_time": 0.5103099000407383,
+    "llm_time": 2.072337099991273,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示她是作家（author），表明她能够写作。\"}"
+  },
+  {
+    "id": "197381",
+    "claim": "Simón Bolívar is only known as Simón Bolívar.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中未提及Simón Bolívar的相关信息",
+    "retrieved_evidence": [
+      "Bol [sentence 0]: Bol or BOL may refer to :",
+      "Sim [sentence 0]: Sim or SIM may refer to :",
+      "Gerrit Bol [sentence 1]: He is known for introducing Bol loops in 1937 , and Bol 's conjecture on sextactic points .",
+      "Sim Var [sentence 0]: Sim Var ( ស ម វ 2 February 190612 October 1989 ) was a Cambodian politician . politician politician",
+      "Cornelis Bol [sentence 1]: He is sometimes known as `` Cornelis Bol IV '' to differentiate him from other artists of the same name including Cornelis Bol I , more generally known as `` Cornelis Boel '' . Cornelis Bol I Cornelis Boel"
+    ],
+    "elapsed_time": 2.75053050002316,
+    "retrieval_time": 0.8657371000153944,
+    "llm_time": 1.8847934000077657,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及Simón Bolívar的相关信息\"}"
+  },
+  {
+    "id": "187000",
+    "claim": "Bermuda Triangle is in the western part of the Himalayas.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示百慕大三角位于北大西洋西部，而喜马拉雅山脉在亚洲，两者地理位置完全不同。",
+    "retrieved_evidence": [
+      "Bermuda Triangle (disambiguation) [sentence 0]: The Bermuda Triangle is a region in the western part of the North Atlantic Ocean where a number of aircraft and surface vessels allegedly disappeared mysteriously . Bermuda Triangle Bermuda Triangle",
+      "The Bermuda Triangle (film) [sentence 0]: The Bermuda Triangle ( El Triángulo diabólico de las Bermudas , Il triangolo delle Bermude , also known as The Secrets of the Bermuda Triangle and Devil 's Triangle of Bermuda ) is a 1978 Mexican-Italian sci-fi film written and directed by René Cardona Jr. . The Bermuda Triangle The Bermuda Triangle (book) sci-fi film sci-fi film",
+      "Himalayas [sentence 9]: The Himalayas are distinct from the other great ranges of central Asia , although sometimes the term Himalaya is loosely used to include the Karakoram and some of the other ranges . Asia Asia Karakoram Karakoram",
+      "Bermuda Triangle [sentence 2]: The vicinity of the Bermuda Triangle is one of the most heavily traveled shipping lanes in the world , with ships frequently crossing through it for ports in the Americas , Europe , and the Caribbean islands . ships Surface ship Europe Europe",
+      "Bermuda Triangle (disambiguation) [sentence 3]: Bermuda Triangle may also refer to : Bermuda Triangle Bermuda Triangle"
+    ],
+    "elapsed_time": 2.3895947999553755,
+    "retrieval_time": 0.8403210999676958,
+    "llm_time": 1.5492736999876797,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示百慕大三角位于北大西洋西部，而喜马拉雅山脉在亚洲，两者地理位置完全不同。\"}"
+  },
+  {
+    "id": "32266",
+    "claim": "Colin Kaepernick became a starter during the 49ers 63rd season in the Republican Party.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示Kaepernick在2012赛季成为首发，而非49ers第63赛季（2008赛季），且共和党与球队无关。",
+    "retrieved_evidence": [
+      "2016 San Francisco 49ers season [sentence 11]: The season was notable when Colin Kaepernick sat during the National Anthem in a preseason game against San Diego . Colin Kaepernick Colin Kaepernick",
+      "Republican Party presidential debates [sentence 0]: Since 1980 , the Republican Party of the United States has held debates between candidates for the Republican nomination in presidential elections during the primary election season . Republican Party Republican Party (United States)",
+      "2008 San Francisco 49ers season [sentence 0]: The 2008 San Francisco 49ers season was the franchise 's 63rd season , and 59th in the National Football League . 2008 2008 NFL season San Francisco 49ers San Francisco 49ers National Football League National Football League",
+      "Colin Kaepernick [sentence 5]: Kaepernick began his professional career as a backup to Alex Smith , but became the 49ers ' starter in the middle of the 2012 season after Smith suffered a concussion . Alex Smith Alex Smith 2012 season 2012 San Francisco 49ers season concussion concussion",
+      "Colin Kaepernick [sentence 7]: During the 2013 season , his first full season as a starter , Kaepernick helped the 49ers reach the NFC Championship , losing to the Seattle Seahawks . 2013 season 2013 San Francisco 49ers season NFC Championship 2013–14 NFL playoffs#NFC Championship Game: Seattle Seahawks 23.2C San Francisco 49ers 17 Seattle Seahawks Seattle Seahawks"
+    ],
+    "elapsed_time": 3.6626816999632865,
+    "retrieval_time": 0.997360099980142,
+    "llm_time": 2.6653215999831446,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Kaepernick在2012赛季成为首发，而非49ers第63赛季（2008赛季），且共和党与球队无关。\"}"
+  },
+  {
+    "id": "196758",
+    "claim": "Marnie was directed by someone who was \"The Master of Nothing\".",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示《Marnie》由Alfred Hitchcock执导，他并非‘无物大师’",
+    "retrieved_evidence": [
+      "Marnie (disambiguation) [sentence 8]: Marnie ( film ) , an adaptation of the novel directed by Alfred Hitchcock Marnie Marnie",
+      "Nothing [sentence 3]: Nothingness is the state of being nothing , the state of nonexistence of anything , or the property of having nothing . nonexistence nonexistence",
+      "Marnie (disambiguation) [sentence 10]: the title character in When Marnie Was There , Japanese anime film written and directed by Hiromasa Yonebayashi Marnie Marnie When Marnie Was There When Marnie Was There",
+      "Marnie (film) [sentence 0]: Marnie is a 1964 American psychological thriller film directed by Alfred Hitchcock . Alfred Hitchcock Alfred Hitchcock Marnie Marnie psychological thriller film psychological thriller",
+      "Nothing [sentence 0]: Nothing is a concept denoting the absence of something , and is associated with nothingness . something Something (concept)"
+    ],
+    "elapsed_time": 3.7926577999605797,
+    "retrieval_time": 0.9932488999911584,
+    "llm_time": 2.7994088999694213,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示《Marnie》由Alfred Hitchcock执导，他并非‘无物大师’\"}"
+  },
+  {
+    "id": "142454",
+    "claim": "Advertising is a personal message.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据指出广告信息是非个人的，与陈述矛盾。",
+    "retrieved_evidence": [
+      "Advertising [sentence 3]: It is differentiated from personal selling in that the message is nonpersonal , i.e. , not directed to a particular individual .",
+      "Bluetooth advertising [sentence 4]: Bluetooth advertising is permission based advertising , which means that when a mobile device has received a Bluetooth message , the recipient has the choice to either accept or decline the message . Bluetooth Bluetooth message message",
+      "Shock advertising [sentence 0]: Shock advertising or Shockvertising is a type of advertising that `` deliberately , rather than inadvertently , startles and offends its audience by violating norms for social values and personal ideals '' . advertising advertising",
+      "Bus advertising [sentence 0]: In bus advertising , buses and their related infrastructure is a medium commonly used by advertisers to reach the public with their message . bus bus advertisers advertising",
+      "Advertising [sentence 2]: Advertising is differentiated from public relations in that an advertiser usually pays for and has control over the message ."
+    ],
+    "elapsed_time": 2.456014400057029,
+    "retrieval_time": 0.48191110003972426,
+    "llm_time": 1.9741033000173047,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据指出广告信息是非个人的，与陈述矛盾。\"}"
+  },
+  {
+    "id": "147411",
+    "claim": "Hot Right Now is mistakenly attributed to DJ Fresh.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示DJ Fresh有歌曲'Hot Right Now'，所以归给他并非错误。",
+    "retrieved_evidence": [
+      "So Hot Right Now [sentence 0]: So Hot Right Now may refer to :",
+      "So Hot Right Now [sentence 5]: `` So Hot Right Now '' ( Jade MacRae song )",
+      "So Hot Right Now (album) [sentence 0]: So Hot Right Now is the debut album from The Similou . The Similou The Similou",
+      "DJ Fresh [sentence 8]: DJ Fresh released his third studio album , Nextlevelism '' in October 2012 on Ministry of Sound Recordings , which includes the two number one hit singles `` Louder '' and `` Hot Right Now '' -- the UK 's first dubstep and drum and bass number ones respectively -- `` The Power '' , `` The Feeling '' , `` Gravity '' and `` Gold Dust '' . dubstep dubstep Ministry of Sound Ministry of Sound Nextlevelism Nextlevelism Louder Louder (DJ Fresh song) Hot Right Now Hot Right Now The Power The Power (DJ Fresh song) The Feeling The Feeling (DJ Fresh song) Gravity Gravity (DJ Fresh song) Gold Dust Gold Dust (DJ Fresh song)",
+      "So Hot Right Now [sentence 3]: So Hot Right Now ( album ) , an album by The Similou , or the title song"
+    ],
+    "elapsed_time": 2.7250041000079364,
+    "retrieval_time": 0.680108200001996,
+    "llm_time": 2.0448959000059403,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示DJ Fresh有歌曲'Hot Right Now'，所以归给他并非错误。\"}"
+  },
+  {
+    "id": "215136",
+    "claim": "Private Lives is a three act play from 1930.",
+    "gold_label": "insufficient",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据[5]明确说明该剧是1930年的三幕喜剧。",
+    "retrieved_evidence": [
+      "Private Lives (disambiguation) [sentence 0]: Private Lives is a 1930 play by Noël Coward Private Lives Private Lives",
+      "Private Lives (disambiguation) [sentence 3]: Private Lives ( film ) , based on the play by Noël Coward Private Lives Private Lives",
+      "Private Lives (disambiguation) [sentence 5]: Private Lives ( House ) , TV episode Private Lives Private Lives",
+      "Private Lives (film) [sentence 0]: Private Lives is a 1931 American Pre-Code comedy film directed by Sidney Franklin . Sidney Franklin Sidney Franklin (director) Pre-Code Pre-Code comedy film comedy film Private Lives Private Lives",
+      "Private Lives [sentence 0]: Private Lives is a 1930 comedy of manners in three acts by Noël Coward . Noël Coward Noël Coward comedy of manners comedy of manners"
+    ],
+    "elapsed_time": 2.395751099975314,
+    "retrieval_time": 0.7081131999730133,
+    "llm_time": 1.6876379000023007,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[5]明确说明该剧是1930年的三幕喜剧。\"}"
+  },
+  {
+    "id": "227362",
+    "claim": "Giada at Home was only available on DVD.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示该节目是电视节目，在Food Network播出，并未提及仅限DVD发售。",
+    "retrieved_evidence": [
+      "Giada at Home [sentence 0]: Giada at Home is a television show hosted by Giada De Laurentiis . Giada De Laurentiis Giada De Laurentiis",
+      "DVD [sentence 7]: Blank recordable DVD discs ( DVD-R and DVD+R ) can be recorded once using a DVD recorder and then function as a DVD-ROM . ROM read-only memory DVD-R DVD-R DVD+R DVD+R DVD recorder Optical disc drive",
+      "Home [sentence 3]: Larger groups may live in a nursing home , children 's home , convent or any similar institution . nursing home nursing home convent convent",
+      "DVD [sentence 6]: Such discs are a form of DVD-ROM because data can only be read and not written or erased . ROM read-only memory",
+      "Giada at Home [sentence 1]: It first aired on October 18 , 2008 on the Food Network . Food Network Food Network"
+    ],
+    "elapsed_time": 2.961001399962697,
+    "retrieval_time": 0.7900785999954678,
+    "llm_time": 2.1709227999672294,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示该节目是电视节目，在Food Network播出，并未提及仅限DVD发售。\"}"
+  },
+  {
+    "id": "145512",
+    "claim": "Harold Macmillan was born on February 20, 1894.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中没有提及Harold Macmillan的出生日期",
+    "retrieved_evidence": [
+      "The Middle Way (Harold Macmillan book) [sentence 0]: The Middle Way is a book on political philosophy written by Harold Macmillan ( British Conservative Party politician and later prime minister of the United Kingdom ) . Harold Macmillan Harold Macmillan Conservative Party Conservative Party (UK)",
+      "The Middle Way (Harold Macmillan book) [sentence 1]: It was first published in 1938 ( by Macmillan & Co , Ltd , London ) .",
+      "The Middle Way (Harold Macmillan book) [sentence 2]: It advocated a broadly centrist approach to the domestic and international problems of that time , and was written during a period when Macmillan was out of active office . centrist centrist",
+      "Harold Macmillan [sentence 7]: After the war Macmillan joined his family business , then entered Parliament in the 1924 General Election , for the northern industrial constituency of Stockton-on-Tees . Stockton-on-Tees Stockton-on-Tees (UK Parliament constituency) 1924 General Election United Kingdom general election, 1924",
+      "Harold Macmillan [sentence 4]: Macmillan served in the Grenadier Guards during the First World War . Grenadier Guards Grenadier Guards First World War First World War"
+    ],
+    "elapsed_time": 2.736174200021196,
+    "retrieval_time": 1.1042858000146225,
+    "llm_time": 1.6318884000065736,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中没有提及Harold Macmillan的出生日期\"}"
+  },
+  {
+    "id": "64721",
+    "claim": "Aristotle spent time in Athens.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_with_selector",
+    "reason": "证据指出雅典是亚里士多德学园所在地，表明他在雅典活动过。",
+    "retrieved_evidence": [
+      "Plutarch of Athens [sentence 2]: He wrote commentaries on Aristotle and Plato , emphasizing the doctrines which they had in common . Aristotle Aristotle Plato Plato",
+      "Plutarch of Athens [sentence 0]: Plutarch of Athens ( Πλούταρχος ὁ Ἀθηναῖος c. 350 -- 430 AD ) was a Greek philosopher and Neoplatonist who taught at Athens at the beginning of the 5th century . Neoplatonist Neoplatonist Athens Athens",
+      "Classical Athens [sentence 6]: In the classical period , Athens was a center for the arts , learning and philosophy , home of Plato 's Akademia and Aristotle 's Lyceum , Athens was also the birthplace of Socrates , Pericles , Sophocles , and many other prominent philosophers , writers and politicians of the ancient world . Athens Athens Pericles Pericles classical period Classical Greece philosophy philosophy Plato Plato Akademia Platonic Academy Aristotle Aristotle Lyceum Lyceum (Classical) Socrates Socrates Sophocles Sophocles",
+      "Aristotle and the Gun [sentence 0]: `` Aristotle and the Gun '' is a time travel and alternate history science fiction story by American writer L. Sprague de Camp . L. Sprague de Camp L. Sprague de Camp time travel Time travel in fiction alternate history alternate history science fiction science fiction",
+      "Aristotle [sentence 1]: His father , Nicomachus , died when Aristotle was a child , whereafter Proxenus of Atarneus became his guardian . Nicomachus Nicomachus (father of Aristotle) Proxenus of Atarneus Proxenus of Atarneus"
+    ],
+    "elapsed_time": 2.5413067000336014,
+    "retrieval_time": 0.5340619999915361,
+    "llm_time": 2.0072447000420652,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据指出雅典是亚里士多德学园所在地，表明他在雅典活动过。\"}"
+  },
+  {
+    "id": "124667",
+    "claim": "David Packouz refused to be an entrepreneur.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中没有提及David Packouz，无法判断他是否拒绝成为企业家。",
+    "retrieved_evidence": [
+      "David Green (social entrepreneur) [sentence 0]: David Green is an American social entrepreneur .",
+      "David Madden (entrepreneur) [sentence 0]: David Madden is an Australian entrepreneur associated with progressive causes . entrepreneur entrepreneur progressive Progressivism",
+      "David Adler (entrepreneur) [sentence 0]: David Adler is an American is a veteran media and event entrepreneur .",
+      "David Lam (tech entrepreneur) [sentence 0]: David K. Lam is a Chinese-born American technology entrepreneur .",
+      "David Lam (tech entrepreneur) [sentence 3]: He also heads the David Lam Group , an investor and business advisor for high-growth technology companies . David Lam Group David Lam Group"
+    ],
+    "elapsed_time": 2.576777200039942,
+    "retrieval_time": 0.6359045000281185,
+    "llm_time": 1.9408727000118233,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中没有提及David Packouz，无法判断他是否拒绝成为企业家。\"}"
+  },
+  {
+    "id": "52175",
+    "claim": "Magic Johnson did not play for the Lakers.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示Magic Johnson为洛杉矶湖人队效力了13个赛季，与陈述相反。",
+    "retrieved_evidence": [
+      "Magic Johnson (disambiguation) [sentence 0]: Magic Johnson is an American basketball player who played point guard for the Los Angeles Lakers for 13 seasons . Magic Johnson Magic Johnson",
+      "Magic Johnson (disambiguation) [sentence 4]: Magic Johnson Award , annual award created by the Pro Basketball Writers Association for NBA players that recognize excellence on the court and cooperation and dignity with the media and public Magic Johnson Magic Johnson Magic Johnson Award Magic Johnson Award",
+      "Magic Johnson Enterprises [sentence 3]: Over the years , Magic Johnson Enterprises has continually invested ownership in many lucrative businesses including the Los Angeles Lakers , movie theaters and restaurants in the United States , including T.G.I. Friday 's , Sodexo , and Burger King locations . Magic Johnson Magic Johnson Burger King Burger King Los Angeles Lakers Los Angeles Lakers movie theaters movie theaters restaurants restaurants United States United States Sodexo Sodexo Los Angeles Los Angeles",
+      "Magic Johnson (disambiguation) [sentence 1]: Magic Johnson may also refer to : Magic Johnson Magic Johnson",
+      "Magic Johnson Enterprises [sentence 0]: Magic Johnson Enterprises is an American investment company owned by retired NBA Hall of Fame legend Magic Johnson . NBA NBA Magic Johnson Magic Johnson"
+    ],
+    "elapsed_time": 2.6280022999853827,
+    "retrieval_time": 0.7423397999955341,
+    "llm_time": 1.8856624999898486,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Magic Johnson为洛杉矶湖人队效力了13个赛季，与陈述相反。\"}"
+  },
+  {
+    "id": "104386",
+    "claim": "Tenacious D started in 1997.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示该乐队成立于1994年，而非1997年。",
+    "retrieved_evidence": [
+      "Tenacious D [sentence 0]: Tenacious D is an American comedy rock duo that was formed in Los Angeles , California in 1994 . Los Angeles Los Angeles California California American United States comedy rock comedy rock duo double act Tenacious D Tenacious D (album)",
+      "Tenacious D (disambiguation) [sentence 0]: Tenacious D is a comedy rock duo Tenacious D Tenacious D",
+      "Tenacious D (disambiguation) [sentence 3]: Tenacious D may also refer to : Tenacious D Tenacious D",
+      "Tenacious D (disambiguation) [sentence 5]: Tenacious D ( album ) , the duo 's self-titled debut album Tenacious D Tenacious D",
+      "Tenacious D (TV series) [sentence 2]: All of the episodes of the show are available on Tenacious D 's The Complete Masterworks DVD . Tenacious D Tenacious D (album) The Complete Masterworks The Complete Masterworks"
+    ],
+    "elapsed_time": 1.9908125000074506,
+    "retrieval_time": 0.5727973000030033,
+    "llm_time": 1.4180152000044473,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示该乐队成立于1994年，而非1997年。\"}"
+  },
+  {
+    "id": "55658",
+    "claim": "James VI and I was a major advocate of a single parliament for Scotland and England.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中未提及詹姆斯六世及一世倡导单一议会的内容",
+    "retrieved_evidence": [
+      "James VI and I and religious issues [sentence 0]: James VI and I ( James Stuart ) ( June 19 , 1566 -- March 27 , 1625 ) , King of Scots , King of England , and King of Ireland , faced many complicated religious challenges during his reigns in Scotland and England . James VI and I James VI and I King of Scots List of monarchs of Scotland King of England List of English monarchs King of Ireland King of Ireland Scotland Scotland England England",
+      "Secret correspondence of James VI [sentence 0]: The secret correspondence of James VI of Scotland was communication between the Scottish king and administrators of Elizabeth I of England between May 1601 and the Queen 's death in March 1603 . James VI of Scotland James VI of Scotland Elizabeth I of England Elizabeth I of England",
+      "James VI and I and the English Parliament [sentence 0]: James VI and I ( James Stuart ) ( 19 June 1566 -- 27 March 1625 ) , King of Scots , King of England , and King of Ireland , faced many difficulties with Parliament during his reign in England . James VI and I James I of England King of Scots List of monarchs of Scotland King of England List of English monarchs King of Ireland King of Ireland Parliament Parliament of England",
+      "James VI and I [sentence 0]: James VI and I ( 19 June 1566 -- 27 March 1625 ) was King of Scotland as James VI from 24 July 1567 and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603 until his death . King of Scotland List of Scottish monarchs King of England List of English monarchs Ireland Monarchy of Ireland Scotland Kingdom of Scotland England Kingdom of England union of the Scottish and English crowns Union of the Crowns",
+      "Union of England and Scotland Act 1603 [sentence 1]: I c. 2 ) , full title An Act authorizing certain Commissioners of the realm of England , was an Act of Parliament of the Parliament of England enacted during the reign of King James I . Act of Parliament Act of Parliament Parliament of England Parliament of England King James I James VI and I England England"
+    ],
+    "elapsed_time": 4.045285900007002,
+    "retrieval_time": 0.9879864000249654,
+    "llm_time": 3.0572994999820367,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及詹姆斯六世及一世倡导单一议会的内容\"}"
+  },
+  {
+    "id": "201090",
+    "claim": "Marcus Bentley is a broadcaster.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中未提及Marcus Bentley，无法判断其是否为广播员",
+    "retrieved_evidence": [
+      "Bentley (surname) [sentence 4]: Arthur F. Bentley , American political scientist Arthur F. Bentley Arthur F. Bentley",
+      "Bentley (surname) [sentence 0]: Bentley or Bently is an English surname . English England",
+      "Marcus O'Dair [sentence 0]: Marcus O'Dair is an English writer , musician/manager , broadcaster and lecturer . manager Talent manager",
+      "Marcus Lamb [sentence 0]: Marcus Lamb ( born October 7 , 1957 ) is an American televangelist , minister and Christian broadcaster . televangelist televangelism Christian Christian broadcaster Presenter",
+      "Marcus Westbury [sentence 0]: Marcus Westbury ( born 1974 ) is an Australian urbanist , festival director , TV presenter , writer and broadcaster ."
+    ],
+    "elapsed_time": 1.9359345000120811,
+    "retrieval_time": 0.3933997999993153,
+    "llm_time": 1.5425347000127658,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及Marcus Bentley，无法判断其是否为广播员\"}"
+  },
+  {
+    "id": "129441",
+    "claim": "Saxony is in Ireland.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据表明萨克森是德国的一个地区，不在爱尔兰。",
+    "retrieved_evidence": [
+      "Munster, Lower Saxony [sentence 0]: Munster , also called Munster ( Örtze ) , is a small town in the district of Heidekreis , in Lower Saxony , Germany almost equidistant from Hamburg and Hanover . Munster Munster, Ireland Heidekreis Heidekreis Lower Saxony Lower Saxony Germany Germany Hamburg Hamburg Hanover Hanover",
+      "Anne of Denmark, Electress of Saxony [sentence 4]: Through her marriage with Augustus of Saxony she became Electress of Saxony . Electress of Saxony List of Saxon consorts#Electress of Saxony Augustus of Saxony Augustus of Saxony Electress Prince-elector Saxony Electorate of Saxony",
+      "Anne of Denmark, Electress of Saxony [sentence 5]: She was renowned for her knowledge of plants and the preparation of herbal remedies , and contributed to the development of farming and horticulture in Saxony . Saxony Electorate of Saxony herbal remedies herbal remedies",
+      "Anne of Denmark, Electress of Saxony [sentence 0]: For the Queen Consort of James VI and I , king of Scotland , England and Ireland , see Anne of Denmark Queen Consort Queen Consort James VI and I James VI and I king king Scotland Kingdom of Scotland England Kingdom of England Ireland Kingdom of Ireland Anne of Denmark Anne of Denmark",
+      "Ireland [sentence 0]: Ireland ( [ ˈaɪərlənd ] Éire [ ˈeːɾʲə ] ; Ulster-Scots : Airlann [ - scoˈɑːrlən ] ) is an island in the North Atlantic . Éire Éire Ulster-Scots Ulster Scots dialects island island North Atlantic North Atlantic"
+    ],
+    "elapsed_time": 2.0767434000154026,
+    "retrieval_time": 0.46505410003010184,
+    "llm_time": 1.6116892999853007,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据表明萨克森是德国的一个地区，不在爱尔兰。\"}"
+  },
+  {
+    "id": "107039",
+    "claim": "In the End has baseball in it.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据未提及'In the End'，无法判断其是否包含棒球相关内容。",
+    "retrieved_evidence": [
+      "East End Park (Cincinnati) [sentence 0]: East End Park is a former major league baseball park located in the East End neighborhood of Cincinnati in the United States . Cincinnati Cincinnati major league baseball major league baseball park baseball park East End East End, Cincinnati",
+      "IN [sentence 0]: IN , In or in may refer to :",
+      "West End Park (Houston) [sentence 0]: West End Park was a baseball park in Houston from 1905 to the 1940s . baseball park baseball park Houston Houston",
+      "West Virginia Mountaineers baseball [sentence 4]: As of the end of the 2015 season , the program has appeared in 11 NCAA Tournaments . 2015 season 2015 NCAA Division I baseball season",
+      "East End Park (Cincinnati) [sentence 1]: The ballpark , which is also known to baseball historians as Pendleton Park , was home to the Cincinnati Reds of the American Association ( now more commonly known as the Cincinnati Kelly 's Killers ) during the 1891 baseball season . Cincinnati Cincinnati American Association American Association (19th century)"
+    ],
+    "elapsed_time": 2.6677299000439234,
+    "retrieval_time": 0.9856474000262097,
+    "llm_time": 1.6820825000177138,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及'In the End'，无法判断其是否包含棒球相关内容。\"}"
+  },
+  {
+    "id": "207543",
+    "claim": "Mel B released a song on Virgin Records in 2007.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据未明确提及Mel B在2007年通过Virgin唱片发行单曲",
+    "retrieved_evidence": [
+      "Live over Europe 2007 [sentence 1]: It was released in North America by Atlantic Records on 20 November 2007 , and in Europe on by Virgin Records on 26 November 2007 . Virgin Virgin Records Atlantic Atlantic Records Atlantic Records Atlantic Records Virgin Records Virgin Records",
+      "Virgin Records [sentence 5]: Currently wholly owned by Universal Music Group after its purchase of EMI in 2012 , UMG absorbed Virgin 's British operations , Virgin Records , Ltd. , to create Virgin EMI Records in March 2013 , which in turn absorbed Mercury Records ' UK operations . Virgin EMI Virgin EMI Records Universal Music Group Universal Music Group EMI EMI Virgin EMI Records Virgin EMI Records Mercury Records Mercury Records",
+      "Mel B [sentence 5]: Brown began her solo career when she released `` I Want You Back '' with Missy Elliott on Virgin Records . Virgin Virgin Records I Want You Back I Want You Back (Mel B song) Missy Elliott Missy Elliott Virgin Records Virgin Records",
+      "Hot (Mel B album) [sentence 0]: Hot is the debut album by British pop singer Melanie B , released on 9 October 2000 by Virgin . Melanie B Mel B pop pop music Virgin Virgin Records",
+      "Hot (Mel B album) [sentence 3]: The album had four singles : `` I Want You Back '' , featuring Missy Elliott , `` Tell Me '' , `` Feels So Good '' and `` Lullaby '' . Missy Elliott Missy Elliott I Want You Back I Want You Back (Mel B song) Tell Me Tell Me (Mel B song) Feels So Good Feels So Good (Mel B song) Lullaby Lullaby (Mel B song)"
+    ],
+    "elapsed_time": 3.1853922000154853,
+    "retrieval_time": 0.868477099982556,
+    "llm_time": 2.3169151000329293,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未明确提及Mel B在2007年通过Virgin唱片发行单曲\"}"
+  },
+  {
+    "id": "132134",
+    "claim": "Noah Cyrus is a younger sister of Macy Grey.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中未提及Macy Grey，无法判断Noah Cyrus是否是其妹妹",
+    "retrieved_evidence": [
+      "Stay Together (Noah Cyrus song) [sentence 0]: `` Stay Together '' is a song by American actress and singer Noah Cyrus . Noah Cyrus Noah Cyrus",
+      "Cyrus [sentence 2]: Cyrus is also the name of Cyrus I of Anshan ( ca. 650 BC ) , King of Persia the grandfather of Cyrus the Great ; and Cyrus the Younger ( died 401 BC ) , brother to the Persian King Artaxerxes II of Persia . Cyrus the Great Cyrus the Great Cyrus I of Anshan Cyrus I of Anshan Cyrus the Younger Cyrus the Younger Artaxerxes II of Persia Artaxerxes II of Persia Persian Old Persian",
+      "Noah Cyrus [sentence 4]: She is the youngest daughter of Billy Ray Cyrus and younger sister of Miley Cyrus and Trace Cyrus . Billy Ray Cyrus Billy Ray Cyrus Trace Cyrus Trace Cyrus Miley Cyrus Miley Cyrus",
+      "Noah Cyrus [sentence 0]: Noah Lindsey Cyrus ( born January 8 , 2000 ) is an American actress and singer .",
+      "Cyrus the Younger [sentence 7]: These are the only early sources of information on Cyrus the Younger ."
+    ],
+    "elapsed_time": 2.3052954000304453,
+    "retrieval_time": 0.42007220000959933,
+    "llm_time": 1.885223200020846,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及Macy Grey，无法判断Noah Cyrus是否是其妹妹\"}"
+  },
+  {
+    "id": "128123",
+    "claim": "Mohra is a truck.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据显示Mohra是地名（村庄或火车站），而非卡车。",
+    "retrieved_evidence": [
+      "Mohra Shahwali railway station [sentence 0]: Mohra Shahwali railway station ( [ ) is located in Pakistan . Pakistan Pakistan",
+      "Mohra Gujarn [sentence 4]: Its neighboring villages are Gunja Mehra , Mohra Mando , Faisal Colony and Mohra Mishran .",
+      "Mohra Gujarn [sentence 3]: Mohra Gujran comes under union council Kuri Dolal .",
+      "Mohra Darogha [sentence 0]: Mohra Darogha is a village in Rawat , Rawalpindi , Pakistan . Rawalpindi Rawalpindi Rawat Rawat, Murree Pakistan Pakistan",
+      "Mohra Rajgan [sentence 2]: The population of Mohra Rajgan peoples belong to Gakhar tribe . Gakhar Gakhars"
+    ],
+    "elapsed_time": 2.0462161999894306,
+    "retrieval_time": 0.37739959999453276,
+    "llm_time": 1.6688165999948978,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Mohra是地名（村庄或火车站），而非卡车。\"}"
+  },
+  {
+    "id": "86175",
+    "claim": "Hourglass is performed by a Russian singer-songwriter.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据中Hourglass专辑的表演者分别是美国歌手James Taylor和日本歌手Fayray，均非俄罗斯歌手。",
+    "retrieved_evidence": [
+      "Hourglass (James Taylor album) [sentence 0]: Hourglass is singer-songwriter James Taylor 's fourteenth studio album . James Taylor James Taylor singer-songwriter singer-songwriter",
+      "Hourglass (Fayray album) [sentence 0]: Hourglass is Japanese singer songwriter Fayray 's fifth studio album and first under the R and C label . Fayray Fayray Japanese Japanese people singer songwriter singer songwriter",
+      "Russian Red [sentence 0]: Russian Red is the stage name of Lourdes Hernández , a Spanish indie and folk singer-songwriter . Spanish Spain indie Independent music folk Folk music singer-songwriter singer-songwriter",
+      "Russian [sentence 4]: Rossiyane , Russian language term for all citizens and people of Russia , regardless of ethnicity Russia Russia Rossiyane Rossiyane Russian language Russian language",
+      "Russian [sentence 8]: Russophone , Russian-speaking person ( русскоговорящий , русскоязычный , russkogovoryashchy , russkoyazychny ) Russophone Russophone"
+    ],
+    "elapsed_time": 2.7883119999896735,
+    "retrieval_time": 0.542997499986086,
+    "llm_time": 2.2453145000035875,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据中Hourglass专辑的表演者分别是美国歌手James Taylor和日本歌手Fayray，均非俄罗斯歌手。\"}"
+  },
+  {
+    "id": "31963",
+    "claim": "Shane Black was born in 1961.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据中未提及Shane Black的任何信息",
+    "retrieved_evidence": [
+      "Shane Gibson [sentence 3]: Shane Gibson ( politician ) ( born 1961 ) , Bahamian Member of Parliament",
+      "Shane Love [sentence 0]: ( Ronald ) Shane Love ( born 30 August 1961 ) is an Australian politician .",
+      "Shane Higashi [sentence 2]: Shane Higashi was inducted into the Canadian Black Belt Hall of Fame in 2007 .",
+      "Shane Gibson [sentence 7]: Shane Gibson ( basketball ) ( born 1990 ) , American basketball player",
+      "Shane Higashi [sentence 0]: Shane Yukio Higashi ( born October 14 , 1940 ) is a Canadian born karate instructor and practitioner ."
+    ],
+    "elapsed_time": 3.5673788000131026,
+    "retrieval_time": 1.013166100019589,
+    "llm_time": 2.5542126999935135,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及Shane Black的任何信息\"}"
+  },
+  {
+    "id": "71126",
+    "claim": "A View to a Kill is an action movie.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_with_selector",
+    "reason": "证据提到A View to a Kill是1985年詹姆斯·邦德电影，但未说明是否为动作片",
+    "retrieved_evidence": [
+      "A View to a Kill (video game) [sentence 1]: The first , an action game titled A View to a Kill , was published by Domark . Domark Domark A View to a Kill A View to a Kill action game action game",
+      "A View to a Kill (disambiguation) [sentence 0]: A View to a Kill is a 1985 James Bond film . A View to a Kill A View to a Kill",
+      "A View to a Kill (disambiguation) [sentence 3]: A View to a Kill may also refer to : A View to a Kill A View to a Kill",
+      "A View to a Kill (disambiguation) [sentence 6]: `` A View to a Kill '' ( song ) , the film 's theme song by Duran Duran A View to a Kill A View to a Kill",
+      "A View to a Kill (video game) [sentence 0]: A View to a Kill is the name of two separate computer games released in 1985 based on the James Bond film A View to a Kill . James Bond James Bond film James Bond in film A View to a Kill A View to a Kill"
+    ],
+    "elapsed_time": 2.7284063000115566,
+    "retrieval_time": 0.5423242000397295,
+    "llm_time": 2.186082099971827,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据提到A View to a Kill是1985年詹姆斯·邦德电影，但未说明是否为动作片\"}"
+  },
+  {
+    "id": "73623",
+    "claim": "Papua comprised all of Indonesia.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_with_selector",
+    "reason": "证据表明Papua是印度尼西亚的一个省份，而非整个印度尼西亚。",
+    "retrieved_evidence": [
+      "Indonesia–Papua New Guinea relations [sentence 0]: Indonesia -- Papua New Guinea relations are foreign relations between Indonesia and Papua New Guinea , two bordering countries north of Australia . Indonesia Indonesia Papua New Guinea Papua New Guinea Australia Australia Papua Papua (province)",
+      "Papua [sentence 13]: Territory of Papua and New Guinea ( 1949 -- 1975 ) , an Australian-administered predecessor of Papua New Guinea New Guinea New Guinea Papua New Guinea Papua New Guinea Territory of Papua and New Guinea Territory of Papua and New Guinea Territory of Papua Territory of Papua Papua Western New Guinea",
+      "Papua Indonesia Air System [sentence 0]: Papua Indonesia Air System is a cargo airline based in Biak , Papua , Indonesia . Biak Biak Papua Papua (Indonesian province) airline airline Indonesia Indonesia",
+      "Indonesia–Papua New Guinea relations [sentence 6]: Indonesia is represented in Papua New Guinea with an embassy in Port Moresby and a consulate in Vanimo . Indonesia Indonesia Papua New Guinea Papua New Guinea Papua Papua (province) Port Moresby Port Moresby Vanimo Vanimo",
+      "Papua [sentence 11]: Papua New Guinea , an independent country comprising the eastern half of the island of New Guinea New Guinea New Guinea Papua New Guinea Papua New Guinea Papua Western New Guinea"
+    ],
+    "elapsed_time": 3.464403800026048,
+    "retrieval_time": 0.6285905000404455,
+    "llm_time": 2.8358132999856025,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据表明Papua是印度尼西亚的一个省份，而非整个印度尼西亚。\"}"
+  }
+]

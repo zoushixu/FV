@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "91198",
+    "claim": "Colin Kaepernick became a starting quarterback during the 49ers 63rd season in the National Football League.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及Colin Kaepernick成为首发的具体赛季，无法判断其是否在49人队第63赛季成为首发。",
+    "retrieved_evidence": [
+      "2008 San Francisco 49ers season [sentence 0]: The 2008 San Francisco 49ers season was the franchise 's 63rd season , and 59th in the National Football League . 2008 2008 NFL season San Francisco 49ers San Francisco 49ers National Football League National Football League",
+      "2007 San Francisco 49ers season [sentence 0]: The 2007 San Francisco 49ers season was the franchise 's 62nd season , and 58th in the National Football League . 2007 2007 NFL season San Francisco 49ers San Francisco 49ers National Football League National Football League",
+      "List of National Football League quarterback wins leaders [sentence 0]: In the National Football League ( NFL ) , the quarterback is the only position that is credited with records of wins and losses . National Football League National Football League quarterback quarterback NFL NFL",
+      "2016 San Francisco 49ers season [sentence 11]: The season was notable when Colin Kaepernick sat during the National Anthem in a preseason game against San Diego . Colin Kaepernick Colin Kaepernick",
+      "2016 San Francisco 49ers season [sentence 0]: The 2016 San Francisco 49ers season was the franchise 's 67th season in the National Football League , the 71st overall , the third playing its home games at Levi 's Stadium , and the only season under head coach Chip Kelly . Chip Kelly Chip Kelly National Football League National Football League head coach List of San Francisco 49ers head coaches",
+      "National Football League [sentence 0]: The National Football League ( NFL ) is a professional American football league consisting of 32 teams , divided equally between the National Football Conference ( NFC ) and the American Football Conference ( AFC ) . 32 #Clubs American football American football league Sports league National Football Conference National Football Conference American Football Conference American Football Conference",
+      "National Football League [sentence 6]: The NFL was formed in 1920 as the American Professional Football Association ( APFA ) before renaming itself the National Football League for the 1922 season . 1920 1920 APFA season 1922 season 1922 NFL season"
+    ],
+    "elapsed_time": 8.41169350000564,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及Colin Kaepernick成为首发的具体赛季，无法判断其是否在49人队第63赛季成为首发。\"}"
+  },
+  {
+    "id": "194462",
+    "claim": "Tilda Swinton is a vegan.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及Tilda Swinton是否素食主义者",
+    "retrieved_evidence": [
+      "Tilda [sentence 12]: Tilda Swinton ( born 1960 ) , British actress Tilda Swinton Tilda Swinton",
+      "List of awards and nominations received by Tilda Swinton [sentence 0]: The following is a list of awards and nominations received by actress Tilda Swinton . Tilda Swinton Tilda Swinton",
+      "Swinton (surname) [sentence 0]: Swinton is a surname in both Scotland and England ( see Clan Swinton ) . Clan Swinton Clan Swinton",
+      "Tilda railway station [sentence 2]: It serves Tilda Newra village . Tilda Newra Tilda Newra",
+      "Tilda [sentence 0]: Tilda may refer to :",
+      "Swinton [sentence 0]: Swinton may refer to :",
+      "Tilda [sentence 2]: Tilda , a variant of the female given name Matilda Matilda Matilda (name)"
+    ],
+    "elapsed_time": 2.0755521999672055,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及Tilda Swinton是否素食主义者\"}"
+  },
+  {
+    "id": "137334",
+    "claim": "Fox 2000 Pictures released the film Soul Food.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据[5]明确说明该电影由Fox 2000 Pictures发行。",
+    "retrieved_evidence": [
+      "Soul Food [sentence 7]: Soul Food ( soundtrack ) , the soundtrack to the 1997 film Soul Food",
+      "Soul Food [sentence 5]: Soul Food ( film ) , a 1997 American comedy-drama film",
+      "Soul Food [sentence 0]: Soul food is a type of cuisine . Soul food Soul food",
+      "Romeo and Juliet (1916 Metro Pictures film) [sentence 5]: This film was produced and released in direct competition with another film , Romeo and Juliet produced by William Fox , starring Theda Bara , and released three days later . Romeo and Juliet Romeo and Juliet (1916 Fox film) William Fox William Fox (producer) Theda Bara Theda Bara",
+      "Soul Food (film) [sentence 0]: Soul Food is a 1997 American comedy-drama film produced by Kenneth `` Babyface '' Edmonds , Tracey Edmonds and Robert Teitel and released by Fox 2000 Pictures . Robert Teitel Robert Teitel comedy-drama film comedy-drama film Tracey Edmonds Tracey Edmonds Fox 2000 Pictures Fox 2000 Pictures",
+      "List of Soul Food episodes [sentence 0]: Soul Food is an American television drama series that aired on Showtime from June 28 , 2000 to May 26 , 2004 . Soul Food Soul Food (TV series) Showtime Showtime (TV network)",
+      "Soul Food (film) [sentence 6]: In 2000 , Showtime premiered a one-hour television series based upon the film . Showtime Showtime (TV network) television series based upon the film Soul Food (TV series)"
+    ],
+    "elapsed_time": 3.043061600008514,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[5]明确说明该电影由Fox 2000 Pictures发行。\"}"
+  },
+  {
+    "id": "166626",
+    "claim": "Anne Rice was born in New Jersey.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Anne Rice出生在新奥尔良，而非新泽西。",
+    "retrieved_evidence": [
+      "St. Anne School (Fair Lawn, New Jersey) [sentence 0]: St. Anne School , founded in 1949 , is a private , parochial elementary school , grades pre-Kindergarten through eighth , located in Fair Lawn , New Jersey . Fair Lawn Fair Lawn, New Jersey",
+      "William Clark House (Newark, New Jersey) [sentence 0]: The William Clark House , also known as the North Ward Center , is located in Newark , Essex County , New Jersey , United States . Newark Newark, New Jersey Essex County Essex County, New Jersey New Jersey New Jersey",
+      "St. Anne School (Fair Lawn, New Jersey) [sentence 3]: St. Anne School serves children of any race or ethnic background in the surrounding towns in Bergen County , New Jersey , such as Fair Lawn , Elmwood Park , Saddle Brook , Paterson , and others . Fair Lawn Fair Lawn, New Jersey Elmwood Park Elmwood Park, New Jersey Saddle Brook Saddle Brook, New Jersey Paterson Paterson, New Jersey",
+      "Amwell Township, New Jersey [sentence 3]: The Township was established by royal patent on June 8 , 1708 , from Queen Anne , the first sovereign of the combined kingdom of Great Britain , while the area was part of West Jersey . Township Township (New Jersey) Queen Anne Anne, Queen of Great Britain Great Britain Great Britain West Jersey West Jersey",
+      "Mauch Chunk station (Central Railroad of New Jersey) [sentence 1]: It was designed by Wilson Brothers & Company of Philadelphia , Pennsylvania , and built in 1888 by the Central Railroad of New Jersey . Central Railroad of New Jersey Central Railroad of New Jersey Wilson Brothers & Company Wilson Brothers & Company",
+      "East New Jersey Provincial Council [sentence 0]: The East New Jersey Provincial Council or Governor 's Council was the upper house of the East New Jersey Legislature under proprietary rule until the surrender of the right of government to The Crown , and Queen Anne 's acceptance . upper house upper house East New Jersey Legislature East New Jersey Legislature proprietary rule Proprietary colony The Crown The Crown Queen Anne Anne, Queen of Great Britain",
+      "Anne Rice [sentence 5]: Born in New Orleans , Rice spent much of her early life there before moving to Texas , and later to San Francisco . New Orleans New Orleans San Francisco San Francisco"
+    ],
+    "elapsed_time": 3.552530699991621,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Anne Rice出生在新奥尔良，而非新泽西。\"}"
+  },
+  {
+    "id": "111897",
+    "claim": "Telemundo is a English-language television network.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均指出Telemundo是西班牙语电视网络，而非英语",
+    "retrieved_evidence": [
+      "List of Telemundo affiliates (by U.S. state) [sentence 0]: Telemundo is an American Spanish language broadcast television television network owned by NBCUniversal which was launched in 1984 under the name NetSpan . Telemundo Telemundo American United States Spanish language Spanish language broadcast television terrestrial television television network television network NBCUniversal NBCUniversal",
+      "Noticias Telemundo [sentence 0]: Noticias Telemundo ( [ noˈtisjas teleˈmundo ] , Telemundo News ) is the news division of Telemundo , an American Spanish language broadcast television network that is owned by NBCUniversal Hispanic Enterprises and Content , a subsidiary of the NBCUniversal Television Group division of NBCUniversal . Telemundo Telemundo NBCUniversal NBCUniversal news journalism American United States Spanish language Spanish language broadcast terrestrial television television network television network NBCUniversal Television Group NBCUniversal Television Group",
+      "Telemundo [sentence 0]: Telemundo ( [ teleˈmundo ] ) is an American Spanish-language terrestrial television network owned by Comcast through the NBCUniversal division NBCUniversal Telemundo Enterprises . NBCUniversal NBCUniversal Spanish Spanish language American United States Spanish-language Spanish language terrestrial Terrestrial television television network television network Comcast Comcast",
+      "Telemundo Internacional [sentence 0]: Telemundo Internacional is a Latin American basic cable and satellite television network that is owned by the NBCUniversal Hispanic Enterprises and Content subsidiary of NBCUniversal . Telemundo Telemundo NBCUniversal NBCUniversal basic cable cable television satellite satellite television television network television network",
+      "Noticiero Telemundo [sentence 0]: Noticiero Telemundo ( [ notiˈsjeɾo teleˈmundo ] ; English translation : Telemundo News ) is the flagship daily evening television news program of Noticias Telemundo , the news division of the American Spanish language broadcast television network Telemundo . Spanish Spanish language Noticias Telemundo Noticias Telemundo Telemundo Telemundo television news program news broadcasting#television American United States Spanish language Spanish language broadcast terrestrial television television network television network",
+      "Hispanic Television Network [sentence 0]: Hispanic Television Network ( HTVN ) is a defunct family-oriented television network that was once the third-largest Spanish-language network in the United States , after Univision and Telemundo . United States United States television network television network Univision Univision Telemundo Telemundo Hispanic Hispanic",
+      "List of Telemundo affiliates (table) [sentence 0]: Telemundo is an American broadcast television television network owned by the Telemundo Television Group division of NBCUniversal , which was launched in 1984 as NetSpan . Telemundo Telemundo American United States broadcast television terrestrial television television network television network NBCUniversal NBCUniversal"
+    ],
+    "elapsed_time": 3.6608787000295706,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"所有证据均指出Telemundo是西班牙语电视网络，而非英语\"}"
+  },
+  {
+    "id": "89891",
+    "claim": "Damon Albarn's debut album was released in 2011.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "没有证据提及Damon Albarn首张专辑的发行年份，无法判断是否为2011年。",
+    "retrieved_evidence": [
+      "You and Me (Damon Albarn song) [sentence 0]: `` You and Me '' is a song recorded by English singer-songwriter Damon Albarn for his solo studio album Everyday Robots . Damon Albarn Damon Albarn Everyday Robots Everyday Robots studio album studio album",
+      "Home (Terry Hall album) [sentence 9]: In 1995 the album was re-released with a different picture sleeve and had the inclusion of the track `` Chasing a Rainbow '' co-written by and featuring Damon Albarn . Damon Albarn Damon Albarn",
+      "Damon Albarn discography [sentence 0]: The solo discography of British musician Damon Albarn consists of four collaboration albums , four soundtrack albums , three extended plays and twelve singles . Damon Albarn Damon Albarn",
+      "London Town (Kano album) [sentence 1]: The first single , featuring Craig David , `` This Is the Girl '' , was released on 27 August 2007 , the second being `` Feel Free '' , featuring Damon Albarn . Craig David Craig David This Is the Girl This Is the Girl Damon Albarn Damon Albarn",
+      "13 (Blur album) [sentence 7]: Lyrically , the album is significantly darker and more innovative than Blur 's previous efforts , being heavily inspired by Damon Albarn 's breakup with long-term girlfriend , Justine Frischmann , whose relationship had become increasingly strained over the years . Blur Blur (band) Damon Albarn Damon Albarn Justine Frischmann Justine Frischmann",
+      "Damon Albarn discography [sentence 2]: Most of Albarn 's work is either released by Honest Jon 's Records ( which is run by Albarn ) , Parlophone or EMI Records . Parlophone Parlophone EMI Records EMI Records",
+      "You and Me (Damon Albarn song) [sentence 1]: Albarn & Russell had previously worked on Bobby Womack 's comeback album The Bravest Man in the Universe and on the DRC Music album Kinshasa One Two . Bobby Womack Bobby Womack The Bravest Man in the Universe The Bravest Man in the Universe DRC Music Kinshasa One Two Kinshasa One Two Kinshasa One Two"
+    ],
+    "elapsed_time": 3.2150568999932148,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"没有证据提及Damon Albarn首张专辑的发行年份，无法判断是否为2011年。\"}"
+  },
+  {
+    "id": "181634",
+    "claim": "There is a capital called Mogadishu.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "多条证据显示摩加迪沙是索马里首都",
+    "retrieved_evidence": [
+      "Mogadishu (disambiguation) [sentence 0]: Mogadishu is the largest city in Somalia and the nation 's capital . Mogadishu Mogadishu",
+      "Lido Beach, Mogadishu [sentence 0]: Lido Beach in Mogadishu is a beach in Somalia ` s capital . Mogadishu Mogadishu Somalia Somalia",
+      "Mogadishu (disambiguation) [sentence 12]: Mogadishu University , a non-governmental university in the Somali capital of Mogadishu Mogadishu Mogadishu Mogadishu University Mogadishu University",
+      "Mogadishu Avenue [sentence 5]: The nickname itself comes from Mogadishu , the capital of Somalia . Mogadishu Mogadishu Somalia Somalia",
+      "History of Mogadishu [sentence 0]: Mogadishu ( [ ˌmɒɡəˈdɪʃuː ] Muqdisho popularly حَمَر Xamar ; مقديشو Maqadīshū ; literally `` The Seat of the Shah '' ) is the largest city in Somalia and the nation 's capital . Mogadishu Mogadishu Somalia Somalia capital Capital city",
+      "There [sentence 4]: There ( virtual world )",
+      "There [sentence 0]: There may refer to :"
+    ],
+    "elapsed_time": 3.0069226999767125,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"多条证据显示摩加迪沙是索马里首都\"}"
+  },
+  {
+    "id": "219028",
+    "claim": "Savages was exclusively a German film.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Savages是2012年美国电影，并非德国电影。",
+    "retrieved_evidence": [
+      "Savages (2012 film) [sentence 0]: For the 2007 film , see The Savages Savages Savages (2010 novel) The Savages The Savages (film)",
+      "Savages (2012 film) [sentence 3]: Savages is a 2012 American crime thriller film directed by Oliver Stone . Oliver Stone Oliver Stone Savages Savages (2010 novel) crime Crime film thriller Thriller (genre)",
+      "Classic Incantations-COLON- The German Film Orchestra Babelsberg performs A.R. Rahman [sentence 4]: The concert tour also co-incided with the celebration of the centenary year of studio of German Film Orchestra Babelsberg . German Film Orchestra Babelsberg Deutsches Filmorchester Babelsberg",
+      "The Savages (film) [sentence 3]: The film premiered at the Sundance Film Festival to critical acclaim . Sundance Film Festival Sundance Film Festival",
+      "The Savages (film) [sentence 0]: The Savages is a 2007 American drama film written and directed by Tamara Jenkins . Tamara Jenkins Tamara Jenkins drama film drama film",
+      "Savages [sentence 0]: Savages or The Savages may refer to :",
+      "German [sentence 3]: The German language , mainly spoken in Germany , Austria and Switzerland German language German language Germany Germany"
+    ],
+    "elapsed_time": 3.4901487000170164,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Savages是2012年美国电影，并非德国电影。\"}"
+  },
+  {
+    "id": "194372",
+    "claim": "Happiness in Slavery is a gospel song by Nine Inch Nails.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示该歌曲属于工业摇滚，而非福音音乐。",
+    "retrieved_evidence": [
+      "Only (Nine Inch Nails song) [sentence 0]: `` Only '' is a song by the American artist Nine Inch Nails . Nine Inch Nails Nine Inch Nails",
+      "All the Love in the World (Nine Inch Nails song) [sentence 0]: `` All the Love in the World '' is a song by industrial rock act Nine Inch Nails . Nine Inch Nails Nine Inch Nails industrial rock industrial rock",
+      "Happiness in Slavery [sentence 0]: `` Happiness in Slavery '' is a song by American industrial rock band Nine Inch Nails from their debut extended play ( EP ) , Broken ( 1992 ) . Nine Inch Nails Nine Inch Nails Broken Broken (EP) industrial rock industrial rock",
+      "Only (Nine Inch Nails song) [sentence 6]: The song is regarded as a fan-favorite and has been a staple of Nine Inch Nails live performances for several years , placed by setlist.fm as the artist 's twentieth most played song live . Nine Inch Nails Nine Inch Nails Nine Inch Nails live performances Nine Inch Nails live performances",
+      "Everything (Nine Inch Nails song) [sentence 0]: `` Everything '' is a song by American industrial rock band Nine Inch Nails from their eighth studio album , Hesitation Marks ( 2013 ) . Nine Inch Nails Nine Inch Nails Hesitation Marks Hesitation Marks industrial rock industrial rock",
+      "Discipline (Nine Inch Nails song) [sentence 0]: `` Discipline '' is a song by American industrial rock band Nine Inch Nails from their seventh studio album , The Slip ( 2008 ) . Nine Inch Nails Nine Inch Nails The Slip The Slip (album) industrial rock industrial rock",
+      "Into the Void (Nine Inch Nails song) [sentence 0]: `` Into the Void '' is a song by American industrial rock band Nine Inch Nails from their third studio album , The Fragile ( 1999 ) . Nine Inch Nails Nine Inch Nails The Fragile The Fragile (Nine Inch Nails album) industrial rock industrial rock"
+    ],
+    "elapsed_time": 2.6766902999952435,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示该歌曲属于工业摇滚，而非福音音乐。\"}"
+  },
+  {
+    "id": "108281",
+    "claim": "Andrew Kevin Walker is only Chinese.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "未提及Andrew Kevin Walker此人，无法判断其国籍或血统。",
+    "retrieved_evidence": [
+      "Kevin Walker [sentence 0]: Kevin Walker may refer to :",
+      "Andrew Walker [sentence 0]: Andrew Walker may refer to :",
+      "Chinese [sentence 4]: Chinese people , people of Chinese nationality , or one of several Chinese ethnicities Chinese people Chinese people",
+      "Andrew Walker [sentence 3]: Andrew Walker ( actor ) ( born 1979 ) , Canadian actor and producer",
+      "Chinese [sentence 0]: Chinese can refer to :",
+      "Chinese [sentence 6]: Zhonghua minzu , the supra-ethnic Chinese nationality Zhonghua minzu Zhonghua minzu",
+      "Kevin Walker (Swedish footballer) [sentence 0]: Kevin Edward Bertil Walker ( born 3 August 1989 ) is a Swedish footballer and singer . footballer Association football singer singing"
+    ],
+    "elapsed_time": 3.0582043000031263,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"未提及Andrew Kevin Walker此人，无法判断其国籍或血统。\"}"
+  },
+  {
+    "id": "140846",
+    "claim": "Shooter is about an expert marksman who tries to stop the assassination of the president.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据只提到《Shooter》是电视剧或电影，但未提及情节是否涉及阻止总统刺杀",
+    "retrieved_evidence": [
+      "Sharpshooter [sentence 2]: Along with `` marksman '' and `` expert '' , `` sharpshooter '' is one of the three marksmanship badges awarded by the U.S. Army . marksman marksman marksmanship badges Marksmanship Badge (United States)",
+      "Shooter (TV series) [sentence 0]: Shooter is an American television drama series based on the novel Point of Impact by Stephen Hunter and the 2007 film of the same name . Point of Impact Point of Impact Stephen Hunter Stephen Hunter 2007 film of the same name Shooter (2007 film)",
+      "Shooter [sentence 0]: Shooter is someone who shoots something . shoots Shooting",
+      "Shooter [sentence 3]: Shooter may also refer to :",
+      "Dominic Meier (marksman) [sentence 0]: Dominic Meier is a Swiss practical sport shooter who is 8 time Swiss national champion . Swiss Switzerland practical sport shooter Practical shooting Swiss national champion IPSC Swiss Handgun Championship",
+      "Hans Schultz (sport shooter) [sentence 0]: Hans Christian Schultz ( 23 March 1864 -- 26 June 1937 ) was a Danish sports shooter and founder of the Schultz & Larsen rifle company . sports shooter Shooting sport Schultz & Larsen Schultz & Larsen",
+      "Michael Anti (sport shooter) [sentence 0]: Michael E. `` Mike '' Anti ( born August 2 , 1964 ) is an American sport shooter , a former Major in the U.S. Army , and a marksman in the U.S. Army World Class Athlete Program . American United States sport shooter sport shooting Major Major (United States) U.S. Army United States Army marksman marksman U.S. Army World Class Athlete Program U.S. Army World Class Athlete Program"
+    ],
+    "elapsed_time": 3.9752301999833435,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据只提到《Shooter》是电视剧或电影，但未提及情节是否涉及阻止总统刺杀\"}"
+  },
+  {
+    "id": "110177",
+    "claim": "House is a sitcom.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中未提及名为House的电视剧，无法判断其是否为情景喜剧。",
+    "retrieved_evidence": [
+      "House Rules (1998 TV series) [sentence 0]: House Rules is an American sitcom that aired from March 9 , 1998 to June 8 , 1998 . sitcom sitcom",
+      "Full House (season 1) [sentence 0]: The first season of the sitcom Full House '' originally aired on ABC from September 22 , 1987 to May 6 , 1988 . ABC American Broadcasting Company sitcom sitcom Full House Full House",
+      "Full House (season 7) [sentence 0]: Season seven of the family sitcom Full House originally aired on ABC between September 14 , 1993 and May 17 , 1994 . ABC American Broadcasting Company family sitcom family sitcom Full House Full House",
+      "Bless This House [sentence 3]: Bless This House ( UK TV series ) , a British sitcom",
+      "Bless This House [sentence 7]: Bless This House ( U.S. TV series ) , an American sitcom",
+      "Full House (season 5) [sentence 0]: Season five of the family sitcom Full House '' originally aired between September 17 , 1991 and May 12 , 1992 on ABC . ABC American Broadcasting Company family sitcom Situation comedy Full House Full House",
+      "Full House (season 6) [sentence 0]: Season six of the family sitcom Full House '' originally aired on ABC between September 22 , 1992 and May 18 , 1993 . ABC American Broadcasting Company family sitcom Situation comedy Full House Full House"
+    ],
+    "elapsed_time": 2.9992004000232555,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及名为House的电视剧，无法判断其是否为情景喜剧。\"}"
+  },
+  {
+    "id": "204361",
+    "claim": "The Cretaceous ended.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据提到白垩纪以大规模灭绝结束，表明其已终结。",
+    "retrieved_evidence": [
+      "Cretaceous Research [sentence 1]: The journal focuses on topics dealing with the Cretaceous period and the Cretaceous -- Paleogene boundary . Cretaceous period Cretaceous",
+      "Climate across Cretaceous–Paleogene boundary [sentence 4]: Oxygen isotopes across the K -- T boundary suggest that oceanic temperatures fluctuated in the Late Cretaceous and through the boundary itself . Late Cretaceous Late Cretaceous",
+      "Late Cretaceous [sentence 0]: The Late Cretaceous ( 100.5 -- 66 Ma ) is the younger of two epochs into which the Cretaceous period is divided in the geologic timescale . Ma Year#SI prefix multipliers epochs epoch (geology) Cretaceous Cretaceous period Period (geology) geologic timescale geologic timescale",
+      "Late Cretaceous [sentence 2]: The Cretaceous is named after the white limestone known as chalk which occurs widely in northern France and is seen in the white cliffs of south-eastern England , and which dates from this time . Cretaceous Cretaceous chalk chalk",
+      "Late Cretaceous [sentence 1]: Rock strata from this epoch form the Upper Cretaceous series . Cretaceous Cretaceous series series (stratigraphy)",
+      "Cretaceous Thermal Maximum [sentence 0]: Cretaceous Thermal Maximum , also known as Cretaceous Thermal Optimum , was a period early in the Late Cretaceous notable for its dramatic increase in global temperatures . Cretaceous Cretaceous",
+      "Cretaceous [sentence 8]: The Cretaceous ended with a large mass extinction , the Cretaceous -- Paleogene extinction event , in which many groups , including non-avian dinosaurs , pterosaurs and large marine reptiles died out . Paleogene Paleogene mass extinction mass extinction"
+    ],
+    "elapsed_time": 2.277905000024475,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据提到白垩纪以大规模灭绝结束，表明其已终结。\"}"
+  },
+  {
+    "id": "54168",
+    "claim": "Murda Beatz's real name is Marshall Mathers.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据均提及Marshall Mathers为Eminem的本名，并未涉及Murda Beatz的相关信息",
+    "retrieved_evidence": [
+      "Marshall Mathers (disambiguation) [sentence 0]: Marshall Mathers is the real name of American rapper Eminem . Eminem Eminem",
+      "Marshall Mathers (disambiguation) [sentence 9]: The Marshall Mathers LP 2 , Eminem 's 2013 album Eminem Eminem The Marshall Mathers LP The Marshall Mathers LP The Marshall Mathers LP 2 The Marshall Mathers LP 2",
+      "Marshall Mathers (disambiguation) [sentence 5]: The Marshall Mathers LP , Eminem 's 2000 album Eminem Eminem The Marshall Mathers LP The Marshall Mathers LP",
+      "The Marshall Mathers LP 2 [sentence 2]: It serves as a sequel to The Marshall Mathers LP ( 2000 ) . The Marshall Mathers LP The Marshall Mathers LP",
+      "The Marshall Mathers LP 2 [sentence 0]: The Marshall Mathers LP 2 is the eighth studio album by American rapper Eminem . Eminem Eminem studio album studio album The Marshall Mathers LP The Marshall Mathers LP",
+      "Mathers [sentence 15]: Marshall Bruce Mathers III ( born 1972 ) , better known by his stage-name `` Eminem '' , American rapper , actor , producer , artist and writer Marshall Bruce Mathers III Eminem",
+      "The Marshall Mathers LP 2 [sentence 4]: The Marshall Mathers LP 2 features guest appearances from singers Skylar Grey , Rihanna , Nate Ruess , and rapper Kendrick Lamar . The Marshall Mathers LP The Marshall Mathers LP Skylar Grey Skylar Grey Rihanna Rihanna Nate Ruess Nate Ruess Kendrick Lamar Kendrick Lamar"
+    ],
+    "elapsed_time": 3.178230000019539,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据均提及Marshall Mathers为Eminem的本名，并未涉及Murda Beatz的相关信息\"}"
+  },
+  {
+    "id": "105095",
+    "claim": "Nicholas Brody is a character on Homeland.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据直接表明Nicholas Brody是《国土安全》中的虚构角色。",
+    "retrieved_evidence": [
+      "Crossfire (Homeland) [sentence 4]: Brody is personally contacted by Abu Nazir . Brody Nicholas Brody",
+      "The Weekend (Homeland) [sentence 6]: Homeland centers around Carrie Mathison ( Danes ) , a CIA agent who is convinced that Nicholas Brody ( Lewis ) , a recently rescued American Marine , has been turned by al-Qaeda . Homeland Homeland (TV series) Carrie Mathison Carrie Mathison Nicholas Brody Nicholas Brody al-Qaeda al-Qaeda",
+      "List of awards and nominations received by Homeland [sentence 1]: The series stars Claire Danes as Carrie Mathison , a Central Intelligence Agency officer and Damian Lewis as Nicholas Brody , a U.S. Marine . Claire Danes Claire Danes Carrie Mathison Carrie Mathison Central Intelligence Agency Central Intelligence Agency Damian Lewis Damian Lewis Nicholas Brody Nicholas Brody",
+      "List of Homeland episodes [sentence 1]: The series stars Claire Danes as Carrie Mathison , a CIA operations officer who believes that an American prisoner of war , Nicholas Brody ( Damian Lewis ) was turned by the enemy , and now poses a significant risk to national security . Claire Danes Claire Danes Carrie Mathison Carrie Mathison Nicholas Brody Nicholas Brody Damian Lewis Damian Lewis",
+      "Grace (Homeland) [sentence 5]: Carrie continues to spy on Brody and gets a new lead on Abu Nazir 's activity . Abu Nazir List of Homeland characters#Abu Nazir Carrie Carrie Mathison",
+      "Homeland (TV series) [sentence 3]: The series stars Claire Danes as Carrie Mathison , a Central Intelligence Agency officer with bipolar disorder , and Damian Lewis as Nicholas Brody , a U.S. Marine Corps Scout Sniper . Claire Danes Claire Danes Damian Lewis Damian Lewis Carrie Mathison Carrie Mathison Central Intelligence Agency Central Intelligence Agency bipolar disorder bipolar disorder Nicholas Brody Nicholas Brody U.S. Marine Corps Scout Sniper United States Marine Corps Scout Sniper",
+      "Nicholas Brody [sentence 1]: Nicholas `` Nick '' Brody , played by actor Damian Lewis , is a fictional character on the American television series Homeland on Showtime , created by Alex Gansa and Howard Gordon . Homeland Homeland (TV series) Alex Gansa Alex Gansa Howard Gordon Howard Gordon Damian Lewis Damian Lewis fictional character fictional character Showtime Showtime (TV network)"
+    ],
+    "elapsed_time": 2.870775999967009,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据直接表明Nicholas Brody是《国土安全》中的虚构角色。\"}"
+  },
+  {
+    "id": "18708",
+    "claim": "Charles Manson has been proven innocent of all crimes.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据指出查尔斯·曼森是罪犯和已被定罪的谋杀共谋者，无证据显示他被证明无罪。",
+    "retrieved_evidence": [
+      "Charles Manson Superstar [sentence 0]: Charles Manson Superstar is a documentary film about Charles Manson , directed by Nikolas Schreck in 1989 . Nikolas Schreck Nikolas Schreck Charles Manson Charles Manson 1989 1989 in film documentary film documentary film",
+      "Charles Manson discography [sentence 0]: Several recordings by Charles Manson and members of his `` Family '' have been released since Manson was indicted in late 1969 for the Tate-LaBianca murders . Charles Manson Charles Manson Tate-LaBianca murders Charles Manson#Tate murders",
+      "Guilty Until Proven Innocent [sentence 2]: The song 's title flips the legal declaration `` innocent until proven guilty '' and its lyrics follow suit . innocent until proven guilty presumption of innocence",
+      "Live at San Quentin (Charles Manson album) [sentence 0]: Live at San Quentin is a bootleg album by American folk musician and convicted murder-conspirator Charles Manson , and was released on Grey Matter Records , in 1993 . Charles Manson Charles Manson bootleg album bootleg album folk folk music",
+      "Charles Manson [sentence 0]: Charles Milles Manson ( born Charles Milles Maddox , November 12 , 1934 ) is an American criminal and former cult leader who led what became known as the Manson Family , a quasi-commune that arose in California in the late 1960s . Manson Family Manson Family commune commune",
+      "Charles Manson [sentence 1]: Manson 's followers committed a series of nine murders at four locations in July and August of 1969 .",
+      "Live at San Quentin (Charles Manson album) [sentence 3]: All of the material on Live at San Quentin was distributed earlier on the rare cassette White Rasta ."
+    ],
+    "elapsed_time": 3.9517659000121057,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据指出查尔斯·曼森是罪犯和已被定罪的谋杀共谋者，无证据显示他被证明无罪。\"}"
+  },
+  {
+    "id": "90809",
+    "claim": "Sean Penn is only ever a stage actor.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据表明Sean Penn是电影演员、导演等，不限于舞台演员",
+    "retrieved_evidence": [
+      "Sean Mahon [sentence 0]: Sean Mahon is a stage and screen actor .",
+      "Dylan Penn [sentence 1]: She is the daughter of Sean Penn and Robin Wright . Sean Penn Sean Penn Robin Wright Robin Wright",
+      "Sean Palmer [sentence 0]: Sean Gregory Palmer is an actor , singer , and dancer of both stage and screen .",
+      "Sean Penn [sentence 0]: Sean Justin Penn ( born August 17 , 1960 ) is an American actor , filmmaker , and political activist .",
+      "Michael Penn [sentence 1]: He is the eldest son of actor/director Leo Penn and actress Eileen Ryan and the brother of actors Sean Penn and Chris Penn. . Leo Penn Leo Penn Eileen Ryan Eileen Ryan Sean Penn Sean Penn Chris Penn Chris Penn",
+      "Leo Penn [sentence 0]: Leo Z. Penn ( August 27 , 1921 -- September 5 , 1998 ) was an American actor and director and the father of musician Michael Penn and actors Sean Penn and Chris Penn. . American American nationality law Michael Penn Michael Penn Sean Penn Sean Penn Chris Penn Chris Penn director Television director",
+      "Sean Foley (director) [sentence 0]: Sean Foley ( born 21 November 1964 ) is a British director , writer , comedian and actor ."
+    ],
+    "elapsed_time": 2.443691199994646,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据表明Sean Penn是电影演员、导演等，不限于舞台演员\"}"
+  },
+  {
+    "id": "167997",
+    "claim": "Don Bradman retired from soccer.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据只提及Don Bradman是板球运动员，没有任何关于他从事足球运动的信息。",
+    "retrieved_evidence": [
+      "Controversies involving Don Bradman [sentence 0]: During his career , there were many controversies involving Australian cricketer Don Bradman . Don Bradman Don Bradman",
+      "Don Bradman in popular culture [sentence 0]: The appearances of former Australian cricketer Don Bradman in popular culture are many and varied . Don Bradman Don Bradman",
+      "Don Bradman Cricket 14 [sentence 3]: Its sequel Don Bradman Cricket 17 was released on 16 December 2016 . Don Bradman Cricket 17 Don Bradman Cricket 17",
+      "Don Bradman Cricket 17 [sentence 1]: It is the sequel to Don Bradman Cricket 14 and was released on 16 December 2016 for PlayStation 4 , Xbox One , and on 16 January for Microsoft Windows . Microsoft Windows Microsoft Windows PlayStation 4 PlayStation 4 Xbox One Xbox One Don Bradman Cricket 14 Don Bradman Cricket 14",
+      "Don Bradman's batting technique [sentence 0]: Don Bradman 's batting technique has been the subject of curiosity and analysis from students of cricket since the time he first came to prominence as a batsman in Australia during the 1920s . Don Bradman Don Bradman cricket cricket batsman batsman Australia Australia",
+      "List of international cricket centuries by Don Bradman [sentence 0]: Australian cricketer Sir Don Bradman , often called the greatest batsman of all time , scored twenty-nine Test cricket centuries during his international career which lasted from 1928 to 1948 . Australian Australian cricket team Don Bradman Don Bradman batsman Batting (cricket) Test cricket Test cricket centuries Century (cricket)",
+      "Don Bradman with the Australian cricket team in England in 1948 [sentence 0]: Don Bradman toured England in 1948 with an Australian cricket team that went undefeated in their 34 tour matches , including the five Ashes Tests . Tests Test cricket Don Bradman Don Bradman toured England in 1948 Australian cricket team in England in 1948 Australian cricket team Australian cricket team 34 tour matches Australian cricket team in England in 1948 Ashes Tests 1948 Ashes series"
+    ],
+    "elapsed_time": 2.545588199980557,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据只提及Don Bradman是板球运动员，没有任何关于他从事足球运动的信息。\"}"
+  },
+  {
+    "id": "150773",
+    "claim": "L.A. Reid has served as the CEO of Arista Records for four years.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中未提及L.A. Reid与Arista Records的关系或任职情况",
+    "retrieved_evidence": [
+      "The Arista Years (Grateful Dead album) [sentence 4]: A media outlet sampler , Selections from the Arista Years , was released by Arista in January 1997 . Arista Arista Records Selections from the Arista Years Selections from the Arista Years",
+      "L.A. Reid [sentence 3]: Reid was also the founder and CEO of Hitco Music Publishing and the co-founder of LaFace Records . LaFace LaFace Records LaFace Records LaFace Records",
+      "List of Arista Records artists [sentence 0]: This is a list of artists who record or have recorded for Arista Records . Arista Records Arista Records",
+      "The Arista Years (Grateful Dead album) [sentence 0]: The Arista Years is a compilation album that chronicles the Grateful Dead 's studio and live albums during their time with Arista Records . Grateful Dead Grateful Dead Arista Arista Records compilation album compilation album studio studio album Arista Records Arista Records",
+      "Selections from the Arista Years [sentence 0]: Selections from the Arista Years is a compilation album that chronicles the Grateful Dead 's studio and live albums during their time with Arista Records . Grateful Dead Grateful Dead Arista Arista Records compilation album compilation album studio studio album Arista Records Arista Records",
+      "Selections from the Arista Years [sentence 1]: This is a one-CD sampler sent to radio stations , record stores , and print media outlets by Arista to promote The Arista Years , which had come out several months earlier . Arista Arista Records The Arista Years The Arista Years CD Compact disc sampler Sampler (record)",
+      "List of Arista Records artists [sentence 2]: Listed in parentheses are names of affiliated labels for which the artist recorded for Arista in conjunction with ."
+    ],
+    "elapsed_time": 3.824795299966354,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及L.A. Reid与Arista Records的关系或任职情况\"}"
+  },
+  {
+    "id": "204443",
+    "claim": "Brad Wilk helped co-found Rage in 1962.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "乐队成立于1991年，Brad Wilk出生于1968年，1962年他尚未出生。",
+    "retrieved_evidence": [
+      "Rage Against the Machine (demo album) [sentence 4]: The 12-track tape was recorded at Sunbirth Studio in Los Angeles , California after drummer Brad Wilk joined the band , but before they had played their first live show . Los Angeles Los Angeles California California Brad Wilk Brad Wilk",
+      "Political views and activism of Rage Against the Machine [sentence 1]: The band 's line-up consists of vocalist Zack de la Rocha , bassist and backing vocalist Tim Commerford , guitarist Tom Morello and drummer Brad Wilk . Zack de la Rocha Zack de la Rocha Tim Commerford Tim Commerford Tom Morello Tom Morello Brad Wilk Brad Wilk",
+      "List of songs recorded by Rage Against the Machine [sentence 1]: Formed in 1991 , the group consists of vocalist Zack de la Rocha , guitarist Tom Morello , bassist Tim Commerford and drummer Brad Wilk . Zack de la Rocha Zack de la Rocha Tom Morello Tom Morello Tim Commerford Tim Commerford Brad Wilk Brad Wilk",
+      "Rage Against the Machine [sentence 1]: Formed in 1991 , the group consists of rapper and vocalist Zack de la Rocha , bassist and backing vocalist Tim Commerford , guitarist Tom Morello , and drummer Brad Wilk . Tim Commerford Tim Commerford Zack de la Rocha Zack de la Rocha Brad Wilk Brad Wilk Tom Morello Tom Morello",
+      "They Rage On [sentence 0]: `` They Rage On '' is a song co-written and recorded by American country music singer Dan Seals . Dan Seals Dan Seals Rage On Rage On",
+      "Brad Wilk [sentence 0]: Bradley J. `` Brad '' Wilk ( born September 5 , 1968 ) is a musician , actor , and activist from the United States .",
+      "Rage [sentence 0]: Rage may refer to :"
+    ],
+    "elapsed_time": 4.204358500021044,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"乐队成立于1991年，Brad Wilk出生于1968年，1962年他尚未出生。\"}"
+  },
+  {
+    "id": "192714",
+    "claim": "CBS is the network that aired The Millers.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据[1]明确指出CBS播出并取消了The Millers。",
+    "retrieved_evidence": [
+      "The Millers [sentence 4]: CBS announced the cancellation of The Millers on November 14 , 2014 , four episodes into the show 's second season . CBS CBS",
+      "Children's programming on CBS [sentence 1]: This article outlines the history of children 's television programming on CBS including the various blocks and notable programs that have aired throughout the television network 's history . CBS CBS",
+      "NFL on CBS [sentence 2]: Since 2014 , CBS has also broadcast Thursday Night Football games during the first half of the NFL season , through a production partnership with the NFL Network . CBS CBS Thursday Night Football Thursday Night Football 2014 2014 NFL season NFL Network NFL Network",
+      "CBS Block Party [sentence 0]: CBS Block Party was a programming block that aired on the CBS television network during the 1997-1998 television season . CBS CBS 1997-1998 television season 1997&ndash;98 United States network television schedule",
+      "Arena Football on CBS [sentence 2]: When CBS aired ArenaBowl XXVI , it marked the first time since 2008 that the league 's finale aired on network television . CBS CBS ArenaBowl XXVI ArenaBowl XXVI 2008 2008 Arena Football League season",
+      "CBS [sentence 4]: CBS is sometimes referred to as the `` Eye Network '' , in reference to the company 's iconic logo , in use since 1951 .",
+      "NFL on CBS [sentence 0]: The NFL on CBS is the branding used for broadcasts of National Football League ( NFL ) games that are produced by CBS Sports , the sports division of the CBS television network in the United States . National Football League National Football League CBS Sports CBS Sports CBS CBS"
+    ],
+    "elapsed_time": 2.858925900014583,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[1]明确指出CBS播出并取消了The Millers。\"}"
+  },
+  {
+    "id": "71182",
+    "claim": "Annette Badland was in the 2015 NBA Finals.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中未提到Annette Badland此人",
+    "retrieved_evidence": [
+      "2017 NBA Finals [sentence 2]: The Cavaliers seek to repeat as champions after winning the championship in 2016 , while the Warriors won the first meeting in 2015 . Cavaliers 2016–17 Cleveland Cavaliers season Warriors 2016–17 Golden State Warriors season 2016 2016 NBA Finals 2015 2015 NBA Finals",
+      "NBA Finals television ratings [sentence 15]: The 2015 NBA Finals between the Golden State Warriors and Cleveland Cavaliers was the highest rated NBA Final series on ABC averaging an 11.6 rating / 21 share and 19.94 million viewers . NBA Finals NBA Finals Cleveland Cavaliers 2015–16 Cleveland Cavaliers season ABC NBA on ABC 2015 NBA Finals 2015 NBA Finals Golden State Warriors 2015–16 Golden State Warriors season",
+      "2015 NBA Finals [sentence 0]: The 2015 NBA Finals was the championship series of the 2014 -- 15 season of the National Basketball Association ( NBA ) and the conclusion of the season 's playoffs . championship series NBA Finals National Basketball Association National Basketball Association",
+      "2016 NBA Finals [sentence 0]: The 2016 NBA Finals was the championship series of the National Basketball Association ( NBA ) 2015 -- 16 season and conclusion of the 2016 playoffs . championship series NBA Finals National Basketball Association National Basketball Association 2016 playoffs 2016 NBA Playoffs",
+      "2016 NBA Finals [sentence 1]: The Eastern Conference champion Cleveland Cavaliers defeated the Western Conference champion Golden State Warriors 4 -- 3 in a rematch of the 2015 NBA Finals . Cleveland Cavaliers 2015–16 Cleveland Cavaliers season Golden State Warriors 2015–16 Golden State Warriors season Cleveland Cleveland Golden State Golden State Warriors Cavaliers 2015–16 Cleveland Cavaliers season Warriors 2015–16 Golden State Warriors season Eastern Conference Eastern Conference (NBA) Western Conference Western Conference (NBA) 2015 NBA Finals 2015 NBA Finals",
+      "NBA Finals [sentence 0]: The NBA Finals is the seasonal championship series of the National Basketball Association ( NBA ) . National Basketball Association National Basketball Association",
+      "NBA Finals television ratings [sentence 4]: The lowest rated and least watched NBA Final series was 2007 NBA Finals between the San Antonio Spurs and Cleveland Cavaliers ; the series averaged a 6.2 rating / 11 share and 9.29 million viewers on ABC . NBA Finals NBA Finals 2007 NBA Finals 2007 NBA Finals San Antonio Spurs 2006–07 San Antonio Spurs season Cleveland Cavaliers 2015–16 Cleveland Cavaliers season ABC NBA on ABC"
+    ],
+    "elapsed_time": 2.127341100014746,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提到Annette Badland此人\"}"
+  },
+  {
+    "id": "159706",
+    "claim": "Edgar Wright is a person.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据表明Edgar Wright是一名导演、编剧等，属于人类。",
+    "retrieved_evidence": [
+      "Edgar Wright [sentence 0]: Edgar Howard Wright ( born 18 April 1974 ) is an English director , screenwriter , producer , and actor .",
+      "Wright [sentence 0]: Wright is an occupational surname originating in England . occupational surname occupational surname",
+      "Gunner Wright [sentence 3]: He appeared in director Clint Eastwood 's J. Edgar film . J. Edgar J. Edgar Clint Eastwood Clint Eastwood",
+      "Edgar Tafel [sentence 0]: Edgar A. Tafel ( March 12 , 1912 -- January 18 , 2011 ) was an American architect , best known as a disciple of Frank Lloyd Wright . American United States architect architect Frank Lloyd Wright Frank Lloyd Wright",
+      "Wright [sentence 2]: Later it became any occupational worker ( for example , a shipwright is a person who builds ships ) , and is used as a British family name . shipwright shipwright family name family name",
+      "Al Wright (second baseman) [sentence 0]: Albert Edgar ( Al ) Wright ( November 11 , 1912 -- November 13 , 1998 ) , nicknamed `` A-1 '' , was a professional baseball player . professional baseball professional baseball",
+      "Edgar Wright [sentence 7]: Wright and Cornish co-wrote the screenplay for the Marvel Studios film Ant-Man , which Wright was intended to direct before departing the project . Ant-Man Ant-Man (film)"
+    ],
+    "elapsed_time": 2.617582700040657,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据表明Edgar Wright是一名导演、编剧等，属于人类。\"}"
+  },
+  {
+    "id": "107786",
+    "claim": "Ann Richards was professionally involved in politics.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Ann Richards是美国政治家及前德克萨斯州州长。",
+    "retrieved_evidence": [
+      "Ann Richards (disambiguation) [sentence 0]: Ann Richards ( 1933 -- 2006 ) was an American politician and the 45th Governor of Texas . Ann Richards Ann Richards",
+      "Ann Richards (disambiguation) [sentence 3]: Ann Richards may also refer to : Ann Richards Ann Richards",
+      "Ann Richards (disambiguation) [sentence 6]: Ann Richards ( actress ) ( 1917 -- 2006 ) , Australian actress Ann Richards Ann Richards",
+      "Ann Richards School for Young Women Leaders [sentence 0]: The Ann Richards School for Young Women Leaders is an all-girls public school for intellectually gifted students in grades 6 -- 12 located in Austin , Texas . 6 Sixth Grade 12 Twelfth Grade Ann Richards Ann Richards",
+      "Ann Richards School for Young Women Leaders [sentence 1]: The school is named for former Texas governor Ann Richards and is part of the Austin Independent School District . Austin Independent School District Austin Independent School District Texas governor Texas governor Ann Richards Ann Richards",
+      "Ann Richards (singer) [sentence 3]: She was born Margaret Ann Borden on October 1 , 1935 in San Diego , California .",
+      "Ann Richards (singer) [sentence 4]: Richards began taking singing lessons at ten and was self-taught on the piano ."
+    ],
+    "elapsed_time": 3.218196399975568,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据显示Ann Richards是美国政治家及前德克萨斯州州长。\"}"
+  },
+  {
+    "id": "166846",
+    "claim": "Drake Bell put out an EP.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据7显示Drake Bell已发行一张EP。",
+    "retrieved_evidence": [
+      "Drake Bell In Concert [sentence 0]: Drake Bell In Concert is a video album by American singer-songwriter Drake Bell . Drake Bell Drake Bell video album Video",
+      "List of songs recorded by Drake Bell [sentence 0]: Below are a list of songs by singer-songwriter Drake Bell . Drake Bell Drake Bell",
+      "I Know (Drake Bell song) [sentence 0]: `` I Know '' is a song by pop rock musician Drake Bell and is the first single off his second album , It 's Only Time . Drake Bell Drake Bell pop rock pop rock",
+      "Drake Bell [sentence 3]: Jared Drake Bell ( born June 27 , 1986 ) is an American actor , voice actor , and musician . Drake Drake (musician)",
+      "Exis (EP) [sentence 3]: The EP 's sole guest appearance comes from Canadian rapper and label-mate Drake . Drake Drake (musician)",
+      "The Bell Witch (EP) [sentence 0]: The Bell Witch is a short , promotional EP released by Mercyful Fate to herald the band 's reunion album . Mercyful Fate Mercyful Fate EP Extended play album album Bell Witch Bell Witch",
+      "Drake Bell discography [sentence 0]: American singer-songwriter Drake Bell has released three studio albums , one extended play , one video album , seven singles ( including one as a featured artist ) , five promotional singles , fourteen music videos and other album appearances . Drake Bell Drake Bell extended play extended play video album video album"
+    ],
+    "elapsed_time": 2.276116299966816,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据7显示Drake Bell已发行一张EP。\"}"
+  },
+  {
+    "id": "140764",
+    "claim": "Janet Leigh was incapable of writing.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Janet Leigh是作家，具有写作能力。",
+    "retrieved_evidence": [
+      "Janet Lee (disambiguation) [sentence 10]: Janet Leigh ( 1927 -- 2004 ) , American actress Janet Leigh Janet Leigh",
+      "Janet Lee (disambiguation) [sentence 3]: Janet Lee may also refer to : Janet Lee Janet Lee",
+      "Janet Lee (disambiguation) [sentence 0]: Janet Lee ( born 1976 ) is a Taiwanese-American tennis player . Janet Lee Janet Lee",
+      "Janet Fitch [sentence 9]: Janet Fitch is a faculty member in the Master of Professional Writing Program at the University of Southern California , where she teaches fiction . Master of Professional Writing Program Master of Professional Writing Program University of Southern California University of Southern California",
+      "Janet Leigh [sentence 0]: Janet Leigh ( born Jeanette Helen Morrison ; July 6 , 1927 -- October 3 , 2004 ) was an American actress , singer , dancer and author .",
+      "Janet Asimov [sentence 3]: Born Janet Opal Jeppson , she started writing children 's science fiction under the name J O Jeppson in the 1970s .",
+      "Stephen Leigh [sentence 2]: He has published speculative fiction as Stephen Leigh , as S. L. Farrell , and once as Matthew Farrell ."
+    ],
+    "elapsed_time": 2.808146300027147,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Janet Leigh是作家，具有写作能力。\"}"
+  },
+  {
+    "id": "197381",
+    "claim": "Simón Bolívar is only known as Simón Bolívar.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及Simón Bolívar，无法判断其是否仅以该名字闻名。",
+    "retrieved_evidence": [
+      "Bol [sentence 0]: Bol or BOL may refer to :",
+      "Sim [sentence 0]: Sim or SIM may refer to :",
+      "Gerrit Bol [sentence 1]: He is known for introducing Bol loops in 1937 , and Bol 's conjecture on sextactic points .",
+      "Cornelis Bol [sentence 1]: He is sometimes known as `` Cornelis Bol IV '' to differentiate him from other artists of the same name including Cornelis Bol I , more generally known as `` Cornelis Boel '' . Cornelis Bol I Cornelis Boel",
+      "Sim Var [sentence 0]: Sim Var ( ស ម វ 2 February 190612 October 1989 ) was a Cambodian politician . politician politician",
+      "Bol loop [sentence 19]: A loop is both left Bol and right Bol if and only if it is a Moufang loop . loop loop (algebra) Moufang loop Moufang loop",
+      "Sim Var [sentence 4]: Sim Var was Cambodia 's Ambassador to Japan during the 1970s . Japan Japan Cambodia Cambodia"
+    ],
+    "elapsed_time": 3.430035500030499,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及Simón Bolívar，无法判断其是否仅以该名字闻名。\"}"
+  },
+  {
+    "id": "187000",
+    "claim": "Bermuda Triangle is in the western part of the Himalayas.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示百慕大三角位于北大西洋西部，而非喜马拉雅山脉",
+    "retrieved_evidence": [
+      "Bermuda Triangle (disambiguation) [sentence 0]: The Bermuda Triangle is a region in the western part of the North Atlantic Ocean where a number of aircraft and surface vessels allegedly disappeared mysteriously . Bermuda Triangle Bermuda Triangle",
+      "The Bermuda Triangle (book) [sentence 5]: One of those theories states that the Bermuda Triangle was actually a by-product of the destruction of Atlantis . Bermuda Triangle Bermuda Triangle",
+      "List of Bermuda Triangle incidents [sentence 0]: This is a list of incidents attributed in popular culture to the Bermuda Triangle . Bermuda Triangle Bermuda Triangle",
+      "The Bermuda Triangle (book) [sentence 0]: The Bermuda Triangle is a best-selling 1974 book by Charles Berlitz which popularized the belief of the Bermuda Triangle as an area of ocean prone to disappearing ships and airplanes . Charles Berlitz Charles Berlitz Bermuda Triangle Bermuda Triangle",
+      "The Bermuda Triangle (film) [sentence 0]: The Bermuda Triangle ( El Triángulo diabólico de las Bermudas , Il triangolo delle Bermude , also known as The Secrets of the Bermuda Triangle and Devil 's Triangle of Bermuda ) is a 1978 Mexican-Italian sci-fi film written and directed by René Cardona Jr. . The Bermuda Triangle The Bermuda Triangle (book) sci-fi film sci-fi film",
+      "The Bermuda Triangle (book) [sentence 8]: The book was the subject of criticism in Larry Kusche 's 1975 work The Bermuda Triangle Mystery -- Solved , in which Kusche cites errors in the reports of missing ships and has also said `` If Berlitz were to report that a boat were red , the chance of it being some other color is almost a certainty . '' Bermuda Triangle Bermuda Triangle Larry Kusche Larry Kusche",
+      "Bermuda Triangle [sentence 2]: The vicinity of the Bermuda Triangle is one of the most heavily traveled shipping lanes in the world , with ships frequently crossing through it for ports in the Americas , Europe , and the Caribbean islands . ships Surface ship Europe Europe"
+    ],
+    "elapsed_time": 3.0571950000012293,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示百慕大三角位于北大西洋西部，而非喜马拉雅山脉\"}"
+  },
+  {
+    "id": "32266",
+    "claim": "Colin Kaepernick became a starter during the 49ers 63rd season in the Republican Party.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "Kaepernick在2012赛季成为首发，而49人队第63赛季是2008年，且共和党与该事件无关。",
+    "retrieved_evidence": [
+      "2016 San Francisco 49ers season [sentence 11]: The season was notable when Colin Kaepernick sat during the National Anthem in a preseason game against San Diego . Colin Kaepernick Colin Kaepernick",
+      "Republican Party presidential debates [sentence 0]: Since 1980 , the Republican Party of the United States has held debates between candidates for the Republican nomination in presidential elections during the primary election season . Republican Party Republican Party (United States)",
+      "2008 San Francisco 49ers season [sentence 0]: The 2008 San Francisco 49ers season was the franchise 's 63rd season , and 59th in the National Football League . 2008 2008 NFL season San Francisco 49ers San Francisco 49ers National Football League National Football League",
+      "2006 San Francisco 49ers season [sentence 2]: The 49ers celebrated their 60th anniversary during the 2006 season , because , although it was their 61st season , the 2006 calendar year marked the 60th anniversary of the franchise 's founding in 1946 . 2006 2006 NFL season",
+      "2013 San Francisco 49ers season [sentence 4]: The 49ers entered the season as the defending NFC champions , qualified for the playoffs as the fifth seed Wild Card , and hoped to win a sixth Super Bowl title , after falling just short during the previous season . Wild Card 2013–14 NFL playoffs season List of San Francisco 49ers seasons NFC National Football Conference Super Bowl Super Bowl the previous season 2012 San Francisco 49ers season",
+      "Colin Kaepernick [sentence 5]: Kaepernick began his professional career as a backup to Alex Smith , but became the 49ers ' starter in the middle of the 2012 season after Smith suffered a concussion . Alex Smith Alex Smith 2012 season 2012 San Francisco 49ers season concussion concussion",
+      "1978 San Francisco 49ers season [sentence 6]: During the off-season , the 49ers acquired running back O. J. Simpson from Buffalo . running back running back O. J. Simpson O. J. Simpson Buffalo Buffalo Bills"
+    ],
+    "elapsed_time": 6.1460059999953955,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"Kaepernick在2012赛季成为首发，而49人队第63赛季是2008年，且共和党与该事件无关。\"}"
+  },
+  {
+    "id": "196758",
+    "claim": "Marnie was directed by someone who was \"The Master of Nothing\".",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及‘The Master of Nothing’这一称呼，无法判断Marnie的导演是否为此人。",
+    "retrieved_evidence": [
+      "Marnie (disambiguation) [sentence 8]: Marnie ( film ) , an adaptation of the novel directed by Alfred Hitchcock Marnie Marnie",
+      "Marnie (disambiguation) [sentence 10]: the title character in When Marnie Was There , Japanese anime film written and directed by Hiromasa Yonebayashi Marnie Marnie When Marnie Was There When Marnie Was There",
+      "Nothing [sentence 3]: Nothingness is the state of being nothing , the state of nonexistence of anything , or the property of having nothing . nonexistence nonexistence",
+      "Marnie (film) [sentence 0]: Marnie is a 1964 American psychological thriller film directed by Alfred Hitchcock . Alfred Hitchcock Alfred Hitchcock Marnie Marnie psychological thriller film psychological thriller",
+      "Nothing [sentence 0]: Nothing is a concept denoting the absence of something , and is associated with nothingness . something Something (concept)",
+      "Marnie [sentence 0]: Marnie is an English novel first published in 1961 which was written by Winston Graham . Winston Graham Winston Graham",
+      "Money Means Nothing [sentence 1]: The screenplay concerns a butler who comes into some money through an inheritance , and turns the tables on his young master . butler butler inheritance inheritance"
+    ],
+    "elapsed_time": 4.62222139997175,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及‘The Master of Nothing’这一称呼，无法判断Marnie的导演是否为此人。\"}"
+  },
+  {
+    "id": "142454",
+    "claim": "Advertising is a personal message.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "广告信息是非个人的，不针对特定个体，与陈述相反。",
+    "retrieved_evidence": [
+      "Advertising [sentence 3]: It is differentiated from personal selling in that the message is nonpersonal , i.e. , not directed to a particular individual .",
+      "Bluetooth advertising [sentence 4]: Bluetooth advertising is permission based advertising , which means that when a mobile device has received a Bluetooth message , the recipient has the choice to either accept or decline the message . Bluetooth Bluetooth message message",
+      "Shock advertising [sentence 0]: Shock advertising or Shockvertising is a type of advertising that `` deliberately , rather than inadvertently , startles and offends its audience by violating norms for social values and personal ideals '' . advertising advertising",
+      "Bus advertising [sentence 0]: In bus advertising , buses and their related infrastructure is a medium commonly used by advertisers to reach the public with their message . bus bus advertisers advertising",
+      "Advertising [sentence 2]: Advertising is differentiated from public relations in that an advertiser usually pays for and has control over the message .",
+      "Advertising management [sentence 0]: Advertising management is a planned managerial process designed to oversee and control the various advertising activities involved in a program to communicate with a firm 's target market and which is ultimately designed to influence the consumer 's purchase decisions . target market target market",
+      "Advertising postcard [sentence 1]: Postcards are used in advertising as an alternative to or to complement other print advertising such as catalogs , letters , and flyers . advertising advertising catalogs Mail-order catalog letters Letter (message) flyers Flyer (pamphlet)"
+    ],
+    "elapsed_time": 2.3821240000543185,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"广告信息是非个人的，不针对特定个体，与陈述相反。\"}"
+  },
+  {
+    "id": "147411",
+    "claim": "Hot Right Now is mistakenly attributed to DJ Fresh.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据表明DJ Fresh确实有一首名为“Hot Right Now”的歌曲，因此归因并非错误。",
+    "retrieved_evidence": [
+      "So Hot Right Now [sentence 0]: So Hot Right Now may refer to :",
+      "So Hot Right Now [sentence 5]: `` So Hot Right Now '' ( Jade MacRae song )",
+      "DJ Fresh [sentence 8]: DJ Fresh released his third studio album , Nextlevelism '' in October 2012 on Ministry of Sound Recordings , which includes the two number one hit singles `` Louder '' and `` Hot Right Now '' -- the UK 's first dubstep and drum and bass number ones respectively -- `` The Power '' , `` The Feeling '' , `` Gravity '' and `` Gold Dust '' . dubstep dubstep Ministry of Sound Ministry of Sound Nextlevelism Nextlevelism Louder Louder (DJ Fresh song) Hot Right Now Hot Right Now The Power The Power (DJ Fresh song) The Feeling The Feeling (DJ Fresh song) Gravity Gravity (DJ Fresh song) Gold Dust Gold Dust (DJ Fresh song)",
+      "DJ Fresh discography [sentence 0]: The discography of DJ Fresh , an English drum and bass and dubstep producer and DJ , consists of three studio albums and nine singles . DJ Fresh DJ Fresh drum and bass drum and bass dubstep dubstep DJ Disc jockey singles Single (music)",
+      "So Hot Right Now (album) [sentence 0]: So Hot Right Now is the debut album from The Similou . The Similou The Similou",
+      "So Hot Right Now [sentence 3]: So Hot Right Now ( album ) , an album by The Similou , or the title song",
+      "DJ Fresh [sentence 0]: For the American hip hop producer of the same name , see DJ Fresh ( producer )"
+    ],
+    "elapsed_time": 5.484932000050321,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据表明DJ Fresh确实有一首名为“Hot Right Now”的歌曲，因此归因并非错误。\"}"
+  },
+  {
+    "id": "215136",
+    "claim": "Private Lives is a three act play from 1930.",
+    "gold_label": "insufficient",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据[6]明确说明该剧是1930年的三幕喜剧。",
+    "retrieved_evidence": [
+      "Private Lives (disambiguation) [sentence 0]: Private Lives is a 1930 play by Noël Coward Private Lives Private Lives",
+      "Private Lives (disambiguation) [sentence 3]: Private Lives ( film ) , based on the play by Noël Coward Private Lives Private Lives",
+      "Private Lives (disambiguation) [sentence 5]: Private Lives ( House ) , TV episode Private Lives Private Lives",
+      "Private Lives (film) [sentence 0]: Private Lives is a 1931 American Pre-Code comedy film directed by Sidney Franklin . Sidney Franklin Sidney Franklin (director) Pre-Code Pre-Code comedy film comedy film Private Lives Private Lives",
+      "Private Lives (film) [sentence 1]: The screenplay by Hanns Kräly and Richard Schayer is based on the 1930 play Private Lives by Noël Coward . Hanns Kräly Hanns Kräly Richard Schayer Richard Schayer Noël Coward Noël Coward Private Lives Private Lives",
+      "Private Lives [sentence 0]: Private Lives is a 1930 comedy of manners in three acts by Noël Coward . Noël Coward Noël Coward comedy of manners comedy of manners",
+      "Private Lives [sentence 3]: Its second act love scene was nearly censored in Britain as too risqué ."
+    ],
+    "elapsed_time": 3.196787699998822,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[6]明确说明该剧是1930年的三幕喜剧。\"}"
+  },
+  {
+    "id": "227362",
+    "claim": "Giada at Home was only available on DVD.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中未提及Giada at Home的发行格式，无法判断其是否仅限DVD",
+    "retrieved_evidence": [
+      "Giada at Home [sentence 0]: Giada at Home is a television show hosted by Giada De Laurentiis . Giada De Laurentiis Giada De Laurentiis",
+      "List of Only Fools and Horses home video releases [sentence 6]: This is a rough guide to the various cuts made to episodes of Only Fools and Horses released on DVD in the UK . Only Fools and Horses Only Fools and Horses DVD DVD",
+      "DVD [sentence 7]: Blank recordable DVD discs ( DVD-R and DVD+R ) can be recorded once using a DVD recorder and then function as a DVD-ROM . ROM read-only memory DVD-R DVD-R DVD+R DVD+R DVD recorder Optical disc drive",
+      "Home [sentence 3]: Larger groups may live in a nursing home , children 's home , convent or any similar institution . nursing home nursing home convent convent",
+      "List of Only Fools and Horses home video releases [sentence 0]: Only Fools and Horses DVDs have been sold in Regions 1 , 2 and 4 . Only Fools and Horses Only Fools and Horses",
+      "List of Only Fools and Horses home video releases [sentence 1]: Only Fools and Horses started in 1981 and ended in 2003 . Only Fools and Horses Only Fools and Horses",
+      "DVD [sentence 6]: Such discs are a form of DVD-ROM because data can only be read and not written or erased . ROM read-only memory"
+    ],
+    "elapsed_time": 3.2653026999905705,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及Giada at Home的发行格式，无法判断其是否仅限DVD\"}"
+  },
+  {
+    "id": "145512",
+    "claim": "Harold Macmillan was born on February 20, 1894.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及 Harold Macmillan 的出生日期",
+    "retrieved_evidence": [
+      "Hugh Macmillan, Baron Macmillan [sentence 0]: Hugh Pattison Macmillan , Baron Macmillan ( 20 February 1873 -- 5 September 1952 ) was a Scottish advocate , judge , Parliamentarian and civil servant .",
+      "The Middle Way (Harold Macmillan book) [sentence 0]: The Middle Way is a book on political philosophy written by Harold Macmillan ( British Conservative Party politician and later prime minister of the United Kingdom ) . Harold Macmillan Harold Macmillan Conservative Party Conservative Party (UK)",
+      "The Middle Way (Harold Macmillan book) [sentence 1]: It was first published in 1938 ( by Macmillan & Co , Ltd , London ) .",
+      "The Middle Way (Harold Macmillan book) [sentence 2]: It advocated a broadly centrist approach to the domestic and international problems of that time , and was written during a period when Macmillan was out of active office . centrist centrist",
+      "Harold Macmillan [sentence 7]: After the war Macmillan joined his family business , then entered Parliament in the 1924 General Election , for the northern industrial constituency of Stockton-on-Tees . Stockton-on-Tees Stockton-on-Tees (UK Parliament constituency) 1924 General Election United Kingdom general election, 1924",
+      "Harold Macmillan [sentence 4]: Macmillan served in the Grenadier Guards during the First World War . Grenadier Guards Grenadier Guards First World War First World War",
+      "February [sentence 0]: February is the second month of the year in the Julian and Gregorian calendars . month month year year Julian Julian calendar"
+    ],
+    "elapsed_time": 3.521697200019844,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及 Harold Macmillan 的出生日期\"}"
+  },
+  {
+    "id": "64721",
+    "claim": "Aristotle spent time in Athens.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据6指出雅典是亚里士多德学园的所在地，说明他曾在雅典活动。",
+    "retrieved_evidence": [
+      "Europe/Athens [sentence 0]: Europe/Athens is a time zone identifier from zone file of the IANA time zone database . time zone time zone IANA time zone database IANA time zone database Athens Athens",
+      "Ammonius of Athens [sentence 0]: Ammonius of Athens , sometimes called Ammonius the Peripatetic , was a philosopher who taught in Athens in the 1st century AD . philosopher Philosophy Athens Athens Peripatetic Peripatetic school",
+      "Plutarch of Athens [sentence 2]: He wrote commentaries on Aristotle and Plato , emphasizing the doctrines which they had in common . Aristotle Aristotle Plato Plato",
+      "Law court (ancient Athens) [sentence 0]: The law courts in ancient Athens ( 4th and 5th centuries BC ) were a fundamental organ of democratic governance . ancient Athens ancient Athens BC Anno Domini democratic Athenian democracy courts courts Athens Athens",
+      "Plutarch of Athens [sentence 0]: Plutarch of Athens ( Πλούταρχος ὁ Ἀθηναῖος c. 350 -- 430 AD ) was a Greek philosopher and Neoplatonist who taught at Athens at the beginning of the 5th century . Neoplatonist Neoplatonist Athens Athens",
+      "Classical Athens [sentence 6]: In the classical period , Athens was a center for the arts , learning and philosophy , home of Plato 's Akademia and Aristotle 's Lyceum , Athens was also the birthplace of Socrates , Pericles , Sophocles , and many other prominent philosophers , writers and politicians of the ancient world . Athens Athens Pericles Pericles classical period Classical Greece philosophy philosophy Plato Plato Akademia Platonic Academy Aristotle Aristotle Lyceum Lyceum (Classical) Socrates Socrates Sophocles Sophocles",
+      "Ammonius of Athens [sentence 7]: From the information supplied by Plutarch , Ammonius was clearly an expert in the works of Aristotle , but he may have nevertheless been a Platonist philosopher rather than a Peripatetic . philosopher Philosophy Plutarch Plutarch Aristotle Aristotle Platonist Platonist Peripatetic Peripatetic school"
+    ],
+    "elapsed_time": 2.271602699998766,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据6指出雅典是亚里士多德学园的所在地，说明他曾在雅典活动。\"}"
+  },
+  {
+    "id": "124667",
+    "claim": "David Packouz refused to be an entrepreneur.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中没有提及David Packouz，无法判断其是否拒绝成为企业家",
+    "retrieved_evidence": [
+      "David Green (social entrepreneur) [sentence 0]: David Green is an American social entrepreneur .",
+      "David Madden (entrepreneur) [sentence 0]: David Madden is an Australian entrepreneur associated with progressive causes . entrepreneur entrepreneur progressive Progressivism",
+      "David Adler (entrepreneur) [sentence 0]: David Adler is an American is a veteran media and event entrepreneur .",
+      "David Lam (tech entrepreneur) [sentence 0]: David K. Lam is a Chinese-born American technology entrepreneur .",
+      "David Cohen (entrepreneur) [sentence 0]: David Cohen ( born 1968 ) is a serial entrepreneur and the founder of Pinpoint Technologies , iContact.com , and Earfeeder . entrepreneur entrepreneur",
+      "David Lam (tech entrepreneur) [sentence 3]: He also heads the David Lam Group , an investor and business advisor for high-growth technology companies . David Lam Group David Lam Group",
+      "David Adler (entrepreneur) [sentence 2]: According to MetroHartford Alliance and Forbes , David Adler is an event industry icon . Forbes Forbes"
+    ],
+    "elapsed_time": 2.266925200005062,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中没有提及David Packouz，无法判断其是否拒绝成为企业家\"}"
+  },
+  {
+    "id": "52175",
+    "claim": "Magic Johnson did not play for the Lakers.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据表明Magic Johnson为洛杉矶湖人队效力了13个赛季。",
+    "retrieved_evidence": [
+      "Magic Johnson (disambiguation) [sentence 0]: Magic Johnson is an American basketball player who played point guard for the Los Angeles Lakers for 13 seasons . Magic Johnson Magic Johnson",
+      "Magic Johnson (disambiguation) [sentence 4]: Magic Johnson Award , annual award created by the Pro Basketball Writers Association for NBA players that recognize excellence on the court and cooperation and dignity with the media and public Magic Johnson Magic Johnson Magic Johnson Award Magic Johnson Award",
+      "Magic Johnson Enterprises [sentence 2]: The Beverly Hills-based Magic Johnson Enterprises formerly owned Magic Johnson Theatres in four cities , 31 Burger King restaurants in the Southeast , and 13 24-Hour Fitness/Magic Johnson Sport health clubs . Magic Johnson Magic Johnson Beverly Hills Beverly Hills Magic Johnson Theatres Magic Johnson Theatres Burger King Burger King 24-Hour Fitness 24-Hour Fitness restaurants restaurants",
+      "Magic Johnson (disambiguation) [sentence 1]: Magic Johnson may also refer to : Magic Johnson Magic Johnson",
+      "Magic Johnson Enterprises [sentence 3]: Over the years , Magic Johnson Enterprises has continually invested ownership in many lucrative businesses including the Los Angeles Lakers , movie theaters and restaurants in the United States , including T.G.I. Friday 's , Sodexo , and Burger King locations . Magic Johnson Magic Johnson Burger King Burger King Los Angeles Lakers Los Angeles Lakers movie theaters movie theaters restaurants restaurants United States United States Sodexo Sodexo Los Angeles Los Angeles",
+      "Magic Johnson Enterprises [sentence 0]: Magic Johnson Enterprises is an American investment company owned by retired NBA Hall of Fame legend Magic Johnson . NBA NBA Magic Johnson Magic Johnson",
+      "Magic Johnson Theatres [sentence 5]: Although they are still branded Magic Johnson Theatres , they are solely controlled by AMC . Magic Johnson Magic Johnson"
+    ],
+    "elapsed_time": 3.362032100034412,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据表明Magic Johnson为洛杉矶湖人队效力了13个赛季。\"}"
+  },
+  {
+    "id": "104386",
+    "claim": "Tenacious D started in 1997.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Tenacious D成立于1994年，而非1997年。",
+    "retrieved_evidence": [
+      "D Tour-COLON- A Tenacious Documentary [sentence 2]: The film focuses on the tour Tenacious D made in support of the film and soundtrack of Tenacious D in The Pick of Destiny and the consequences of their film 's poor showing at the box office . tour Tenacious D 2006-2007 Tour Tenacious D in The Pick of Destiny Tenacious D in The Pick of Destiny",
+      "Tenacious D discography [sentence 4]: The band signed to Epic Records in 2000 , and released its debut studio album , Tenacious D , in September 2001 . Tenacious D Tenacious D (album) studio album studio album Epic Records Epic Records",
+      "Tenacious D [sentence 0]: Tenacious D is an American comedy rock duo that was formed in Los Angeles , California in 1994 . Los Angeles Los Angeles California California American United States comedy rock comedy rock duo double act Tenacious D Tenacious D (album)",
+      "Tenacious D (disambiguation) [sentence 0]: Tenacious D is a comedy rock duo Tenacious D Tenacious D",
+      "Tenacious D (disambiguation) [sentence 3]: Tenacious D may also refer to : Tenacious D Tenacious D",
+      "Tenacious D (disambiguation) [sentence 5]: Tenacious D ( album ) , the duo 's self-titled debut album Tenacious D Tenacious D",
+      "Tenacious D discography [sentence 3]: Tenacious D was formed in 1994 by lead singer Jack Black and lead guitarist Kyle Gass . Tenacious D Tenacious D (album) Jack Black Jack Black Kyle Gass Kyle Gass"
+    ],
+    "elapsed_time": 2.340700500004459,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Tenacious D成立于1994年，而非1997年。\"}"
+  },
+  {
+    "id": "55658",
+    "claim": "James VI and I was a major advocate of a single parliament for Scotland and England.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及詹姆斯六世及一世倡导苏格兰和英格兰单一议会，无法判断。",
+    "retrieved_evidence": [
+      "James VI and I and religious issues [sentence 0]: James VI and I ( James Stuart ) ( June 19 , 1566 -- March 27 , 1625 ) , King of Scots , King of England , and King of Ireland , faced many complicated religious challenges during his reigns in Scotland and England . James VI and I James VI and I King of Scots List of monarchs of Scotland King of England List of English monarchs King of Ireland King of Ireland Scotland Scotland England England",
+      "Secret correspondence of James VI [sentence 0]: The secret correspondence of James VI of Scotland was communication between the Scottish king and administrators of Elizabeth I of England between May 1601 and the Queen 's death in March 1603 . James VI of Scotland James VI of Scotland Elizabeth I of England Elizabeth I of England",
+      "Charles I of England [sentence 3]: Charles was the second son of King James VI of Scotland , but after his father inherited the English throne in 1603 , he moved to England , where he spent much of the rest of his life . James VI James VI and I England Kingdom of England Scotland Kingdom of Scotland King James VI of Scotland James VI and I",
+      "James VI and I and the English Parliament [sentence 0]: James VI and I ( James Stuart ) ( 19 June 1566 -- 27 March 1625 ) , King of Scots , King of England , and King of Ireland , faced many difficulties with Parliament during his reign in England . James VI and I James I of England King of Scots List of monarchs of Scotland King of England List of English monarchs King of Ireland King of Ireland Parliament Parliament of England",
+      "James VI and I [sentence 0]: James VI and I ( 19 June 1566 -- 27 March 1625 ) was King of Scotland as James VI from 24 July 1567 and King of England and Ireland as James I from the union of the Scottish and English crowns on 24 March 1603 until his death . King of Scotland List of Scottish monarchs King of England List of English monarchs Ireland Monarchy of Ireland Scotland Kingdom of Scotland England Kingdom of England union of the Scottish and English crowns Union of the Crowns",
+      "Union of England and Scotland Act 1603 [sentence 1]: I c. 2 ) , full title An Act authorizing certain Commissioners of the realm of England , was an Act of Parliament of the Parliament of England enacted during the reign of King James I . Act of Parliament Act of Parliament Parliament of England Parliament of England King James I James VI and I England England",
+      "Succession to Elizabeth I of England [sentence 0]: The succession to the childless Elizabeth I of England was an open question from her accession in 1559 to her death in 1603 , when the crown passed to James VI of Scotland . Elizabeth I of England Elizabeth I of England James VI of Scotland James VI of Scotland"
+    ],
+    "elapsed_time": 3.623781600035727,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及詹姆斯六世及一世倡导苏格兰和英格兰单一议会，无法判断。\"}"
+  },
+  {
+    "id": "201090",
+    "claim": "Marcus Bentley is a broadcaster.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及名为 Marcus Bentley 的人物，无法判断其是否为广播员。",
+    "retrieved_evidence": [
+      "Marcus Lamb [sentence 0]: Marcus Lamb ( born October 7 , 1957 ) is an American televangelist , minister and Christian broadcaster . televangelist televangelism Christian Christian broadcaster Presenter",
+      "Marcus O'Dair [sentence 0]: Marcus O'Dair is an English writer , musician/manager , broadcaster and lecturer . manager Talent manager",
+      "Marcus Westbury [sentence 0]: Marcus Westbury ( born 1974 ) is an Australian urbanist , festival director , TV presenter , writer and broadcaster .",
+      "Bentley (surname) [sentence 0]: Bentley or Bently is an English surname . English England",
+      "Bentley [sentence 6]: Prominent models extend from the historic sports-racing Bentley 4 1/2 Litre and Bentley Speed Six ; the more recent Bentley R Type Continental , Bentley Turbo R , and Bentley Arnage ; to its current model line -- including the Continental Flying Spur , Continental GT , Bentley Bentayga and the Mulsanne -- which are marketed worldwide , with China its largest market as of November 2012 . Continental Flying Spur Bentley Continental Flying Spur Continental GT Bentley Continental GT Bentayga Bentley Bentayga Mulsanne Bentley Mulsanne (2010) Bentley Speed Six Bentley Speed Six Bentley R Type Bentley R Type Bentley Turbo R Bentley Turbo R Bentley Arnage Bentley Arnage Bentley Bentayga Bentley Bentayga",
+      "Bentley (surname) [sentence 4]: Arthur F. Bentley , American political scientist Arthur F. Bentley Arthur F. Bentley",
+      "Bentley (surname) [sentence 6]: Bill Bentley , English footballer English England Bill Bentley Bill Bentley"
+    ],
+    "elapsed_time": 2.731944700004533,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及名为 Marcus Bentley 的人物，无法判断其是否为广播员。\"}"
+  },
+  {
+    "id": "129441",
+    "claim": "Saxony is in Ireland.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示萨克森是德国的一个地区，而非爱尔兰",
+    "retrieved_evidence": [
+      "Munster, Lower Saxony [sentence 0]: Munster , also called Munster ( Örtze ) , is a small town in the district of Heidekreis , in Lower Saxony , Germany almost equidistant from Hamburg and Hanover . Munster Munster, Ireland Heidekreis Heidekreis Lower Saxony Lower Saxony Germany Germany Hamburg Hamburg Hanover Hanover",
+      "Anne of Denmark, Electress of Saxony [sentence 4]: Through her marriage with Augustus of Saxony she became Electress of Saxony . Electress of Saxony List of Saxon consorts#Electress of Saxony Augustus of Saxony Augustus of Saxony Electress Prince-elector Saxony Electorate of Saxony",
+      "Princess Mathilde of Saxony (1863–1933) [sentence 1]: She was an elder sister of the Kingdom of Saxony 's last king , Frederick Augustus III of Saxony . Saxony Saxony Kingdom of Saxony Kingdom of Saxony Frederick Augustus III of Saxony Frederick Augustus III of Saxony",
+      "Princess Mathilde of Saxony (1863–1933) [sentence 0]: Princess Mathilde of Saxony , Duchess of Saxony ( 19 March 1863 , Dresden , Saxony -- 27 March 1933 , Dresden , Saxony , Germany ) was the third child and third-eldest daughter of George of Saxony and his wife , Maria Anna of Portugal . George of Saxony George of Saxony Maria Anna of Portugal Maria Anna of Portugal Dresden Dresden Saxony Saxony Germany Germany",
+      "Anne of Denmark, Electress of Saxony [sentence 5]: She was renowned for her knowledge of plants and the preparation of herbal remedies , and contributed to the development of farming and horticulture in Saxony . Saxony Electorate of Saxony herbal remedies herbal remedies",
+      "Munster, Lower Saxony [sentence 1]: The town is home to the German Army 's largest garrison and is situated between the two training areas of Munster North and Munster South . Munster Munster, Ireland Munster North and Munster South Munster Training Area",
+      "Anne of Denmark, Electress of Saxony [sentence 0]: For the Queen Consort of James VI and I , king of Scotland , England and Ireland , see Anne of Denmark Queen Consort Queen Consort James VI and I James VI and I king king Scotland Kingdom of Scotland England Kingdom of England Ireland Kingdom of Ireland Anne of Denmark Anne of Denmark"
+    ],
+    "elapsed_time": 2.7766976000275463,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示萨克森是德国的一个地区，而非爱尔兰\"}"
+  },
+  {
+    "id": "107039",
+    "claim": "In the End has baseball in it.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及'In the End'，无法判断其是否包含棒球内容。",
+    "retrieved_evidence": [
+      "East End Park (Cincinnati) [sentence 0]: East End Park is a former major league baseball park located in the East End neighborhood of Cincinnati in the United States . Cincinnati Cincinnati major league baseball major league baseball park baseball park East End East End, Cincinnati",
+      "IN [sentence 0]: IN , In or in may refer to :",
+      "West End Park (Houston) [sentence 0]: West End Park was a baseball park in Houston from 1905 to the 1940s . baseball park baseball park Houston Houston",
+      "West Virginia Mountaineers baseball [sentence 4]: As of the end of the 2015 season , the program has appeared in 11 NCAA Tournaments . 2015 season 2015 NCAA Division I baseball season",
+      "East End Park (Cincinnati) [sentence 1]: The ballpark , which is also known to baseball historians as Pendleton Park , was home to the Cincinnati Reds of the American Association ( now more commonly known as the Cincinnati Kelly 's Killers ) during the 1891 baseball season . Cincinnati Cincinnati American Association American Association (19th century)",
+      "East End Park (Cincinnati) [sentence 2]: The club was led by the flamboyant star , Mike `` King '' Kelly .",
+      "Louisville Cardinals baseball [sentence 3]: Dan McDonnell has been the program 's head coach since the start of the 2007 season . Dan McDonnell Dan McDonnell 2007 season 2007 NCAA Division I baseball season"
+    ],
+    "elapsed_time": 3.2430524000083096,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及'In the End'，无法判断其是否包含棒球内容。\"}"
+  },
+  {
+    "id": "207543",
+    "claim": "Mel B released a song on Virgin Records in 2007.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及Mel B在2007年通过Virgin Records发行歌曲",
+    "retrieved_evidence": [
+      "Virgin Records [sentence 5]: Currently wholly owned by Universal Music Group after its purchase of EMI in 2012 , UMG absorbed Virgin 's British operations , Virgin Records , Ltd. , to create Virgin EMI Records in March 2013 , which in turn absorbed Mercury Records ' UK operations . Virgin EMI Virgin EMI Records Universal Music Group Universal Music Group EMI EMI Virgin EMI Records Virgin EMI Records Mercury Records Mercury Records",
+      "For Once in My Life (Mel B song) [sentence 0]: `` For Once in My Life '' is a song by British singer-songwriter Mel B . Mel B Mel B",
+      "For Once in My Life (Mel B song) [sentence 2]: It was released on 19 September 2013 on iTunes by SBB Records .",
+      "Hot (Mel B album) [sentence 0]: Hot is the debut album by British pop singer Melanie B , released on 9 October 2000 by Virgin . Melanie B Mel B pop pop music Virgin Virgin Records",
+      "Mel B [sentence 5]: Brown began her solo career when she released `` I Want You Back '' with Missy Elliott on Virgin Records . Virgin Virgin Records I Want You Back I Want You Back (Mel B song) Missy Elliott Missy Elliott Virgin Records Virgin Records",
+      "Hot (Mel B album) [sentence 3]: The album had four singles : `` I Want You Back '' , featuring Missy Elliott , `` Tell Me '' , `` Feels So Good '' and `` Lullaby '' . Missy Elliott Missy Elliott I Want You Back I Want You Back (Mel B song) Tell Me Tell Me (Mel B song) Feels So Good Feels So Good (Mel B song) Lullaby Lullaby (Mel B song)",
+      "Mel B discography [sentence 5]: `` Tell Me '' was released in 2000 , debuted at # 4 in the UK charts . Tell Me Tell Me (Melanie B song)"
+    ],
+    "elapsed_time": 4.25472870003432,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及Mel B在2007年通过Virgin Records发行歌曲\"}"
+  },
+  {
+    "id": "132134",
+    "claim": "Noah Cyrus is a younger sister of Macy Grey.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及Macy Grey，无法判断关系",
+    "retrieved_evidence": [
+      "Stay Together (Noah Cyrus song) [sentence 0]: `` Stay Together '' is a song by American actress and singer Noah Cyrus . Noah Cyrus Noah Cyrus",
+      "Katherine Grey [sentence 3]: Lady Catherine Grey ( 1540 -- 1568 ) , younger sister of Lady Jane Grey Lady Catherine Grey Lady Catherine Grey",
+      "Cyrus [sentence 2]: Cyrus is also the name of Cyrus I of Anshan ( ca. 650 BC ) , King of Persia the grandfather of Cyrus the Great ; and Cyrus the Younger ( died 401 BC ) , brother to the Persian King Artaxerxes II of Persia . Cyrus the Great Cyrus the Great Cyrus I of Anshan Cyrus I of Anshan Cyrus the Younger Cyrus the Younger Artaxerxes II of Persia Artaxerxes II of Persia Persian Old Persian",
+      "Lady Catherine Grey [sentence 0]: Catherine Seymour , Countess of Hertford ( 25 August 1540 -- 26 January 1568 ) , born Lady Catherine Grey , was the younger sister of Lady Jane Grey . Grey House of Grey Lady Jane Grey Lady Jane Grey",
+      "Noah Cyrus [sentence 4]: She is the youngest daughter of Billy Ray Cyrus and younger sister of Miley Cyrus and Trace Cyrus . Billy Ray Cyrus Billy Ray Cyrus Trace Cyrus Trace Cyrus Miley Cyrus Miley Cyrus",
+      "Noah Cyrus [sentence 0]: Noah Lindsey Cyrus ( born January 8 , 2000 ) is an American actress and singer .",
+      "Cyrus the Younger [sentence 7]: These are the only early sources of information on Cyrus the Younger ."
+    ],
+    "elapsed_time": 2.4115537999896333,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及Macy Grey，无法判断关系\"}"
+  },
+  {
+    "id": "128123",
+    "claim": "Mohra is a truck.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中Mohra均为村庄或项链，未提及卡车",
+    "retrieved_evidence": [
+      "Mohra Shahwali railway station [sentence 0]: Mohra Shahwali railway station ( [ ) is located in Pakistan . Pakistan Pakistan",
+      "Mohra Gujarn [sentence 4]: Its neighboring villages are Gunja Mehra , Mohra Mando , Faisal Colony and Mohra Mishran .",
+      "Mohra Gujarn [sentence 3]: Mohra Gujran comes under union council Kuri Dolal .",
+      "Mohra Darogha [sentence 0]: Mohra Darogha is a village in Rawat , Rawalpindi , Pakistan . Rawalpindi Rawalpindi Rawat Rawat, Murree Pakistan Pakistan",
+      "Mohra Rajgan [sentence 2]: The population of Mohra Rajgan peoples belong to Gakhar tribe . Gakhar Gakhars",
+      "Mohra Gujarn [sentence 0]: Mohra Gujran is a village near Mandra , Tehsil Gujran Khan , in the Rawalpindi District . Rawalpindi District Rawalpindi District",
+      "Mohra (necklace) [sentence 0]: A mohra is a necklace made of gold coins worn by the bride at a Sikh wedding . necklace necklace Sikh Sikh wedding wedding ceremony"
+    ],
+    "elapsed_time": 3.036149099993054,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据中Mohra均为村庄或项链，未提及卡车\"}"
+  },
+  {
+    "id": "86175",
+    "claim": "Hourglass is performed by a Russian singer-songwriter.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中提到的所有Hourglass专辑表演者都不是俄罗斯人",
+    "retrieved_evidence": [
+      "Hourglass (James Taylor album) [sentence 0]: Hourglass is singer-songwriter James Taylor 's fourteenth studio album . James Taylor James Taylor singer-songwriter singer-songwriter",
+      "Hourglass (Fayray album) [sentence 0]: Hourglass is Japanese singer songwriter Fayray 's fifth studio album and first under the R and C label . Fayray Fayray Japanese Japanese people singer songwriter singer songwriter",
+      "Russian Red [sentence 0]: Russian Red is the stage name of Lourdes Hernández , a Spanish indie and folk singer-songwriter . Spanish Spain indie Independent music folk Folk music singer-songwriter singer-songwriter",
+      "Hourglass (Dave Gahan album) [sentence 0]: Hourglass is the second solo album by Depeche Mode 's singer Dave Gahan . Dave Gahan Dave Gahan Depeche Mode Depeche Mode singer lead singer",
+      "Russian [sentence 4]: Rossiyane , Russian language term for all citizens and people of Russia , regardless of ethnicity Russia Russia Rossiyane Rossiyane Russian language Russian language",
+      "Hourglass-COLON- Remixes [sentence 0]: Hourglass Remixes is a remix album by Depeche Mode 's singer Dave Gahan . Dave Gahan Dave Gahan remix album remix album Depeche Mode Depeche Mode singer lead singer",
+      "Russian [sentence 8]: Russophone , Russian-speaking person ( русскоговорящий , русскоязычный , russkogovoryashchy , russkoyazychny ) Russophone Russophone"
+    ],
+    "elapsed_time": 3.177382299967576,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据中提到的所有Hourglass专辑表演者都不是俄罗斯人\"}"
+  },
+  {
+    "id": "31963",
+    "claim": "Shane Black was born in 1961.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及Shane Black的出生年份，无法判断",
+    "retrieved_evidence": [
+      "Sue Black [sentence 3]: Susan Margaret Black ( born 1961 ) , Scottish forensic anthropologist Susan Margaret Black Susan Margaret Black",
+      "Shane Gibson [sentence 3]: Shane Gibson ( politician ) ( born 1961 ) , Bahamian Member of Parliament",
+      "Shane Higashi [sentence 2]: Shane Higashi was inducted into the Canadian Black Belt Hall of Fame in 2007 .",
+      "Shane Love [sentence 0]: ( Ronald ) Shane Love ( born 30 August 1961 ) is an Australian politician .",
+      "Shane Higashi [sentence 0]: Shane Yukio Higashi ( born October 14 , 1940 ) is a Canadian born karate instructor and practitioner .",
+      "Shane Gibson [sentence 7]: Shane Gibson ( basketball ) ( born 1990 ) , American basketball player",
+      "James Shane [sentence 0]: James Shane ( born 18 December 1989 ) is an English middle distance runner . English England"
+    ],
+    "elapsed_time": 3.460224400041625,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及Shane Black的出生年份，无法判断\"}"
+  },
+  {
+    "id": "71126",
+    "claim": "A View to a Kill is an action movie.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据仅提及该作品为詹姆斯·邦德电影，未明确说明其类型为动作片。",
+    "retrieved_evidence": [
+      "A View to a Kill (video game) [sentence 1]: The first , an action game titled A View to a Kill , was published by Domark . Domark Domark A View to a Kill A View to a Kill action game action game",
+      "A View to a Kill (disambiguation) [sentence 0]: A View to a Kill is a 1985 James Bond film . A View to a Kill A View to a Kill",
+      "A View to a Kill (disambiguation) [sentence 3]: A View to a Kill may also refer to : A View to a Kill A View to a Kill",
+      "A View to a Kill (disambiguation) [sentence 6]: `` A View to a Kill '' ( song ) , the film 's theme song by Duran Duran A View to a Kill A View to a Kill",
+      "A View to a Kill [sentence 2]: In A View to a Kill , Bond is pitted against Max Zorin , who plans to destroy California 's Silicon Valley . Max Zorin Max Zorin Silicon Valley Silicon Valley A View to a Kill A View to a Kill (song)",
+      "A View to a Kill (video game) [sentence 0]: A View to a Kill is the name of two separate computer games released in 1985 based on the James Bond film A View to a Kill . James Bond James Bond film James Bond in film A View to a Kill A View to a Kill",
+      "A View to a Kill (soundtrack) [sentence 0]: A View to a Kill is the soundtrack for the film of the same name , the 14th installment in the James Bond film series . A View to a Kill A View to a Kill (song) film of the same name A View to a Kill James Bond James Bond"
+    ],
+    "elapsed_time": 3.9230967999901623,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据仅提及该作品为詹姆斯·邦德电影，未明确说明其类型为动作片。\"}"
+  },
+  {
+    "id": "73623",
+    "claim": "Papua comprised all of Indonesia.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示巴布亚只是印度尼西亚的一个省份，并非覆盖整个印度尼西亚。",
+    "retrieved_evidence": [
+      "Papua [sentence 13]: Territory of Papua and New Guinea ( 1949 -- 1975 ) , an Australian-administered predecessor of Papua New Guinea New Guinea New Guinea Papua New Guinea Papua New Guinea Territory of Papua and New Guinea Territory of Papua and New Guinea Territory of Papua Territory of Papua Papua Western New Guinea",
+      "Papua Indonesia Air System [sentence 0]: Papua Indonesia Air System is a cargo airline based in Biak , Papua , Indonesia . Biak Biak Papua Papua (Indonesian province) airline airline Indonesia Indonesia",
+      "Indonesia–Papua New Guinea relations [sentence 0]: Indonesia -- Papua New Guinea relations are foreign relations between Indonesia and Papua New Guinea , two bordering countries north of Australia . Indonesia Indonesia Papua New Guinea Papua New Guinea Australia Australia Papua Papua (province)",
+      "Papua (province) [sentence 0]: Papua is the largest and easternmost province of Indonesia , comprising most of western New Guinea . province provinces of Indonesia Indonesia Indonesia western New Guinea western New Guinea",
+      "Indonesia–Papua New Guinea relations [sentence 6]: Indonesia is represented in Papua New Guinea with an embassy in Port Moresby and a consulate in Vanimo . Indonesia Indonesia Papua New Guinea Papua New Guinea Papua Papua (province) Port Moresby Port Moresby Vanimo Vanimo",
+      "Papua [sentence 11]: Papua New Guinea , an independent country comprising the eastern half of the island of New Guinea New Guinea New Guinea Papua New Guinea Papua New Guinea Papua Western New Guinea",
+      "Papua (province) [sentence 1]: Papua is bordered by the nation of Papua New Guinea to the east , and by West Papua province to the west . province provinces of Indonesia Papua New Guinea Papua New Guinea West Papua province West Papua (province)"
+    ],
+    "elapsed_time": 2.431147499999497,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示巴布亚只是印度尼西亚的一个省份，并非覆盖整个印度尼西亚。\"}"
+  },
+  {
+    "id": "41665",
+    "claim": "There are not rumors that Augustus' wife, Livia, poisoned him.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及关于Livia毒杀Augustus的谣言，无法判断是否存在此类谣言。",
+    "retrieved_evidence": [
+      "Livia Drusa [sentence 4]: Livia , wife of Augustus Livia Livia",
+      "Porticus of Livia [sentence 1]: It was built by Augustus in honour of his wife Livia Drusilla . Augustus Augustus Livia Drusilla Livia Drusilla",
+      "Livia (given name) [sentence 0]: Livia was the wife of Augustus and the most powerful woman in the early Roman Empire . Livia Livia Augustus Augustus Roman Empire Roman Empire",
+      "Augustus of Prima Porta [sentence 1]: Augustus Caesar 's wife Livia Drusilla , now known as Julia Augusta , retired to the villa after his death . Augustus Caesar Augustus Livia Drusilla Livia Drusilla villa Roman villa",
+      "Augustus of Prima Porta [sentence 0]: Augustus of Prima Porta ( Augusto di Prima Porta ) is a 2.03 m high marble statue of Augustus Caesar which was discovered on April 20 , 1863 in the Villa of Livia at Prima Porta , near Rome . Augustus Caesar Augustus Villa of Livia Villa of Livia Prima Porta Prima Porta Rome Rome",
+      "Augustus [sentence 0]: Augustus ( [ Imperator , Imperātor Caesar Divi filius , Dīvī Fīlius Augustus ( honorific ) , Augustus ] Classical Latin spelling and reconstructed Classical Latin pronunciation of the names of Augustus : reconstructed Classical Latin pronunciation Latin spelling and pronunciation",
+      "There [sentence 4]: There ( virtual world )"
+    ],
+    "elapsed_time": 4.955551099963486,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及关于Livia毒杀Augustus的谣言，无法判断是否存在此类谣言。\"}"
+  },
+  {
+    "id": "71959",
+    "claim": "Jennifer Lopez made a single.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据7表明她发行了49首单曲，因此她确实制作了单曲。",
+    "retrieved_evidence": [
+      "J.Lo by Jennifer Lopez [sentence 0]: J.Lo by Jennifer Lopez is an American lifestyle brand founded by Jennifer Lopez in 2001 . Jennifer Lopez Jennifer Lopez lifestyle brand lifestyle brand",
+      "List of awards and nominations received by Jennifer Lopez [sentence 0]: Jennifer Lopez is an American singer , actress , dancer , fashion designer and producer . Jennifer Lopez Jennifer Lopez",
+      "Jennifer Lopez-COLON- Feelin' So Good [sentence 0]: Jennifer Lopez : Feelin ' So Good is the first long-form video by American singer Jennifer Lopez . Jennifer Lopez Jennifer Lopez long-form video music video",
+      "Girls (Jennifer Lopez song) [sentence 0]: `` Girls '' is a song recorded by American entertainer Jennifer Lopez for her eighth studio album , A.K.A. ( 2014 ) . Jennifer Lopez Jennifer Lopez",
+      "Same Girl (Jennifer Lopez song) [sentence 0]: `` Same Girl '' is a song recorded by American entertainer Jennifer Lopez for her eighth studio album , A.K.A. ( 2014 ) . Jennifer Lopez Jennifer Lopez",
+      "One Love (Jennifer Lopez song) [sentence 0]: `` One Love '' is a song recorded by American entertainer Jennifer Lopez for her seventh studio album , Love ? Jennifer Lopez Jennifer Lopez",
+      "Jennifer Lopez discography [sentence 0]: American singer Jennifer Lopez has released eight studio albums , two compilation albums , one extended play , three box sets , forty-nine singles , and nine promotional singles . Jennifer Lopez Jennifer Lopez extended play extended play singles single (music) promotional singles promotional recording"
+    ],
+    "elapsed_time": 2.873590500035789,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据7表明她发行了49首单曲，因此她确实制作了单曲。\"}"
+  },
+  {
+    "id": "229316",
+    "claim": "A working animal is trained to perform life saving tasks.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据只泛泛提到工作动物被训练执行任务，未特指救生任务，其他证据均与动物无关。",
+    "retrieved_evidence": [
+      "Working animal [sentence 0]: A working animal is an animal , usually domesticated , that is kept by humans and trained to perform tasks . domesticated domestication trained animal training",
+      "World Life Saving Championships [sentence 0]: The ILS World Life Saving Championships are the world championships for life saving sport events . life saving life saving",
+      "Maroubra Surf Life Saving Club [sentence 0]: The Maroubra Surf Life Saving Club is one of Australia 's oldest Surf Life Saving Clubs , founded in 1906 . Australia Australia Surf Life Saving Club Surf Life Saving Club",
+      "Manly Life Saving Club [sentence 0]: The Manly Life Saving Club is one of Australia 's oldest Surf Life Saving Clubs , founded in 1911 . Australia Australia",
+      "The Hong Kong Life Saving Society [sentence 0]: The Life Saving Society of Hong Kong is the life saving society in Hong Kong . Hong Kong Hong Kong",
+      "Life saving at the 1900 Summer Olympics [sentence 0]: Life saving was featured in the Summer Olympic Games unofficial programme in 1900 . Life saving Life saving Summer Olympic Games Summer Olympic Games 1900 1900 Summer Olympics",
+      "Life Saving Victoria [sentence 0]: Life Saving Victoria is an Australian life saving organisation formed in 2002 from a merger of the Victorian Branch of the Royal Life Saving Society Australia and Surf Life Saving Victoria . Australia Australia life saving life saving Victorian Victoria (Australia) Royal Life Saving Society Australia Royal Life Saving Society Australia Surf Life Saving Victoria Surf Life Saving Australia"
+    ],
+    "elapsed_time": 2.731458999973256,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据只泛泛提到工作动物被训练执行任务，未特指救生任务，其他证据均与动物无关。\"}"
+  },
+  {
+    "id": "121113",
+    "claim": "Billboard Dad is a genre of music.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中未提及Billboard Dad，无法判断其是否为音乐类型",
+    "retrieved_evidence": [
+      "Billboard Latin Music Hall of Fame [sentence 0]: The Billboard Latin Music Hall of Fame is an honor presented by Billboard magazine at the Billboard Latin Music Awards . Billboard Billboard (magazine)",
+      "Billboard Latin Music Awards [sentence 0]: The Billboard Latin Music Awards grew out of the Billboard Music Awards program from Billboard magazine , an industry publication charting the sales and radio airplay success of musical recordings . Billboard Billboard (magazine)",
+      "Billboard Latin Music Awards [sentence 1]: The Billboard awards are the Latin music industry 's longest running and most prestigious award . Billboard Billboard (magazine) Latin music Latin music (genre)",
+      "Billboard Latin Music Award for Reggaeton Album of the Year [sentence 1]: According to Billboard magazine , the category was `` created in response to the growing number of charting titles from the genre '' of reggaeton . Billboard Billboard (magazine) reggaeton reggaeton",
+      "Billboard Latin Music Award for Reggaeton Album of the Year [sentence 2]: Reggaeton is a genre that has its roots in Latin and Caribbean music . Latin and Caribbean music Latin American music",
+      "2015 Latin Billboard Music Awards [sentence 0]: The 2015 Billboard Latin Music Awards , recognizes the best-selling albums , songs , and performers in Latin music in 2014 , as determined by their chart performance on Billboards weekly charts . Latin music Latin music (genre) Billboard Billboard (magazine) 2014 2014 Latin Billboard Music Awards Billboard Latin Music Awards Billboard Latin Music Awards",
+      "Billboard Latin Music Awards [sentence 6]: The Billboard Latin Music includes entrants from the United States , Latin America , and Spain , although other countries are eligible if an artist performs Latin music . Billboard Billboard (magazine) United States United States Latin music Latin music (genre)"
+    ],
+    "elapsed_time": 2.0294624000089243,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及Billboard Dad，无法判断其是否为音乐类型\"}"
+  },
+  {
+    "id": "21775",
+    "claim": "Vedam was written and directed by Christopher Nolan.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "没有证据表明Vedam与Christopher Nolan有关，证据中Vedam指的是人名而非电影。",
+    "retrieved_evidence": [
+      "Christopher Nolan (disambiguation) [sentence 3]: Chris and Christopher Nolan may also refer to : Christopher Nolan Christopher Nolan",
+      "List of awards and nominations received by Christopher Nolan [sentence 0]: This is a list of awards and nominations received by filmmaker Christopher Nolan . Christopher Nolan Christopher Nolan",
+      "Christopher Nolan (disambiguation) [sentence 6]: Christopher Nolan ( author ) ( 1965 -- 2009 ) , Irish poet and author Christopher Nolan Christopher Nolan",
+      "Christopher Nolan (disambiguation) [sentence 0]: Christopher Nolan ( born 1970 ) is an English-American film director , writer and producer . Christopher Nolan Christopher Nolan",
+      "Christopher Nolan (author) [sentence 0]: Christopher Nolan ( 6 September 1965 -- 20 February 2009 ) was an Irish poet and author , son of Joseph and Bernadette Nolan .",
+      "Vedam [sentence 7]: Vedam Venkataraya Sastry ( 1853 -- 1929 ) , Sanskrit and Telugu poet , critic and dramatist Vedam Venkataraya Sastry Vedam Venkataraya Sastry",
+      "Vedam [sentence 5]: Vedam Jaishankar , cricket correspondent Vedam Jaishankar Vedam Jaishankar"
+    ],
+    "elapsed_time": 2.8171959000173956,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"没有证据表明Vedam与Christopher Nolan有关，证据中Vedam指的是人名而非电影。\"}"
+  },
+  {
+    "id": "112988",
+    "claim": "Men in Black II stars eight children.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及影片的演员信息，无法判断主演是否为8个孩子。",
+    "retrieved_evidence": [
+      "Men in Black (film series) [sentence 1]: The first film , Men in Black , was released in 1997 , the second film , Men in Black II , in 2002 , and the third film , Men in Black 3 was released in 2012 . Men in Black Men in Black (film) Men in Black II Men in Black II Men in Black 3 Men in Black 3",
+      "Men in Black (film) [sentence 8]: The film spawned two sequels , Men in Black II ( 2002 ) and Men in Black 3 ( 2012 ) , as well as an animated series . Men in Black Men in Black Men in Black II Men in Black II Men in Black 3 Men in Black 3 animated series Men in Black: The Series",
+      "Men in Black 3 [sentence 2]: It was released fifteen years after the original Men in Black ( 1997 ) and ten years after the first sequel , Men in Black II ( 2002 ) . Men in Black Men in Black (film) Men in Black II Men in Black II",
+      "Men in Black II-COLON- Alien Escape [sentence 1]: The game is partially based on the Men in Black II movie . Men in Black II Men in Black II",
+      "Men in Black II-COLON- Alien Escape [sentence 0]: Men in Black II : Alien Escape is a video game of the action-adventure genre released in 2002 by Melbourne House . video game video game action-adventure action-adventure game Melbourne House Krome Studios Melbourne Men in Black II Men in Black II",
+      "Men in Black II [sentence 1]: The film is a sequel to the 1997 film Men in Black and was followed by Men in Black 3 , released in 2012 . Men in Black Men in Black (film) Men in Black 3 Men in Black 3",
+      "Men in Black II [sentence 3]: A video game partly based on the film was released in 2002 titled Men in Black II : Alien Escape . Men in Black Men in Black (film) video game video game"
+    ],
+    "elapsed_time": 2.761566600005608,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及影片的演员信息，无法判断主演是否为8个孩子。\"}"
+  },
+  {
+    "id": "173496",
+    "claim": "Sancho Panza is a character in Don Quixote.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "多个证据直接指出Sancho Panza是Don Quixote中的角色。",
+    "retrieved_evidence": [
+      "The Truth about Sancho Panza [sentence 8]: A parable rather than a story , the short piece centers on the role of Sancho Panza , a principal character in Don Quixote . parable parable Sancho Panza Sancho Panza Don Quixote Don Quixote",
+      "Ricote (Don Quixote) [sentence 3]: Ricote is a fictional character who is referred to in Miguel de Cervantes ' novel Don Quixote . Ricote Ricote Don Quixote Don Quixote Miguel de Cervantes Miguel de Cervantes fictional character fictional character",
+      "Don Quixote (Picasso) [sentence 0]: Don Quixote is a 1955 sketch by Pablo Picasso of the Spanish literary hero and his sidekick , Sancho Panza . Pablo Picasso Pablo Picasso sketch Sketch (drawing) Spanish literary hero Don Quixote sidekick sidekick Sancho Panza Sancho Panza Don Quixote Don Quixote",
+      "Don Quixote (Strauss) [sentence 6]: The score is 45 minutes long and is written in theme and variations form , with the solo cello representing Don Quixote , and the solo viola , tenor tuba , and bass clarinet depicting his squire Sancho Panza . cello cello viola viola theme and variations theme and variations Don Quixote Don Quixote Sancho Panza Sancho Panza",
+      "Sancho Panza [sentence 0]: Sancho Panza [ ˈsantʃo ˈpanθa ] is a fictional character in the novel Don Quixote written by Spanish author Don Miguel de Cervantes Saavedra in 1605 . Don Quixote Don Quixote Miguel de Cervantes Miguel de Cervantes Spanish Spain fictional character fictional character Don Miguel de Cervantes Saavedra Miguel de Cervantes",
+      "The Musical Sancho Panza [sentence 0]: The Musical Sancho Panza is a two-act 2005 Spanish musical which premiered in Madrid to coincide with the 400th anniversary of the publication of Don Quixote . Don Quixote Don Quixote Madrid Madrid",
+      "Don Quixote [sentence 6]: He recruits a simple farmer , Sancho Panza , as his squire , who often employs a unique , earthy wit in dealing with Don Quixote 's rhetorical orations on antiquated knighthood . Sancho Panza Sancho Panza knighthood knighthood"
+    ],
+    "elapsed_time": 3.1459090000134893,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"多个证据直接指出Sancho Panza是Don Quixote中的角色。\"}"
+  },
+  {
+    "id": "43608",
+    "claim": "Magic Johnson was a tap dancer.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及Magic Johnson从事踢踏舞表演",
+    "retrieved_evidence": [
+      "Magic Johnson (disambiguation) [sentence 1]: Magic Johnson may also refer to : Magic Johnson Magic Johnson",
+      "Magic Johnson Enterprises [sentence 0]: Magic Johnson Enterprises is an American investment company owned by retired NBA Hall of Fame legend Magic Johnson . NBA NBA Magic Johnson Magic Johnson",
+      "List of career achievements by Magic Johnson [sentence 0]: This page details the career achievements of Basketball Hall of Famer Magic Johnson . Magic Johnson Magic Johnson",
+      "Magic Johnson Enterprises [sentence 2]: The Beverly Hills-based Magic Johnson Enterprises formerly owned Magic Johnson Theatres in four cities , 31 Burger King restaurants in the Southeast , and 13 24-Hour Fitness/Magic Johnson Sport health clubs . Magic Johnson Magic Johnson Beverly Hills Beverly Hills Magic Johnson Theatres Magic Johnson Theatres Burger King Burger King 24-Hour Fitness 24-Hour Fitness restaurants restaurants",
+      "Magic Johnson Theatres [sentence 5]: Although they are still branded Magic Johnson Theatres , they are solely controlled by AMC . Magic Johnson Magic Johnson",
+      "Magic Johnson (disambiguation) [sentence 4]: Magic Johnson Award , annual award created by the Pro Basketball Writers Association for NBA players that recognize excellence on the court and cooperation and dignity with the media and public Magic Johnson Magic Johnson Magic Johnson Award Magic Johnson Award",
+      "Magic Johnson Foundation [sentence 0]: The Magic Johnson Foundation , founded by Magic Johnson in 1991 the same year Magic Johnson retired , works to develop programs and support community-based organizations that address the educational , health and social needs of ethnically diverse , urban communities . Magic Johnson Magic Johnson"
+    ],
+    "elapsed_time": 2.460782299982384,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及Magic Johnson从事踢踏舞表演\"}"
+  },
+  {
+    "id": "66638",
+    "claim": "The Adventures of Pluto Nash was reviewed by Ron Underwood.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中未提及Ron Underwood曾评论该电影。",
+    "retrieved_evidence": [
+      "Pluto [sentence 4]: Pluto was discovered by Clyde Tombaugh in 1930 and was originally considered to be the ninth planet from the Sun . Pluto Pluto (mythology) Clyde Tombaugh Clyde Tombaugh ninth planet Planets beyond Neptune planet planet Sun Sun",
+      "The Adventures of Pluto Nash [sentence 2]: The film was released in the United States on August 16 , 2002 .",
+      "Ron Underwood (musician) [sentence 0]: Ron `` Thunderwood '' Underwood is a musician and director from Phoenix , Arizona .",
+      "Ultimate Adventures [sentence 0]: Ultimate Adventures was a six-issue comic book , written by Ron Zimmerman and drawn by Duncan Fegredo , and published by Marvel Comics . Marvel Comics Marvel Comics Ron Zimmerman Ron Zimmerman (comics) Duncan Fegredo Duncan Fegredo comic book comic book Ultimate Ultimate Marvel Universe",
+      "The Adventures [sentence 8]: The band were actively recording and touring from 1984 up until 1993 , but despite the backing of Simon Fuller , the Adventures never achieved a significant commercial breakthrough . Simon Fuller Simon Fuller",
+      "Ron Underwood (musician) [sentence 1]: He is currently the lead vocalist for the Los Angeles band 9ELECTRIC . 9ELECTRIC 9ELECTRIC",
+      "Ron Underwood [sentence 0]: Ronald Brian `` Ron '' Underwood ( born November 6 , 1953 ) is an American film director , producer and television director ."
+    ],
+    "elapsed_time": 2.791884600010235,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及Ron Underwood曾评论该电影。\"}"
+  },
+  {
+    "id": "26839",
+    "claim": "Hedda Gabler's world premiere took place at the Battle of Hastings.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Hedda Gabler的首演在1891年慕尼黑，与1066年的黑斯廷斯战役无关。",
+    "retrieved_evidence": [
+      "Battle of Hastings (disambiguation) [sentence 8]: The Battle of Hastings ( play ) , a 1778 play about the battle Battle of Hastings Battle of Hastings",
+      "Battle of Hastings (disambiguation) [sentence 6]: The Battle of Hastings ( album ) , a 1995 album by Caravan Battle of Hastings Battle of Hastings",
+      "Battle of Hastings (disambiguation) [sentence 0]: The Battle of Hastings was a battle taking place near Hastings , England on 14 October 1066CE Battle of Hastings Battle of Hastings",
+      "Hastings [sentence 5]: Hastings gives its name to the Battle of Hastings in 1066 . Battle of Hastings Battle of Hastings",
+      "Battle of Hastings reenactment [sentence 0]: The Battle of Hastings reenactment is a yearly reenactment of the Battle of Hastings , held at Battle Abbey in Battle , East Sussex , UK , and drawing participants from around the world . reenactment historical reenactment Battle of Hastings Battle of Hastings Battle Abbey Battle Abbey",
+      "Hedda Gabler [sentence 1]: Ibsen was present at the world premiere , which took place on 31 January 1891 at the Residenztheater in Munich . Munich Munich",
+      "Battle of Hastings [sentence 0]: The Battle of Hastings was fought on 14 October 1066 between the Norman-French army of William , the Duke of Normandy , and an English army under the Anglo-Saxon King Harold Godwinson , beginning the Norman conquest of England . Norman conquest of England Norman conquest of England Harold Harold Godwinson Battle Battle, East Sussex Hastings Hastings English Anglo-Saxons Harold Godwinson Harold Godwinson Anglo-Saxon Anglo-Saxons Norman Normans"
+    ],
+    "elapsed_time": 3.2916448999894783,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Hedda Gabler的首演在1891年慕尼黑，与1066年的黑斯廷斯战役无关。\"}"
+  },
+  {
+    "id": "40351",
+    "claim": "Brazzers is a company.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据均未提及Brazzers，无法判断其是否为公司",
+    "retrieved_evidence": [
+      "Guinea company [sentence 2]: Company of Guinea , a Portuguese company Company of Guinea Company of Guinea",
+      "Shakespeare Company [sentence 2]: English Shakespeare Company English Shakespeare Company English Shakespeare Company",
+      "Shakespeare Company [sentence 4]: Stamford Shakespeare Company Stamford Shakespeare Company Stamford Shakespeare Company",
+      "Guinea company [sentence 4]: Guinea Company ( London ) , an English company",
+      "Shakespeare Company [sentence 0]: The Chesapeake Shakespeare Company The Chesapeake Shakespeare Company The Chesapeake Shakespeare Company",
+      "Steam Navigation Company [sentence 3]: British-India Steam Navigation Company , British shipping company British-India Steam Navigation Company British-India Steam Navigation Company",
+      "Company of Strangers [sentence 0]: Company of Strangers may refer to : Company of Strangers Company of Strangers (group)"
+    ],
+    "elapsed_time": 2.620389999996405,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据均未提及Brazzers，无法判断其是否为公司\"}"
+  },
+  {
+    "id": "15307",
+    "claim": "Tim Roth is an English actor.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据[1]明确说明Tim Roth是英国演员。",
+    "retrieved_evidence": [
+      "Tim Roth [sentence 0]: Timothy Simon Roth ( born 14 May 1961 ) is an English actor and director .",
+      "Tim Matthews [sentence 3]: Tim Matthews ( actor ) ( born 1976 ) , English actor",
+      "Matt Roth (actor) [sentence 0]: Matthew P. `` Matt '' Roth ( born September 15 , 1964 ) is an American actor .",
+      "English [sentence 7]: English national identity , an identity and common culture English national identity English national identity",
+      "English [sentence 5]: English people , an ethnic group of people native to England England England English people English people",
+      "English [sentence 0]: English may refer to :",
+      "Tim Barrett (actor) [sentence 0]: Tim Barrett ( 31 May 1929 -- 20 August 1990 ) was an English actor best remembered for playing Malcolm Harris , Terry 's boss , in Series 3-7 of the classic UK sitcom Terry and June '' . English England actor actor sitcom British sitcom Terry and June Terry and June"
+    ],
+    "elapsed_time": 2.847471699991729,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[1]明确说明Tim Roth是英国演员。\"}"
+  },
+  {
+    "id": "146231",
+    "claim": "Juventus F.C. rejected their traditional black-and-white-striped home uniform in 1903.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "没有证据提及1903年尤文图斯是否拒绝传统黑白条纹球衣",
+    "retrieved_evidence": [
+      "Dreketi F.C. [sentence 5]: Their uniform includes black and white striped shirt .",
+      "Aurora F.C. [sentence 3]: Their uniform is black and yellow vertical striped shirt and black shorts .",
+      "Levuka F.C. [sentence 5]: Their uniform includes blue and white striped shirt .",
+      "Penparcau F.C. [sentence 9]: The clubs home colours are black and white striped shirt with black shorts and socks",
+      "2016–17 Juventus F.C. season [sentence 1]: Juventus re-designed their kit with a different take on the trademark white and black stripes in this season . Juventus Juventus F.C.",
+      "Dunbar United F.C. [sentence 2]: Dunbar United 's home strip ( uniform ) is black and white stripes . Dunbar Dunbar",
+      "Talgarth Rovers F.C. [sentence 4]: The home colours are red and black striped shirts with black shorts and socks , the away being black and blue stripes with white shorts and blue socks ."
+    ],
+    "elapsed_time": 3.8625095000024885,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"没有证据提及1903年尤文图斯是否拒绝传统黑白条纹球衣\"}"
+  },
+  {
+    "id": "184083",
+    "claim": "Ernest Medina participated in the My Lai Massacre.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示他因在美莱村屠杀中的角色被军事法庭审判。",
+    "retrieved_evidence": [
+      "Ernest Medina [sentence 3]: He was court martialed in 1971 for his role in the My Lai Massacre , but acquitted the same year . My Lai Massacre My Lai Massacre",
+      "My Lai (film) [sentence 1]: The documentary details the 1968 My Lai Massacre and its background . My Lai Massacre My Lai Massacre",
+      "The Sound of the Violin in My Lai [sentence 0]: The Sound of the Violin in My Lai ( Vietnamese : Tiếng vĩ cầm ở Mỹ Lai ) is a short film that examines the history and legacy of the My Lai massacre , an incident of the Vietnam War in which hundreds of Vietnamese civilians were massacred by U.S. Army soldiers . Vietnam Vietnam Vietnamese Vietnamese language My Lai massacre My Lai massacre Vietnam War Vietnam War U.S. Army U.S. Army",
+      "Four Hours in My Lai [sentence 0]: Four Hours in My Lai is a 1989 television documentary made by Yorkshire Television concerning the 1968 My Lai Massacre by the U.S. Army during the Vietnam War . television documentary television documentary Yorkshire Television ITV Yorkshire My Lai Massacre My Lai Massacre U.S. Army U.S. Army Vietnam War Vietnam War",
+      "Interviews with My Lai Veterans [sentence 0]: Interviews with My Lai Veterans is a 1970 American short documentary film directed by Joseph Strick featuring firsthand accounts of the My Lai Massacre . Joseph Strick Joseph Strick short short film documentary film documentary film My Lai Massacre My Lai Massacre",
+      "My Lai (film) [sentence 2]: Topics of the video include the men of Charlie Company and the cover-up of the event . Charlie Company My Lai Massacre#1st Platoon.2C Charlie Company cover-up of the event My Lai Massacre#Reporting.2C cover-up and investigations",
+      "Ernest Medina [sentence 2]: He was the commanding officer of Company C , 1st Battalion , 20th Infantry of the 11th Brigade , Americal Division , the unit responsible for the My Lai Massacre of 16 March 1968 . Company Company (military unit) Battalion Battalion 20th Infantry 20th Infantry Regiment (United States) Americal Division Americal Division 11th Brigade 11th Infantry Brigade (United States) My Lai Massacre My Lai Massacre"
+    ],
+    "elapsed_time": 3.0333540000137873,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据显示他因在美莱村屠杀中的角色被军事法庭审判。\"}"
+  },
+  {
+    "id": "63502",
+    "claim": "Viola Davis appeared in Kate & Leopold as Darth Maul.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Viola Davis出演了Kate & Leopold，但无证据表明她饰演Darth Maul，且Darth Maul为星球大战角色，与影片无关。",
+    "retrieved_evidence": [
+      "Darth Maul (comics) [sentence 0]: Darth Maul is a 4-issue comics series published by Dark Horse Comics featuring Darth Maul . Dark Horse Comics Dark Horse Comics Darth Maul Darth Maul",
+      "Darth Maul-COLON- Saboteur [sentence 4]: It has been published in the back of the paperback edition of Michael Reaves ' book , Darth Maul : Shadow Hunter . Michael Reaves Michael Reaves Darth Maul Darth Maul",
+      "Darth Maul-COLON- Saboteur [sentence 7]: The story is about Darth Maul and takes place roughly a year before Star Wars : Episode I -- The Phantom Menace . Star Wars Star Wars Darth Maul Darth Maul",
+      "Darth Maul-COLON- Saboteur [sentence 0]: Darth Maul : Saboteur is a short story by James Luceno , set in the Star Wars universe . James Luceno James Luceno Star Wars Star Wars universe fictional universe Darth Maul Darth Maul",
+      "Darth Maul [sentence 1]: Trained as Darth Sidious 's first apprentice , he serves as a Sith Lord and a master of wielding a double-bladed lightsaber . Darth Sidious Darth Sidious Sith Lord Sith lightsaber lightsaber",
+      "Viola Davis [sentence 6]: She played supporting and minor roles in several films and television series in the late 1990s and early 2000s , including the films Kate & Leopold ( 2001 ) and Far from Heaven ( 2002 ) , and the television series Law & Order : Special Victims Unit . Kate & Leopold Kate & Leopold Far from Heaven Far from Heaven",
+      "Darth Maul [sentence 0]: Darth Maul , later known simply as Maul , is a fictional character in the Star Wars franchise . Star Wars Star Wars fictional character fictional character"
+    ],
+    "elapsed_time": 4.0335575000499375,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Viola Davis出演了Kate & Leopold，但无证据表明她饰演Darth Maul，且Darth Maul为星球大战角色，与影片无关。\"}"
+  },
+  {
+    "id": "226877",
+    "claim": "Jenna Jameson worked as a glamor model and a stripper.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据[1]直接提到她曾做过脱衣舞娘和魅力模特。",
+    "retrieved_evidence": [
+      "Jenna Jameson [sentence 3]: She started acting in erotic videos in 1993 after having worked as a stripper and glamor model . stripper Striptease glamor model Glamour photography",
+      "Briana Loves Jenna [sentence 0]: Briana Loves Jenna is a 2001 pornographic film starring Briana Banks and Jenna Jameson , written and directed by Jay Grdina under the stage name `` Justin Sterling '' . Jenna Jameson Jenna Jameson Briana Banks Briana Banks pornographic film pornographic film Jay Grdina Jay Grdina stage name stage name",
+      "Jenna Jameson filmography [sentence 0]: The following provides a list of the film , television , music video , and video game performances of American pornographic actress Jenna Jameson . American United States pornographic actress pornographic actress Jenna Jameson Jenna Jameson",
+      "Jenna de Rosnay [sentence 0]: Jenna de Rosnay ( born Jenna Severson , 7 March 1963 ) is an American windsurfer , fashion designer , and model . windsurfer windsurfer",
+      "Freddie Jameson [sentence 0]: Freddie Jameson , also known as Fred Jameson , ( born Frederick William Jameson , 4 October 1929 , London ) is an English trumpet player , composer and arranger , who worked for several leading British bandleaders in the 1950s and 1960s .",
+      "Jenna's American Sex Star [sentence 0]: Jenna 's American Sex Star is an adult pay-per-view reality television series hosted by Jenna Jameson on Playboy TV that ran from 2005 until 2006 . Jenna Jameson Jenna Jameson Playboy TV Playboy TV pay-per-view pay-per-view reality television reality television",
+      "Jenna Jameson [sentence 0]: Jenna Jameson ( born Jenna Marie Massoli ; April 9 , 1974 ) is an American entrepreneur , webcam model and former pornographic film actress , who has been called the world 's most famous adult entertainment performer and `` The Queen of Porn '' . entrepreneur entrepreneur webcam model webcam model pornographic film actress pornographic film actress"
+    ],
+    "elapsed_time": 2.7762191999936476,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[1]直接提到她曾做过脱衣舞娘和魅力模特。\"}"
+  },
+  {
+    "id": "227130",
+    "claim": "New Orleans Pelicans compete in the National Football Association.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示新奥尔良鹈鹕队参加的是NBA，而非National Football Association。",
+    "retrieved_evidence": [
+      "History of the New Orleans Pelicans [sentence 1]: The New Orleans Pelicans are an official team in the National Basketball Association ( NBA ) . New Orleans Pelicans New Orleans Pelicans National Basketball Association National Basketball Association",
+      "History of the New Orleans Pelicans [sentence 0]: This article is about the New Orleans Pelicans of the National Basketball Association . New Orleans Pelicans New Orleans Pelicans National Basketball Association National Basketball Association",
+      "2016–17 New Orleans Pelicans season [sentence 0]: The 2016 -- 17 New Orleans Pelicans season was the 15th season of the franchise in the National Basketball Association ( NBA ) . New Orleans Pelicans New Orleans Pelicans National Basketball Association National Basketball Association",
+      "2015–16 New Orleans Pelicans season [sentence 0]: The 2015 -- 16 New Orleans Pelicans season was the 14th season of the franchise in the National Basketball Association ( NBA ) . New Orleans Pelicans New Orleans Pelicans National Basketball Association National Basketball Association",
+      "2014–15 New Orleans Pelicans season [sentence 0]: The 2014 -- 15 New Orleans Pelicans season is the 13th season of the franchise in the National Basketball Association ( NBA ) . New Orleans Pelicans New Orleans Pelicans National Basketball Association National Basketball Association",
+      "2017–18 New Orleans Pelicans season [sentence 0]: The 2017 -- 18 New Orleans Pelicans season will be the 16th season of the franchise in the National Basketball Association ( NBA ) . New Orleans Pelicans New Orleans Pelicans National Basketball Association National Basketball Association",
+      "2013–14 New Orleans Pelicans season [sentence 0]: The 2013 -- 14 New Orleans Pelicans season was the franchise 's 12th season in the National Basketball Association ( NBA ) , and the first under the `` Pelicans '' name . New Orleans Pelicans New Orleans Pelicans National Basketball Association National Basketball Association"
+    ],
+    "elapsed_time": 3.9164928999962285,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示新奥尔良鹈鹕队参加的是NBA，而非National Football Association。\"}"
+  },
+  {
+    "id": "150730",
+    "claim": "Caroline Kennedy is a Catholic.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均未提及Caroline Kennedy的宗教信仰，无法判断",
+    "retrieved_evidence": [
+      "Caroline Kennedy-McCracken [sentence 0]: Caroline Frances Kennedy-McCracken ( born Caroline Frances Kennedy in 1967 ) is an Australian musician and visual artist .",
+      "Kennedy Catholic High School [sentence 0]: Kennedy Catholic High School may refer to :",
+      "Kennedy Catholic High School [sentence 3]: John F. Kennedy Catholic High School ( Burien , Washington )",
+      "Kennedy Catholic High School [sentence 5]: John F. Kennedy Catholic High School ( Somers , New York )",
+      "Kennedy Catholic High School (Hermitage, Pennsylvania) [sentence 0]: Kennedy Catholic High School is a private , Roman Catholic high school in Hermitage , Pennsylvania . Hermitage Hermitage, Pennsylvania Pennsylvania Pennsylvania Roman Catholic Roman Catholic private private school high school high school",
+      "John F. Kennedy Catholic High School (Somers, New York) [sentence 0]: John F. Kennedy Catholic High School is a Roman Catholic , coeducational high school college preparatory school located in Somers , New York . Somers Somers, New York New York New York (state) Roman Catholic Roman Catholic",
+      "John F. Kennedy Catholic High School (Manchester, Missouri) [sentence 0]: John F. Kennedy Catholic High School was a private , Roman Catholic high school in Manchester , Missouri , United States . Manchester Manchester, Missouri Missouri Missouri Roman Catholic Roman Catholic private private school high school high school"
+    ],
+    "elapsed_time": 3.080026000039652,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"所有证据均未提及Caroline Kennedy的宗教信仰，无法判断\"}"
+  },
+  {
+    "id": "134710",
+    "claim": "Starrcade was an annual professional wrestling event that began in 1988.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示第一个Starrcade事件在1983年，并非1988年。",
+    "retrieved_evidence": [
+      "Starrcade (1983) [sentence 0]: Starrcade ' 83 : A Flair for the Gold was the first annual Starrcade professional wrestling event . Starrcade Starrcade professional wrestling professional wrestling",
+      "Starrcade (1998) [sentence 0]: Starrcade ( 1998 ) was the sixteenth annual Starrcade professional wrestling pay-per-view ( PPV ) event . Starrcade Starrcade professional wrestling professional wrestling pay-per-view pay-per-view",
+      "Starrcade (1997) [sentence 0]: Starrcade ( 1997 ) was the fifteenth annual Starrcade professional wrestling pay-per-view ( PPV ) event . Starrcade Starrcade professional wrestling professional wrestling pay-per-view pay-per-view",
+      "Starrcade (1999) [sentence 0]: Starrcade ( 1999 ) was the seventeenth annual Starrcade professional wrestling pay-per-view ( PPV ) event . Starrcade Starrcade professional wrestling professional wrestling pay-per-view pay-per-view",
+      "Starrcade (1996) [sentence 0]: Starrcade ( 1996 ) was the fourteenth annual Starrcade professional wrestling pay-per-view ( PPV ) event . Starrcade Starrcade professional wrestling professional wrestling pay-per-view pay-per-view",
+      "Starrcade (1991) [sentence 0]: Starrcade ( 1991 ) : Battlebowl - The Lethal Lottery was the ninth annual Starrcade professional wrestling pay-per-view ( PPV ) event . Starrcade Starrcade professional wrestling professional wrestling pay-per-view pay-per-view",
+      "Starrcade (1990) [sentence 0]: Starrcade ( 1990 ) was the eighth annual Starrcade professional wrestling pay-per-view ( PPV ) event produced by World Championship Wrestling ( WCW ) . World Championship Wrestling World Championship Wrestling Starrcade Starrcade professional wrestling professional wrestling pay-per-view pay-per-view"
+    ],
+    "elapsed_time": 2.9429073999635875,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示第一个Starrcade事件在1983年，并非1988年。\"}"
+  },
+  {
+    "id": "105310",
+    "claim": "Jack Falahee is a person who acts.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据[1]明确说明Jack Falahee是一名美国演员。",
+    "retrieved_evidence": [
+      "Jack Falahee [sentence 0]: Jack Ryan Falahee ( born February 20 , 1989 ) is an American actor .",
+      "Jack-in-Irons [sentence 0]: Jack-In-Irons is a mythical giant of Yorkshire lore who haunts lonely roads . giant Giant (mythology) Yorkshire Yorkshire Jack Jack (given name)",
+      "Jack Robinson (mythical person) [sentence 2]: The normal usage is , '' ( something is done ) faster than you can say Jack Robinson '' or otherwise `` before you can say Jack Robinson . '' usage usage",
+      "David Jack (disambiguation) [sentence 10]: David Jack ( businessman ) ( 1822 -- 1909 ) , aka David Jacks , first person to mass market Monterey Jack cheese David Jack David Jack",
+      "Random Acts of Senseless Violence [sentence 0]: Random Acts of Senseless Violence is a dystopian and speculative fiction novel by Jack Womack . Jack Womack Jack Womack dystopian dystopian speculative fiction speculative fiction",
+      "David Jack (disambiguation) [sentence 8]: Sir David Jack ( scientist ) ( 1924 -- 2011 ) , Scottish pharmacologist who became research and development director of Glaxo David Jack David Jack",
+      "Jack Robinson (mythical person) [sentence 0]: Jack Robinson is a name present in a common figure of speech used to represent quickness ."
+    ],
+    "elapsed_time": 3.1034279000014067,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[1]明确说明Jack Falahee是一名美国演员。\"}"
+  },
+  {
+    "id": "114567",
+    "claim": "Seohyun is a dog.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Seohyun是韩国歌手，并非狗。",
+    "retrieved_evidence": [
+      "Dirt Dog (disambiguation) [sentence 0]: Dirt Dog may refer to : Dirt Dog Dirt Dog",
+      "Dirt Dog (disambiguation) [sentence 3]: Dirt Dog , an athletic nickname given to baseball players Dirt Dog Dirt Dog",
+      "Dirt Dog (disambiguation) [sentence 5]: Dirt Dog ( rapper ) , one of several pseudonyms for Ol' Dirty Bastard Dirt Dog Dirt Dog",
+      "Seohyun discography [sentence 0]: Seohyun ( born Seo Joo-hyun ) is a South Korean singer , member of Girls ' Generation and its subgroup Girls ' Generation-TTS . Seohyun Seohyun",
+      "Don't Say No (Seohyun EP) [sentence 0]: Do n't Say No is the debut extended play by South Korean singer Seohyun . Seohyun Seohyun Korean Korean language extended play extended play",
+      "Don't Say No (Seohyun EP) [sentence 2]: The EP marked the official solo debut of Seohyun , who had been known as a member of South Korean girl group Girls ' Generation for nearly ten years . Seohyun Seohyun Korean Korean language",
+      "Eskimo dog [sentence 0]: Eskimo dog might refer to : Eskimo Eskimo"
+    ],
+    "elapsed_time": 3.302663200011011,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Seohyun是韩国歌手，并非狗。\"}"
+  },
+  {
+    "id": "71986",
+    "claim": "Steve Wozniak was born after the Apple II came out.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及沃兹尼亚克的出生日期，无法判断是否晚于Apple II发布",
+    "retrieved_evidence": [
+      "Apple II series [sentence 0]: The Apple II series ( trademarked with square brackets as `` Apple ] [ '' and rendered on later models as `` Apple / / '' ) is a family of home computers , one of the first highly successful mass-produced text command microcomputer products , designed primarily by Steve Wozniak , manufactured by Apple Computer ( now Apple Inc. ) and introduced in 1977 with the original Apple II . microcomputer microcomputer Steve Wozniak Steve Wozniak original Apple II Apple II",
+      "Steve Wozniak [sentence 4]: Wozniak single-handedly developed the 1976 Apple I , which was the computer that launched Apple . Apple I Apple I",
+      "Apple II system clocks [sentence 1]: A clock/calendar did not become standard in the Apple II line of computers until 1987 with the introduction of the Apple IIGS . Apple II Apple II Apple IIGS Apple IIGS",
+      "Apple II peripheral cards [sentence 0]: The Apple II line of computers supported a number of Apple II peripheral cards , expansion cards which plugged into slots on the motherboard , and added to and extended the functionality of the base system . Apple II Apple II expansion cards expansion cards Apple Apple Inc. peripheral peripheral",
+      "Apple II [sentence 0]: The Apple II is an 8-bit home computer , one of the first highly successful mass-produced microcomputer products , designed primarily by Steve Wozniak ( Steve Jobs oversaw the development of the Apple II 's foam-molded plastic case and Rod Holt developed the switching power supply ) . 8-bit 8-bit home computer home computer microcomputer microcomputer Steve Wozniak Steve Wozniak Steve Jobs Steve Jobs Rod Holt Rod Holt switching power supply Switched-mode power supply",
+      "Apple II system clocks [sentence 0]: Apple II system clocks , also known as real-time clocks , were commodities in the early days of computing . Apple II Apple II",
+      "Apple II peripheral cards [sentence 3]: All Apple II models except the Apple IIc had at least seven 50-pin expansion slots , labeled Slots 1 though 7 . Apple II Apple II Apple IIc Apple IIc Apple Apple Inc."
+    ],
+    "elapsed_time": 4.68257280002581,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及沃兹尼亚克的出生日期，无法判断是否晚于Apple II发布\"}"
+  },
+  {
+    "id": "221085",
+    "claim": "A&E is a cable and satellite television network.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及A&E，无法判断其是否为有线和卫星电视网络。",
+    "retrieved_evidence": [
+      "TLC (TV network) [sentence 0]: TLC is an American basic cable and satellite television network that is owned by Discovery Communications . Discovery Communications Discovery Communications basic cable Cable television in the United States#Basic cable satellite satellite television television network television network",
+      "U.S. Military Television Network [sentence 0]: U.S. Military Television Network is a planned specialty television channel distributed through satellite television and cable television companies . satellite television satellite television cable television cable television",
+      "Pivot (TV network) [sentence 0]: Pivot was an American digital cable and satellite television network owned by Participant Media . Participant Media Participant Media American United States digital cable digital cable satellite television satellite television network television network",
+      "Cable television [sentence 7]: A `` cable channel '' ( sometimes known as a `` cable network '' ) is a television network available via cable television . television television",
+      "Vision Interfaith Satellite Network [sentence 0]: The Vision Interfaith Satellite Network ( VISN ) was an American religious cable and satellite television network that was owned by the interfaith group National Interfaith Cable Coalition , in cooperation with cable operators . American United States religious religious broadcasting cable cable television satellite satellite television television network television network",
+      "Cartoon Network (South Korea) [sentence 0]: Cartoon Network South Korea is the South Korean version of the original American Cartoon Network television channel in the United States and is a cable and satellite television channel created by Turner Broadcasting , a unit of Time Warner which primarily shows animated programming . Cartoon Network Cartoon Network cable cable television satellite satellite television television channel television channel Turner Broadcasting Turner Broadcasting Time Warner Time Warner animated animated",
+      "Eleven Sports Network (United States) [sentence 0]: Eleven Sports Network is an American sports-oriented cable and satellite television channel . Eleven Sports Network Eleven Sports Network American United States sports-oriented List of sports television channels cable cable television satellite satellite television television channel television channel Eleven Sports Eleven Sports"
+    ],
+    "elapsed_time": 2.472424299980048,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及A&E，无法判断其是否为有线和卫星电视网络。\"}"
+  },
+  {
+    "id": "71853",
+    "claim": "L.A. Reid has served as the president of a record label.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据仅提到L.A. Reid是CEO和联合创始人，未明确提及他曾担任任何唱片公司的总裁。",
+    "retrieved_evidence": [
+      "T. Patrick Reid [sentence 2]: He served as president of the Ontario Mining Association from 1987 to 2004 and has served on the boards of several mining companies . Ontario Ontario",
+      "W.T. Reid [sentence 0]: William Thomas Reid ( 1842 -- 1922 ) was born in Jacksonville , Illinois and served as the Fourth President of the University of California from 1881 to 1885 .",
+      "Duke Reid [sentence 0]: Arthur `` Duke '' Reid CD ( 21 July 1915 -- 1 January 1975 ) was a Jamaican record producer , DJ and label owner . DJ DJ label record label CD Order of Distinction record producer record producer",
+      "Zoo Entertainment (record label) [sentence 0]: Zoo Entertainment was an American record label formed in 1990 by Lou Maglia . American United States record label record label Lou Maglia Lou Maglia",
+      "Duke Reid [sentence 4]: In the 1960s , Reid founded record label Treasure Isle , named after his liquor store , that produced ska and rocksteady music . rocksteady rocksteady label record label ska ska",
+      "L.A. Reid [sentence 3]: Reid was also the founder and CEO of Hitco Music Publishing and the co-founder of LaFace Records . LaFace LaFace Records LaFace Records LaFace Records",
+      "Benny Reid [sentence 0]: Benny Reid is a jazz musician and saxophonist who records for the independent record label Concord Music Group on their Concord Records label . saxophonist saxophonist Concord Records Concord Records jazz jazz independent record label independent record label Concord Music Group Concord Music Group"
+    ],
+    "elapsed_time": 5.902683300024364,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据仅提到L.A. Reid是CEO和联合创始人，未明确提及他曾担任任何唱片公司的总裁。\"}"
+  },
+  {
+    "id": "163980",
+    "claim": "Veeram is something other than an Indian Tamil film.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据[2]指出Veeram（2014 film）是一部泰米尔电影，直接反驳了陈述",
+    "retrieved_evidence": [
+      "Ravichandran (Tamil film director) [sentence 0]: Ravichandran is an Indian film director , who has directed Tamil films .",
+      "Veeram [sentence 3]: Veeram ( 2014 film ) , 2014 Tamil film",
+      "Indian (1996 film) [sentence 0]: Indian ( Tamil : இந்தியன் ) is a 1996 Indian Tamil vigilante crime thriller film written and directed by Shankar and produced by A. M. Rathnam . A. M. Rathnam A. M. Rathnam Tamil Tamil language vigilante vigilante crime crime thriller film thriller film Shankar S. Shankar",
+      "Veeram [sentence 5]: Veeram ( 2016 film ) , upcoming trilingual film",
+      "Veeram Vilanja Mannu [sentence 0]: Veeram Velanja Mannu is a 1998 Tamil film directed by Kasthuri Raja featuring Vijayakanth , Roja and Kushboo in the lead roles . Kasthuri Raja Kasthuri Raja Vijayakanth Vijayakanth Kushboo Kushboo Roja Roja (actress) Tamil Tamil language Tamil film Tamil film",
+      "Veeram (2016 film) [sentence 0]: Veeram ( Valour ) is a 2016 Indian epic historical drama film written and directed by Jayaraj . Jayaraj Jayaraj epic Epic film historical drama Historical period drama",
+      "Veeram [sentence 0]: Veeram may refer to :"
+    ],
+    "elapsed_time": 6.8905754999723285,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据[2]指出Veeram（2014 film）是一部泰米尔电影，直接反驳了陈述\"}"
+  },
+  {
+    "id": "185193",
+    "claim": "Home for the Holidays stars an American actress.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及Home for the Holidays作为影视作品及其主演信息，无法判断",
+    "retrieved_evidence": [
+      "Home for the Holidays [sentence 0]: Home for the Holidays may refer to :",
+      "Home for the Holidays (tour) [sentence 0]: Home for the Holidays was small concerts by Dream Theater during the winter holidays . Dream Theater Dream Theater",
+      "Minor American Revolution holidays [sentence 0]: The following are minor or locally celebrated holidays related to the American Revolution . American Revolution American Revolution",
+      "Holidays at Home [sentence 0]: Holidays at Home is a 2005 program released by the BBC . BBC BBC",
+      "American [sentence 3]: American , an adjective for something of , from , or related to the United States United States United States",
+      "American [sentence 0]: American ( s ) may refer to :",
+      "Home for the Holidays (Lynn Anderson album) [sentence 0]: Home for the Holidays is a Christmas album by Country music singer Lynn Anderson , released in 1999 . Lynn Anderson Lynn Anderson Country music Country music"
+    ],
+    "elapsed_time": 4.7877787000034004,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及Home for the Holidays作为影视作品及其主演信息，无法判断\"}"
+  },
+  {
+    "id": "39437",
+    "claim": "Taran Killam is an American writer.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据[3]明确称Taran Killam为美国演员、喜剧演员和作家。",
+    "retrieved_evidence": [
+      "Killam [sentence 14]: Taran Killam , American comic actor Taran Killam Taran Killam",
+      "Killam [sentence 0]: Killam is a surname .",
+      "Taran Killam [sentence 0]: Taran Hourie Killam ( born April 1 , 1982 ) is an American actor , comedian , and writer .",
+      "Killam-Sedgewick/Flagstaff Regional Airport [sentence 0]: Killam/Killam-Sedgewick Airport , , is located 3 NM east of Killam , Alberta , Canada . Killam Killam, Alberta Alberta Alberta Canada Canada",
+      "Killam [sentence 4]: Albert Clements Killam , Canadian lawyer Albert Clements Killam Albert Clements Killam",
+      "Dorothy J. Killam [sentence 1]: She was the wife of Canadian financier Izaak Walton Killam . Izaak Walton Killam Izaak Walton Killam",
+      "American [sentence 7]: American English , the set of varieties of the English language native to the United States United States United States American English American English"
+    ],
+    "elapsed_time": 2.9437194999773055,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据[3]明确称Taran Killam为美国演员、喜剧演员和作家。\"}"
+  },
+  {
+    "id": "34412",
+    "claim": "Jayasudha is an actor that stars in Daag.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据仅显示Jayasudha出演了Daag的泰卢固语重拍版，未提及她直接出演名为Daag的电影。",
+    "retrieved_evidence": [
+      "Daag (1952 film) [sentence 5]: Dilip Kumar won the first ever Filmfare Award in the Best Actor category for his performance in this film . Dilip Kumar Dilip Kumar Filmfare Award Filmfare Award Best Actor category Filmfare Best Actor Award",
+      "Aag Aur Daag [sentence 0]: Aag Dur Daag is a 1970 Hindi film directed by A. Salaam . Hindi Bollywood 1970 1970 in film",
+      "Daag [sentence 0]: Daag may refer to :",
+      "Daag (1973 film) [sentence 10]: The film was later remade into the Telugu film Vichitra Jeevitham ( 1978 ) starring Akkineni Nageswara Rao , Vanisri , and Jayasudha . Telugu Cinema of Andhra Pradesh Vichitra Jeevitham Vichitra Jeevitham Akkineni Nageswara Rao Akkineni Nageswara Rao Vanisri Vanisri Jayasudha Jayasudha",
+      "Aag Aur Daag [sentence 1]: The film stars Joy Mukherjee and Madan Puri . Joy Mukherjee Joy Mukherjee Madan Puri Madan Puri",
+      "Gehra Daag [sentence 4]: The film stars Rajendra Kumar , Mala Sinha , Lalita Pawar , Usha Kiron , Madan Puri and Manmohan Krishna . film film",
+      "Daag (1952 film) [sentence 1]: The film stars Dilip Kumar , Nimmi and Lalita Pawar in lead roles . Dilip Kumar Dilip Kumar Nimmi Nimmi Lalita Pawar Lalita Pawar"
+    ],
+    "elapsed_time": 6.703868600015994,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据仅显示Jayasudha出演了Daag的泰卢固语重拍版，未提及她直接出演名为Daag的电影。\"}"
+  },
+  {
+    "id": "101555",
+    "claim": "XHamster's The Sex Factor forces eight men and eight women to battle to become a porn star.",
+    "gold_label": "insufficient",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据表明八男八女在The Sex Factor中竞争成为色情明星。",
+    "retrieved_evidence": [
+      "XHamster [sentence 6]: The site produces The Sex Factor , a reality series in which men and women compete to become porn stars . The Sex Factor The Sex Factor porn stars porn stars",
+      "The Sex Factor [sentence 0]: The Sex Factor is an online reality TV series produced by xHamster where eight men and eight women compete to become a porn star . xHamster xHamster reality TV reality TV porn star porn star",
+      "The Sex Factor [sentence 1]: The sixteen contestants supposedly have never had sex on camera prior to the series .",
+      "Star Wars Episode I-COLON- Battle for Naboo [sentence 0]: Star Wars Episode I : Battle for Naboo ( known as Star Wars : Battle for Naboo on the PC ) is an arcade-style action game co-developed by Factor 5 and LucasArts ; LucasArts supplied most of the art and level-design , while Factor 5 provided the programming , tools , sound , and most of the cut-scene and art post-production work . Factor 5 Factor 5 LucasArts LucasArts arcade-style Arcade game#Arcade genre action game action game Naboo Naboo",
+      "Women's pornography [sentence 0]: Women-oriented pornography is sometimes referred to as sex-positive pornography . pornography pornography sex-positive sex-positive",
+      "Women's pornography [sentence 1]: Women 's porn is often produced by women and aimed specifically at the female market -- rejecting the view that men are turned on by porn , but women only by a box of chocolates . market market (economics)",
+      "The X Factor-COLON- Battle of the Stars [sentence 0]: The X Factor : Battle of the Stars was a UK celebrity special edition of The X Factor , which screened on ITV , started on 29 May 2006 and lasting for eight consecutive nights . ITV ITV (TV network) The X Factor The X Factor (UK)"
+    ],
+    "elapsed_time": 5.24629450001521,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据表明八男八女在The Sex Factor中竞争成为色情明星。\"}"
+  },
+  {
+    "id": "150217",
+    "claim": "John Dolmayan was born on July 15, 1873.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据指出John Dolmayan出生于1973年7月15日，而非1873年",
+    "retrieved_evidence": [
+      "John Dolmayan [sentence 0]: John Hovig Dolmayan ( Ջոն Դոլմայան , born July 15 , 1973 ) is a Lebanese-born Armenian -- American songwriter and drummer . American American Recordings (US)",
+      "John Robson (footballer, born 1950) [sentence 0]: John Robson ( 15 July 1950 -- 12 May 2004 ) was an English footballer footballer association football",
+      "John Dolmayan [sentence 2]: Dolmayan is also the drummer for the band Indicator and former drummer for Scars on Broadway . Scars on Broadway Scars on Broadway",
+      "July [sentence 6]: The second half of the year commences in July . year year",
+      "July [sentence 11]: Spring lambs , born in late winter or early spring , are usually sold before July 1 . Spring lambs Lamb and mutton#Classifications",
+      "John Wheeler (cricketer, born 1844) [sentence 0]: John Wheeler ( December 9 , 1844 -- September 22 , 1908 ) was an English first-class cricketer active 1873 -- 87 who played for Nottinghamshire . English English people Nottinghamshire Nottinghamshire County Cricket Club",
+      "John Dolmayan [sentence 4]: Loudwire listed him as one of the Top 50 Hard Rock + Metal Drummers Of All Time , with Dolmayan being ranked at # 22 . Loudwire Loudwire"
+    ],
+    "elapsed_time": 3.34827120002592,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据指出John Dolmayan出生于1973年7月15日，而非1873年\"}"
+  },
+  {
+    "id": "202783",
+    "claim": "Despicable Me 2 was directed by a lake.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及导演信息，无法判断是否由湖执导。",
+    "retrieved_evidence": [
+      "Despicable Me (franchise) [sentence 3]: It began with the 2010 film , Despicable Me , and its 2013 sequel , Despicable Me 2 . Despicable Me Despicable Me Despicable Me 2 Despicable Me 2",
+      "Despicable Me 2 [sentence 9]: Despicable Me 2 premiered on June 5 , 2013 in Australia , and was theatrically released in the United States on July 3 , 2013 . Australia Australia Despicable Me Despicable Me",
+      "Despicable Me 3 [sentence 1]: It will be the third installment in the Despicable Me film series , and the sequel to Despicable Me 2 ( 2013 ) . Despicable Me 2 Despicable Me 2",
+      "Despicable Me (franchise) [sentence 0]: Despicable Me is a computer-animated comedy film franchise produced by Illumination Entertainment and distributed by Universal Pictures . Illumination Entertainment Illumination Entertainment Despicable Me Despicable Me computer-animated computer animation comedy comedy film film franchise Media franchise Universal Pictures Universal Studios",
+      "Despicable Me [sentence 9]: It launched the Despicable Me franchise with a series of films , including the sequel Despicable Me 2 in 2013 , and the prequel Minions released in 2015 featuring Gru 's Minions as the main characters . Despicable Me 2 Despicable Me 2 Minions Minions (Despicable Me)",
+      "Minions (Despicable Me) [sentence 0]: Minions are the numerous creatures that appear in the Despicable Me franchise , which began with the eponymous 2010 film . Minions Minions (film) Despicable Me Despicable Me (franchise) eponymous 2010 film Despicable Me",
+      "Despicable Me 2 [sentence 0]: Despicable Me 2 is a 2013 American 3D computer-animated comedy film and the sequel to the 2010 animated film Despicable Me . 3D 3D film computer-animated Computer animation comedy film comedy film Despicable Me Despicable Me"
+    ],
+    "elapsed_time": 2.6692757999990135,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及导演信息，无法判断是否由湖执导。\"}"
+  },
+  {
+    "id": "228344",
+    "claim": "Island Records is a music school.",
+    "gold_label": "insufficient",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "所有证据均显示Island Records是唱片公司，而非音乐学校。",
+    "retrieved_evidence": [
+      "Island Records (disambiguation) [sentence 12]: The Island Def Jam Music Group , the name of the Island Records group after its merger with Def Jam Music Island Records Island Records The Island Def Jam Music Group The Island Def Jam Music Group",
+      "Island Records Australia [sentence 0]: Island Records Australia was launched in 2007 by Universal Music Australia , headed by Michael Taylor . Universal Music Australia Universal Music Australia Island Records Island Records",
+      "The Island Def Jam Music Group [sentence 2]: On April 1 , 2014 , Universal Music announced that Island Def Jam 's operations would be split between three entities : Island Records , Motown Records , and Def Jam Recordings Island Records Island Records Def Jam Recordings Def Jam Recordings Motown Records Motown Universal Music Universal Music Group",
+      "Island Records (disambiguation) [sentence 0]: Island Records may refer to the following music industry record labels : Island Records Island Records",
+      "Island Records (disambiguation) [sentence 2]: Island Records founded in Jamaica in 1959 , and its subsidiary labels : Island Records Island Records",
+      "The Island Def Jam Music Group [sentence 0]: The Island Def Jam Music Group ( IDJMG ) was an American record label group formed in 1998 , combining the operations of over 14 record labels including Island Records , Def Jam Recordings , and Mercury Records . record label record label Island Records Island Records Def Jam Recordings Def Jam Recordings Mercury Records Mercury Records",
+      "Island Records [sentence 3]: Both Island and another label recently acquired by PolyGram , A&M Records , were both at the time the largest independent record labels in history , with Island in particular having exerted a major influence on the progressive UK music scene in the early 1970s . PolyGram PolyGram A&M Records A&M Records independent Independent music"
+    ],
+    "elapsed_time": 3.4793958000373095,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"所有证据均显示Island Records是唱片公司，而非音乐学校。\"}"
+  },
+  {
+    "id": "80124",
+    "claim": "Sikkim is a part of the World Bank.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及锡金与世界银行的关系",
+    "retrieved_evidence": [
+      "World Bank [sentence 2]: The World Bank is a component of the World Bank Group , which is part of the United Nations system . World Bank Group World Bank Group",
+      "World Bank's Inspection Panel [sentence 0]: The Inspection Panel is an independent accountability mechanism of the World Bank . World Bank World Bank",
+      "State Bank of Sikkim [sentence 1]: The Bank operates within the jurisdiction of the State of Sikkim and in addition to banking services , State Bank of Sikkim handles treasury functions of State Government of Sikkim . Sikkim Sikkim Government of Sikkim Government of Sikkim",
+      "World Bank Infoshop [sentence 13]: As of 2010 World Bank Publications ( the World Bank Group 's publishing organization ) was recovering roughly two-thirds of the costs of operating the store through sales -- in part , because the publications of the World Bank are also made available free of charge online . World Bank World Bank",
+      "World Bank [sentence 5]: The World Bank 's stated official goal is the reduction of poverty . reduction of poverty poverty alleviation",
+      "World Bank Infoshop [sentence 16]: In October 2012 , Occupy D.C. blockaded the doors of the InfoShop as a part of a protest against the World Bank , Verizon , Wells Fargo , and PNC Bank . World Bank World Bank Verizon Verizon Wells Fargo Wells Fargo PNC Bank PNC Bank",
+      "World Bank's Inspection Panel [sentence 1]: It was established in September 1993 by the World Bank Board of Directors , and started operations on August 1 , 1994 . World Bank World Bank Board of Directors Board of Directors"
+    ],
+    "elapsed_time": 3.5425884999567643,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及锡金与世界银行的关系\"}"
+  },
+  {
+    "id": "159944",
+    "claim": "Christa McAuliffe taught social studies at Concord High School.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据6明确指出她在新罕布什尔州的Concord High School担任社会研究教师",
+    "retrieved_evidence": [
+      "Concord High School (North Carolina) [sentence 0]: Concord High School is a comprehensive public high school in Concord , North Carolina . Concord Concord, North Carolina high school high school",
+      "Concord High School (North Carolina) [sentence 3]: Concord High School is also a half regular high school and half IB . Concord Concord, North Carolina high school high school IB International Baccalaureate",
+      "Concord High School [sentence 8]: Concord High School ( Concord , California )",
+      "Concord High School (New Hampshire) [sentence 0]: Concord High School is a high school in Concord , New Hampshire , in the United States . Concord Concord, NH New Hampshire New Hampshire High School Secondary education in the United States",
+      "Concord High School [sentence 6]: Concord High School ( Arkansas ) , Concord , Arkansas",
+      "Christa McAuliffe [sentence 4]: She took a teaching position as a social studies teacher at Concord High School in New Hampshire in 1983 . Concord High School Concord High School (New Hampshire) New Hampshire New Hampshire",
+      "Concord High School (Sydney) [sentence 0]: Concord High School is a co-educational high school in Sydney , Australia . Australia Australia co-educational mixed-sex education high school high school Sydney Sydney"
+    ],
+    "elapsed_time": 3.0718127000145614,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据6明确指出她在新罕布什尔州的Concord High School担任社会研究教师\"}"
+  },
+  {
+    "id": "56669",
+    "claim": "Ron Weasley is a President.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中没有提到 Ron Weasley 是总统，所有提及的 Ron 都是其他人。",
+    "retrieved_evidence": [
+      "Ron Gordon [sentence 0]: Ron Gordon is an American entrepreneur and former president of Atari . Atari Atari, Inc.",
+      "Ron Carey [sentence 5]: Ron Carey ( labor leader ) , former president of the Teamsters union",
+      "Ron Weasley [sentence 4]: Ron is present in most of the action throughout the series .",
+      "Ron Smale [sentence 0]: Ron Smale is the president of the Ontario Soccer Association . Ontario Soccer Association Ontario Soccer Association",
+      "Jim Smith (President of USA Hockey) [sentence 0]: Jim Smith is the current President of USA Hockey . USA Hockey USA Hockey",
+      "Jim Smith (President of USA Hockey) [sentence 2]: He succeeds Ron DeGregorio , the fourth president of USA Hockey who retired after 12 years in the position . USA Hockey USA Hockey Ron DeGregorio Ron DeGregorio",
+      "Draft Ron Paul movement [sentence 0]: The Draft Ron Paul movement refers to any of several grassroots efforts to convince United States Congressman Ron Paul of Texas to run for particular office , often president of the United States , as in the 2008 and 2012 elections . grassroots grassroots Ron Paul Ron Paul Texas Texas president of the United States president of the United States 2008 United States presidential election, 2008 2012 elections United States presidential election, 2012"
+    ],
+    "elapsed_time": 2.4734150000149384,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中没有提到 Ron Weasley 是总统，所有提及的 Ron 都是其他人。\"}"
+  },
+  {
+    "id": "80205",
+    "claim": "Reign Over Me was released in 2017.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "影片实际于2007年发行",
+    "retrieved_evidence": [
+      "2017 Seattle Reign FC season [sentence 0]: The 2017 Seattle Reign FC season is the club 's fifth season of play and their fifth season in the National Women 's Soccer League , the top division of women 's soccer in the United States . Seattle Reign FC Seattle Reign FC 2017 2017 National Women's Soccer League season",
+      "Don't Let Me Cross Over [sentence 2]: `` Do n't Let Me Cross Over '' has become a country-music standard .",
+      "Reign Over Me [sentence 4]: Distributed by Columbia Pictures , the film was released on March 23 , 2007 . Columbia Pictures Columbia Pictures",
+      "Reign Over Me [sentence 5]: The film was released to DVD , and Blu-ray on October 9 , 2007 . Blu-ray Blu-ray",
+      "All Over Me (Chocolate Starfish song) [sentence 0]: `` All Over Me '' is a song recorded by Australian rock group , Chocolate Starfish . Chocolate Starfish Chocolate Starfish rock Rock music",
+      "Love, Reign o'er Me [sentence 0]: `` Love , Reign o'er Me '' , subtitled `` Pete 's Theme '' , is a song by English rock band The Who . The Who The Who rock rock music",
+      "You're Living All Over Me [sentence 0]: You 're Living All Over Me is the second studio album by American alternative rock band Dinosaur Jr. . Dinosaur Dinosaur (album) alternative rock alternative rock"
+    ],
+    "elapsed_time": 2.371708100021351,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"影片实际于2007年发行\"}"
+  },
+  {
+    "id": "43776",
+    "claim": "Colin Kaepernick is a poker player.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据均与Colin Kaepernick无关，无法判断其是否为扑克玩家。",
+    "retrieved_evidence": [
+      "Poker Player [sentence 0]: Poker Player , formerly Total Gambler , is a monthly British poker magazine . Poker Poker poker poker",
+      "Paul Jackson (poker player) [sentence 1]: is an English professional poker player from Birmingham . English England poker poker Birmingham Birmingham",
+      "Henry Green (poker player) [sentence 0]: Henry Green was a road gambler and poker player from Alabama . poker poker",
+      "Billy Baxter (poker player) [sentence 1]: He has won numerous tournament titles in his career as a professional poker player , including seven World Series of Poker bracelets . poker poker",
+      "Billy Baxter (poker player) [sentence 0]: William E. Baxter , Jr. ( born 1940 ) is an American professional poker player and sports bettor . American United States poker poker sports bettor sports bettor",
+      "Gary Benson (poker player) [sentence 1]: He has won a World Series of Poker bracelet in addition to other titles as a poker player . poker poker World Series of Poker World Series of Poker",
+      "Gary Benson (poker player) [sentence 0]: Gary Benson ( born 1957 , in Sydney , Australia ) is a professional poker player and sports bettor . Sydney Sydney Australia Australia poker poker sports bettor Sports betting"
+    ],
+    "elapsed_time": 2.4199081999831833,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据均与Colin Kaepernick无关，无法判断其是否为扑克玩家。\"}"
+  },
+  {
+    "id": "79538",
+    "claim": "Sheryl Lee has yet to appear in a film as of 2016.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提及Sheryl Lee在2016年之前的电影出演情况，无法判断",
+    "retrieved_evidence": [
+      "Kitty (2016 film) [sentence 2]: It was screened in the International Critics ' Week section at the 2016 Cannes Film Festival . Cannes 2016 Cannes Film Festival 2016 Cannes Film Festival 2016 Cannes Film Festival",
+      "A Man and a Woman (2016 film) [sentence 0]: A Man and a Woman is a 2016 South Korean romance film directed by Lee Yoon-ki . Lee Yoon-ki Lee Yoon-ki romance film romance film",
+      "She Has a Name (film) [sentence 0]: She Has a Name is a 2016 Canadian drama thriller film directed by Daniel Kooman and Matthew Kooman and written by Andrew Kooman , based on the play of same name by Andrew . Andrew Kooman Andrew Kooman She Has a Name She Has a Name drama drama thriller film thriller film of same name She Has a Name",
+      "Kitty (2016 film) [sentence 1]: The film stars Ione Skye , Lee Meriwether , and Edie Yvonne . Ione Skye Ione Skye Lee Meriwether Lee Meriwether",
+      "Sheryl Lee [sentence 0]: Sheryl Lynn Lee ( born April 22 , 1967 ) is a German-born film , stage , and television actress . German Germany",
+      "She Has a Name (film) [sentence 1]: The film stars Will Yun Lee , Eugenia Yuan , Teresa Ting , Gil Bellows , and Giovanni Mocibob . Will Yun Lee Will Yun Lee Eugenia Yuan Eugenia Yuan Gil Bellows Gil Bellows",
+      "Sheryl Lee Ralph [sentence 0]: Sheryl Lee Ralph ( born December 30 , 1956 ) is an American actress , singer , and activist ."
+    ],
+    "elapsed_time": 4.837237799947616,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提及Sheryl Lee在2016年之前的电影出演情况，无法判断\"}"
+  },
+  {
+    "id": "172478",
+    "claim": "Matteo Renzi is German.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示Matteo Renzi是意大利人，而非德国人",
+    "retrieved_evidence": [
+      "Renzi Cabinet [sentence 0]: The Renzi Cabinet , led by Matteo Renzi , was the 63rd cabinet of the Italian Republic . Matteo Renzi Matteo Renzi Italian Republic Italy",
+      "Renzi (surname) [sentence 14]: Eva Renzi ( 1944 -- 2005 ) , German actress Eva Renzi Eva Renzi",
+      "Renzi (surname) [sentence 0]: Renzi is an Italian surname .",
+      "Eva Renzi [sentence 0]: Eva Renzi ( 3 November 1944 -- 16 August 2005 ) was a German actress and the mother of Anouschka Renzi . Anouschka Renzi Anouschka Renzi",
+      "German [sentence 3]: The German language , mainly spoken in Germany , Austria and Switzerland German language German language Germany Germany",
+      "Matteo [sentence 3]: Matteo can also be used as a patronymic surname , often in the forms of de Matteo , De Matteo or DeMatteo , meaning '' [ descendant ] of Matteo '' . patronymic patronymic",
+      "Matteo [sentence 2]: The Hebrew meaning of Matteo is ` gift of God . ' Hebrew Hebrew"
+    ],
+    "elapsed_time": 3.1467030000058003,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示Matteo Renzi是意大利人，而非德国人\"}"
+  },
+  {
+    "id": "88464",
+    "claim": "The Road to El Dorado stars Tim Allen.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据均未提及电影主演信息",
+    "retrieved_evidence": [
+      "The Road to El Dorado [sentence 6]: The film follows two con artists , who after winning the map to El Dorado escape from Spain . El Dorado El Dorado Spain Spain",
+      "The Road to El Dorado [sentence 8]: Released on March 31 , 2000 , The Road to El Dorado grossed $ 76.4 million worldwide on a $ 95 million budget . El Dorado El Dorado",
+      "Middletown, El Dorado County, California [sentence 0]: Middletown is a former settlement and mining camp in El Dorado County , California . El Dorado County El Dorado County, California California California",
+      "Middletown, El Dorado County, California [sentence 1]: It was located 2 mi to 3 mi from Placerville on the road to Cold Springs . Placerville Placerville, California Cold Springs Cold Springs, El Dorado County, California",
+      "El Dorado [sentence 1]: The legends surrounding El Dorado changed over time , as it went from being a man , to a city , to a kingdom , and then finally an empire .",
+      "Tim Allen [sentence 0]: Timothy Allen Dick ( born June 13 , 1953 ) , known professionally as Tim Allen , is an American actor , comedian and author .",
+      "The Road [sentence 3]: The book was adapted to a film of the same name in 2009 , directed by John Hillcoat . adapted film adaptation film of the same name The Road (2009 film) John Hillcoat John Hillcoat"
+    ],
+    "elapsed_time": 2.9535031999694183,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据均未提及电影主演信息\"}"
+  },
+  {
+    "id": "60977",
+    "claim": "The highest point of the Hindu Kush is Everest.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中没有提及珠穆朗玛峰与兴都库什山脉的关系，无法判断其是否为最高点。",
+    "retrieved_evidence": [
+      "2002 Hindu Kush earthquakes [sentence 0]: The 2002 Hindu Kush earthquakes struck in northern Afghanistan during the month of March . Afghanistan Afghanistan Hindu Kush Hindu Kush",
+      "List of Ultras of the Karakoram and Hindu Kush [sentence 2]: There are a a further 19 Ultras in the Karakoram and 5 in the Hindu Kush over 7,000 m . Karakoram Karakoram Hindu Kush Hindu Kush",
+      "A Short Walk in the Hindu Kush [sentence 1]: It is an autobiographical account of his adventures in the Hindu Kush , around the Nuristan mountains of Afghanistan , ostensibly to make the first mountaineering ascent of Mir Samir . Hindu Kush Hindu Kush Nuristan Nuristan Afghanistan Afghanistan mountaineering mountaineering Mir Samir Mir Samir",
+      "2002 Hindu Kush earthquakes [sentence 3]: The M7 .4 and M6 .1 reverse events were focused in the Hindu Kush mountain range area . reverse Fault (geology)#Dip-slip faults Hindu Kush Hindu Kush",
+      "2005 Hindu Kush earthquake [sentence 4]: The earthquake occurred some 65 miles away from Faizabad , a city in the Hindu Kush mountains , but it could be felt in many neighboring areas . Hindu Kush Hindu Kush",
+      "A Short Walk in the Hindu Kush [sentence 0]: A Short Walk in the Hindu Kush is a 1958 book by the English travel writer Eric Newby . Eric Newby Eric Newby 1958 book 1958 in literature travel Travel literature Hindu Kush Hindu Kush",
+      "List of Ultras of the Karakoram and Hindu Kush [sentence 1]: The list includes 4 of the 14 8000m summits , all in the Karakoram , including the second highest mountain in the world , K2 . Karakoram Karakoram K2 K2"
+    ],
+    "elapsed_time": 5.6991082999738865,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中没有提及珠穆朗玛峰与兴都库什山脉的关系，无法判断其是否为最高点。\"}"
+  },
+  {
+    "id": "100584",
+    "claim": "Same Old Love is disassociated from Selena Gomez.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示该歌曲由Selena Gomez演唱，与她有直接关联。",
+    "retrieved_evidence": [
+      "Same Old Love [sentence 0]: `` Same Old Love '' is a song by American singer Selena Gomez from her second studio album , Revival ( 2015 ) . Selena Gomez Selena Gomez Revival Revival (Selena Gomez album)",
+      "Revival (Selena Gomez album) [sentence 0]: Revival is the second studio album by American singer Selena Gomez . Selena Gomez Selena Gomez",
+      "Same Old Love [sentence 9]: `` Same Old Love '' was released as the second single from Revival on September 10 , 2015 . Revival Revival (Selena Gomez album)",
+      "Selena Gomez & the Scene [sentence 1]: Formed in 2008 , its last lineup consisted of lead singer Selena Gomez , bassist Joey Clement , drummer Greg Garman , keyboardist Dane Forrest , and guitarist Drew Taubenfeld . Selena Gomez Selena Gomez",
+      "Selena Gomez [sentence 4]: In 2008 , she signed a recording contract with Hollywood Records and formed her band Selena Gomez & the Scene . Hollywood Hollywood Records Selena Gomez & the Scene Selena Gomez & the Scene Hollywood Records Hollywood Records",
+      "Selena Gomez & the Scene [sentence 0]: Selena Gomez & the Scene was an American pop rock , electropop and dance-pop band from Hollywood , California . Selena Gomez Selena Gomez Hollywood Hollywood Records California California electropop electropop dance-pop dance-pop pop rock pop rock",
+      "When the Sun Goes Down (Selena Gomez & the Scene album) [sentence 0]: When the Sun Goes Down is the third and final studio album by American band Selena Gomez & the Scene , released on June 21 , 2011 , by Hollywood Records . Selena Gomez & the Scene Selena Gomez & the Scene Hollywood Hollywood Records Hollywood Records Hollywood Records"
+    ],
+    "elapsed_time": 2.7697492000297643,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据显示该歌曲由Selena Gomez演唱，与她有直接关联。\"}"
+  },
+  {
+    "id": "32820",
+    "claim": "The heart beats at a resting rate close to 22 beats per minute.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "正常成人静息心率范围为60-100 bpm，22 bpm远低于此范围",
+    "retrieved_evidence": [
+      "Heart rate [sentence 6]: Many texts cite the normal resting adult human heart rate range from 60 -- 100 bpm . heart heart resting adult human heart rate Heart rate#Resting heart rate",
+      "Heart rate [sentence 0]: Heart rate is the speed of the heartbeat measured by the number of contractions of the heart per minute ( bpm ) . heartbeat cardiac cycle heart heart",
+      "Beats Per Minute (website) [sentence 2]: The site changed its name from One Thirty BPM to Beats Per Minute in January 2012 .",
+      "Rate (mathematics) [sentence 4]: The most common type of rate is `` per unit of time '' , such as speed , heart rate and flux . speed speed heart rate heart rate flux flux",
+      "Rate (mathematics) [sentence 8]: In describing the units of a rate , the word `` per '' is used to separate the units of the two measurements used to calculate the rate ( for example a heart rate is expressed `` beats per minute '' ) . heart rate heart rate units Units of measurement",
+      "Rate (mathematics) [sentence 12]: Often rate is a synonym of rhythm or frequency , a count per second ( i.e. , Hertz ) ; e.g. , radio frequencies or heart rate or sample rate . heart rate heart rate rhythm rhythm frequency frequency Hertz Hertz radio frequencies radio frequencies sample rate sample rate",
+      "Heart rate variability [sentence 0]: Heart rate variability ( HRV ) is the physiological phenomenon of variation in the time interval between heartbeats ."
+    ],
+    "elapsed_time": 2.9186592000187375,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"正常成人静息心率范围为60-100 bpm，22 bpm远低于此范围\"}"
+  },
+  {
+    "id": "215500",
+    "claim": "Weekly Idol is hosted by Yoo Jae Suk.",
+    "gold_label": "incorrect",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "没有证据表明Yoo Jae Suk是Weekly Idol的主持人",
+    "retrieved_evidence": [
+      "Jae-suk [sentence 11]: Yoo Jae-suk ( born 1972 ) , South Korean comedian and host Yoo Jae-suk Yoo Jae-suk",
+      "Jae-suk [sentence 5]: Han Jae-suk ( born 1973 ) , South Korean actor Han Jae-suk Han Jae-suk",
+      "Jae-suk [sentence 0]: Jae-suk is a Korean male given name .",
+      "Yoo Jae-myung [sentence 0]: Yoo Jae-myung ( born June 3 , 1973 ) is a South Korean actor .",
+      "Yoo Jae-ha [sentence 0]: Yoo Jae-ha ( ; June 6 , 1962 -- November 11 , 1987 ) was a South Korean singer and songwriter .",
+      "Weekly Idol [sentence 2]: The set is often referred to as B3 ( basement level 3 ) .",
+      "Jae Yoo [sentence 0]: Jae Yoo ( Hyukjae ) ( born March 22 , 1989 ) is a South Korean model who was born in Busan . Busan Busan"
+    ],
+    "elapsed_time": 3.504411200003233,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"没有证据表明Yoo Jae Suk是Weekly Idol的主持人\"}"
+  },
+  {
+    "id": "26300",
+    "claim": "Heavy Metal music was developed in the early 1970's.",
+    "gold_label": "correct",
+    "pred_label": "correct",
+    "method": "rag_cot_with_selector",
+    "reason": "证据显示重金属音乐在1960年代末至1970年代初发展，符合‘早期1970年代’的描述。",
+    "retrieved_evidence": [
+      "Heavy metal music before 1970 [sentence 0]: This is a timeline documenting the formative events in heavy metal music before 1970 . heavy metal music heavy metal music",
+      "1970 in heavy metal music [sentence 0]: This is a timeline documenting the events of heavy metal in the year 1970 . heavy metal Heavy Metal music",
+      "New wave of American heavy metal [sentence 0]: The new wave of American heavy metal ( commonly abbreviated as NWOAHM ) is a heavy metal music movement that originated in the United States and Canada during the early to mid-1990s and expanded most in the early to mid-2000s . United States United States Canada Canada heavy metal music heavy metal music",
+      "Heavy metal [sentence 7]: Heavy metal music Heavy metal music Heavy metal music",
+      "List of heavy metal festivals [sentence 1]: Heavy metal ( or simply metal ) is a genre of rock music that developed in the late 1960s and early 1970s , largely in the United States and the United Kingdom . Heavy metal Heavy metal music rock music rock music United States United States",
+      "Heavy Metal Music (album) [sentence 0]: Heavy Metal Music is the only studio album from heavy metal band Newsted . heavy metal heavy metal music Newsted Newsted Metal Metal (EP) studio album studio album",
+      "Heavy metal genres [sentence 0]: A number of heavy metal genres have developed since the emergence of heavy metal ( often shortened to metal ) during the late 1960s and early 1970s . heavy metal heavy metal music"
+    ],
+    "elapsed_time": 5.096747600007802,
+    "raw_output": "{\"label\":\"correct\",\"reason\":\"证据显示重金属音乐在1960年代末至1970年代初发展，符合‘早期1970年代’的描述。\"}"
+  },
+  {
+    "id": "186996",
+    "claim": "Bermuda Triangle is also known by another name.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中未提及百慕大三角有其他名称。",
+    "retrieved_evidence": [
+      "Bermuda Triangle (disambiguation) [sentence 3]: Bermuda Triangle may also refer to : Bermuda Triangle Bermuda Triangle",
+      "Bermuda Triangle (disambiguation) [sentence 5]: Bermuda Triangle ( Tomita album ) , a 1979 album by Isao Tomita Bermuda Triangle Bermuda Triangle Isao Tomita Isao Tomita",
+      "List of Bermuda Triangle incidents [sentence 0]: This is a list of incidents attributed in popular culture to the Bermuda Triangle . Bermuda Triangle Bermuda Triangle",
+      "Bermuda Triangle (video game) [sentence 2]: The game is also known as World Wars .",
+      "Bermuda Triangle (disambiguation) [sentence 0]: The Bermuda Triangle is a region in the western part of the North Atlantic Ocean where a number of aircraft and surface vessels allegedly disappeared mysteriously . Bermuda Triangle Bermuda Triangle",
+      "The Bermuda Triangle (book) [sentence 0]: The Bermuda Triangle is a best-selling 1974 book by Charles Berlitz which popularized the belief of the Bermuda Triangle as an area of ocean prone to disappearing ships and airplanes . Charles Berlitz Charles Berlitz Bermuda Triangle Bermuda Triangle",
+      "Bermuda Triangle (Buckethead album) [sentence 3]: The album has been described as an `` instrumental underground hip-hop/electro-funk fantasia '' and `` snippets of blazing metal , washes of delayed patterns , relaxed lines matched with stuttering drums , and vice versa '' , dealing with several Bermuda Triangle incidents and other sea/sailor related themes . funk funk Bermuda Triangle incidents Bermuda Triangle#Notable incidents sea sea sailor sailor"
+    ],
+    "elapsed_time": 3.6679414000245742,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及百慕大三角有其他名称。\"}"
+  },
+  {
+    "id": "102702",
+    "claim": "Ashton Kutcher was directed by George Clooney.",
+    "gold_label": "insufficient",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据中未提及两人有任何导演合作",
+    "retrieved_evidence": [
+      "Kutcher [sentence 3]: Ashton Kutcher ( born 1978 ) , American actor Ashton Kutcher Ashton Kutcher",
+      "List of awards and nominations received by Ashton Kutcher [sentence 0]: The following are the awards and nominations received by actor , and producer Ashton Kutcher . Ashton Kutcher Ashton Kutcher",
+      "List of awards and nominations received by George Clooney [sentence 0]: The following is a list of awards and nominations received by American actor , screenwriter , director and producer George Clooney throughout his career . actor actor George Clooney George Clooney",
+      "Ashton (given name) [sentence 6]: Since Christopher Ashton Kutcher debut on television and film in the late 1990s , the name is now in favor more for boys , as it was always before 1986 . Ashton Kutcher Ashton Kutcher",
+      "Kutcher [sentence 5]: Demi Kutcher ( born 1962 ) , known as Demi Moore , American actress Demi Kutcher Demi Kutcher",
+      "Ashton Kutcher [sentence 0]: Christopher Ashton Kutcher ( [ ˈkʊtʃər ] born February 7 , 1978 ) is an American actor and investor .",
+      "Kutcher [sentence 0]: Kutcher may refer to :"
+    ],
+    "elapsed_time": 3.0513144000433385,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据中未提及两人有任何导演合作\"}"
+  },
+  {
+    "id": "145446",
+    "claim": "Topman has clothing outlets in six Irish cities and towns.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据均未提及Topman或其服装店，无法判断陈述真伪",
+    "retrieved_evidence": [
+      "Irish [sentence 13]: Irish people , people of Irish ethnicity , people born in Ireland and people who hold Irish citizenship Ireland Ireland Irish people Irish people",
+      "Irish [sentence 11]: Irish language , also known as Irish Gaelic , a Goidelic language spoken in Ireland Ireland Ireland Irish language Irish language",
+      "Irish local elections, 1974 [sentence 0]: The 1974 Irish local elections were held in all the counties , cities and towns of Ireland on 18 June 1974 .",
+      "Irish local elections, 1985 [sentence 0]: The 1985 Irish local elections were held in all the counties , cities and towns of Ireland on 20 June 1985 .",
+      "Irish [sentence 0]: Irish commonly refers to :",
+      "Irish Citylink [sentence 0]: Irish Citylink is an Irish based subsidiary of Singaporean company ComfortDelGro , which provides bus services between some of Ireland 's major cities and towns . ComfortDelGro ComfortDelGro Irish Republic of Ireland",
+      "Irish local elections, 1942 [sentence 0]: The 1942 Irish local elections were held in all the counties , cities and towns of Ireland ( Éire ) in 1942 , during `` The Emergency '' . The Emergency The Emergency (Ireland)"
+    ],
+    "elapsed_time": 3.1309741999721155,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据均未提及Topman或其服装店，无法判断陈述真伪\"}"
+  },
+  {
+    "id": "68084",
+    "claim": "Wales' population changed.",
+    "gold_label": "correct",
+    "pred_label": "insufficient",
+    "method": "rag_cot_with_selector",
+    "reason": "证据未提供威尔士人口变化的相关数据",
+    "retrieved_evidence": [
+      "New South Wales gold rush [sentence 3]: The New South Wales colonial government concealed the early discoveries , but various factors changed the policy . New South Wales New South Wales",
+      "List of counties of Wales by population in 1971 [sentence 0]: This is a list of historic counties of Wales , ordered by population as at the 1971 census . historic counties of Wales historic counties of Wales",
+      "Empire Bay, New South Wales [sentence 0]: Empire Bay is a suburb on the Central Coast of New South Wales , Australia . Central Coast Central Coast (New South Wales) suburb List of Central Coast suburbs New South Wales New South Wales",
+      "New South Wales gold rush [sentence 0]: New South Wales experienced the first gold rush in Australia , a period generally accepted to lie between 1851 and 1880 . New South Wales New South Wales gold rush in Australia Australian gold rushes",
+      "New South Wales gold rush [sentence 1]: This period in the history of New South Wales resulted in a rapid growth in the population and significant boost to the economy of the colony of New South Wales . New South Wales New South Wales history of New South Wales history of New South Wales colony colony",
+      "Nature in Wales [sentence 4]: Pembrokeshire Bird Protection Society was formed in 1938 ; in 1946 it changed its name to West Wales Field Society , then in 1962 to West Wales Naturalists ' Trust . West Wales Field Society West Wales Field Society Pembrokeshire Bird Protection Society Pembrokeshire Bird Protection Society",
+      "Wales [sentence 2]: It had a population in 2011 of 3,063,456 and has a total area of 20779 km2 ."
+    ],
+    "elapsed_time": 3.272762499982491,
+    "raw_output": "{\"label\":\"insufficient\",\"reason\":\"证据未提供威尔士人口变化的相关数据\"}"
+  },
+  {
+    "id": "4713",
+    "claim": "Tool has won three Oscars.",
+    "gold_label": "incorrect",
+    "pred_label": "incorrect",
+    "method": "rag_cot_with_selector",
+    "reason": "证据表明Tool赢得的是格莱美奖而非奥斯卡奖。",
+    "retrieved_evidence": [
+      "Vijay Bedi [sentence 14]: Bedi 's has won three Green Oscars . Green Oscars Whitley Awards (UK)",
+      "Tool (band) [sentence 3]: Tool has won three Grammy Awards , performed worldwide tours , and produced albums topping the charts in several countries .",
+      "Tool discography [sentence 0]: The discography of American rock band Tool consists of four studio albums , one compilation album , one extended play , four video albums , thirteen singles and eight music videos . Tool Tool (band) rock rock music compilation album compilation album extended play extended play singles Single (music)",
+      "Tool discography [sentence 3]: Tool was founded in 1990 by vocalist Maynard James Keenan and guitarist Adam Jones , who then recruited drummer Danny Carey and bassist Paul D'Amour . Tool Tool (band) Maynard James Keenan Maynard James Keenan Adam Jones Adam Jones (musician) Danny Carey Danny Carey Paul D'Amour Paul D'Amour",
+      "Tool discography [sentence 6]: Tool signed to Zoo Entertainment just three months into their career , and released their first studio EP , Opiate , in March 1992 . Tool Tool (band) Zoo Entertainment Zoo Entertainment (record label) Opiate Opiate (EP)",
+      "List of awards and nominations received by Emma Thompson [sentence 1]: Among her awards , Thompson has won two Oscars , three BAFTAs , two Golden Globes and an Emmy . Oscars Academy Awards BAFTAs BAFTAs Golden Globes Golden Globes Emmy Emmy",
+      "Kong Oscars gate, Bergen [sentence 0]: Kong Oscars gate is a street in the city centre of Bergen , Norway . Bergen Bergen Norway Norway"
+    ],
+    "elapsed_time": 4.279433899966534,
+    "raw_output": "{\"label\":\"incorrect\",\"reason\":\"证据表明Tool赢得的是格莱美奖而非奥斯卡奖。\"}"
+  }
+]
